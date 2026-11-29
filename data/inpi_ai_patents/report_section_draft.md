@@ -1,3 +1,5 @@
+> **Superseded.** The current text of this section is in the report page (copy: `report_page_snapshot.html`). After the 50-application check, the page uses core (machine-learning) figures only; the wide figures and the start-up table below are out of date.
+
 # Adopt AI by the Record: who patents AI in France
 
 *Draft report section, 29 November 2026. Every figure comes from `data/inpi_ai_patents/findings.md` and the CSV files in that folder. Caveats are in the box at the end.*

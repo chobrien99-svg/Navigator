@@ -1,0 +1,51 @@
+n,document_id,filing_year,title,verdict,reason
+1,FR3155612,2023,"Dispositif de comptage de passagers à la porte, système de comptage, véhicule et procédé de comptage associés",unclear,person detection and clustering in video; method not stated
+2,FR3155939,2023,"Procédé d’analyse d’au moins une image, dispositif électronique et produit programme d’ordinateur correspondant",no,rule-based grouping of pixel blocks for character reading
+3,FR3148972,2023,Procédé et dispositif de traitement de données d’apprentissage de conduite d’un véhicule,yes,processes driving-learning data
+4,FR3150037,2023,Système de télé-suivi d’un patient à domicile,no,alert when a reading departs from a stored reference
+5,FR3149576,2023,Gestion de la réalisation et de la diffusion de prises de vues au moyen d’un écran tactile d’une interface homme-machine d’un véhicule automobile,no,touchscreen control of a camera function
+6,FR3104771,2019,"Procédé, dispositif et produit programme d’ordinateur de décodage d’un bulletin de jeu",no,lighting and image capture to decode a betting slip
+7,FR3151692,2023,Procédé de génération d’un plan numérique d’évacuation d’un bâtiment,unclear,detects lines and pictograms on floor plans; method not stated
+8,FR3127319,2021,Procédé de classification de défauts d’un réseau à analyser,no,defect classification by correlation coefficient
+9,FR3128564,2021,PROCÉDÉ DE SUIVI D’AU MOINS UN ÉLÉMENT DANS UNE SUCCESSION TEMPORELLE DE SIGNAUX PHYSIQUES,yes,artificial neural network
+10,FR3087721,2018,SYSTEME ET PROCEDE POUR L’ECLAIRAGE D’UNE REGION LATERALE D’UN VEHICULE,no,vehicle lighting modules
+11,FR3145227,2023,"SYSTÈME, APPAREIL ET PROCÉDÉ DE diagnostic de boucle",unclear,hair diagnosis from images on a server; method not stated
+12,FR3048111,2016,DETECTION OPTIQUE DES GESTES FAITS PAR LES DOIGTS D'UN CONDUCTEUR,no,time-of-flight camera hardware for finger position
+13,FR3047588,2016,PROCEDE DE TRAITEMENT BIOMETRIQUE D'IMAGES,no,screen illumination patterns for fingerprint imaging
+14,FR3127298,2021,Procédé pour l’acquisition d’images multispectrales et d’imagettes panchromatiques,no,multispectral image acquisition
+15,FR3137777,2022,Procédé et dispositif de traitement de données multidimensionnelles de microscopie pour la localisation de déformations dans un échantillon,unclear,microscopy data processing modules; method not stated
+16,FR3170677,2024,Procédé d’authentification d’une image capturée dans un environnement extérieur d’un véhicule automobile.,no,authentication of a camera image
+17,FR3158814,2024,PROCÉDÉ ET DISPOSITIF DE GÉNÉRATION AUTOMATIQUE D’UN CONTENU TEXTUEL GUIDÉE PAR UN SYSTÈME EXPERT D’APPLICATION DE TECHNIQUES BIBLIOMÉTRIQUES,yes,text generation guided by an expert system
+18,FR3063159,2017,RETRANSCRIPTION DES DONNEES OCR.,no,user interface for correcting OCR output
+19,FR3147536,2023,Procédé et dispositif de contrôle d’un système de freinage embarqué dans un véhicule.,no,braking control from distance and speed
+20,FR3117298,2020,"Procédé de traitement d’informations, dispositif électronique et produit programme d’ordinateur correspondant",no,user-interface item handling
+21,FR3160783,2024,Procédé et terminal d’encodage biométrique,no,biometric template encoding
+22,FR3133096,2022,"Procédé d’analyse d’images par masquage et complétion en fonction de l’incertitude, dispositif et véhicule associés",yes,neural-network semantic classification
+23,FR3067156,2017,PROCEDE DE GESTION D'UN SYSTEME COMPRENANT UN DISPOSITIF DE DIFFUSION AUDIO ET UN DISPOSITIF DE RECONNAISSANCE VOCALE,no,speaker routing around a voice-recognition device
+24,FR3107977,2020,"PROCEDE D'AIDE A LA DETECTION D'ELEMENTS, DISPOSITIF ET PLATEFORME ASSOCIES",no,image fusion from two sensors
+25,FR3142020,2022,"Procédé d’extraction Semi Automatique de données sensibles dans des documents, soumis à une stricte confidentialité de ces données",no,manual-assisted data extraction from documents
+26,FR3140725,2022,système de surveillance,unclear,recognises object attributes in surveillance video; method not stated
+27,FR3145534,2023,Procédé et dispositif de contrôle d’une interface homme-machine d’un système de surveillance d’attention d’un conducteur de véhicule,no,driver-monitoring display control
+28,FR3135552,2022,Procédé de diagnostic de la peau par analyse faciale 3D,no,3D reconstruction of skin from images
+29,FR3081068,2018,SYSTEME POUR L'ANALYSE DE LA TECHNIQUE DE PEDALAGE D'UN CYCLISTE ET PROCEDES ASSOCIES,no,inertial sensor insoles
+30,FR3149535,2023,Unité de traitement thermique de préformes comprenant un système de sécurité contre l’exposition à un rayonnement,no,safety system on a heat-treatment machine
+31,FR3135811,2022,Dispositif et procédé d'aide à la navigation basé sur l'imagerie monoculaire,unclear,monocular depth estimation; method not stated
+32,FR3152185,2023,Procédé et dispositif de traitement de données multidimensionnelles de microscopie pour la localisation de dislocations dans un échantillon,unclear,microscopy image processing; method not stated
+33,FR3146793,2023,Procédé et dispositif d’anatomopathologie avec identification et suivi d’objets,no,specimen container tracking
+34,FR3150622,2023,"Procédé de traitement d’une image d’épreuve, dispositif informatique et programme d’ordinateur associés.",yes,neural network segmentation of fingerprints
+35,FR3156187,2023,Module d’illumination et dispositif de surveillance des occupants associé,no,illumination module
+36,FR3098905,2019,CAPTEUR ET PROCEDE DE CAPTURE DE MOTIF THERMIQUE A DOUBLE INTEGRATION,no,thermal sensor readout
+37,FR3170085,2024,Procédé d’enrôlement biométrique à réalité augmentée,unclear,hand mask from video for biometric enrolment; method not stated
+38,FR3149712,2023,DETECTION D’ANOMALIE DANS UNE PIECE AERONAUTIQUE,yes,neural networks for anomaly detection
+39,FR3167845,2024,"Procédé de détermination d’états physiologiques d’un opérateur, et programme d’ordinateur et système de détermination associés",unclear,mathematical model of operator state; type not stated
+40,FR3134067,2022,Système de vidéoprotection pour un matériel roulant et procédé d’acquisition d’informations contextuelles pour un système de vidéoprotection.,unclear,"audio context for video surveillance, possibly speech recognition"
+41,FR3139403,2022,Détection d’une utilisation interdite d’une voie de covoiturage,no,telematics rule for car-pool lane use
+42,FR3168383,2024,"Procédé de détection d’obstacle sur une voie, programme d’ordinateur et dispositif de détection d’obstacle associé",yes,open-set object detection model
+43,FR3158484,2024,Procédé et dispositif de contrôle de la vitesse d’un véhicule comprenant un système de régulation de vitesse prédictif,no,cruise-control speed display
+44,FR3104935,2019,PROCEDE ET DISPOSITIF D'AIDE AU SUIVI DES ETATS COGNITIFS D'UN INDIVIDU,unclear,determines operator cognitive state from data; method not stated
+45,FR3146740,2023,procédé d’estimation d’une distance inter-crêtes se rapportant à une empreinte digitale,unclear,probability score maps for fingerprint ridge distance; method not stated
+46,FR3053138,2016,PROCEDE D'EDITION AUTOMATISEE D'UN BLOC D'UN TEMPLATE INFORMATIQUE,no,template editing (no abstract)
+47,FR3125610,2021,MAQUILLEUR NUMÉRIQUE,unclear,interactive dialogue in a make-up app; method not stated
+48,FR3167538,2024,PROCEDE ET SYSTEME D’IMAGERIE DE PERFUSION,no,perfusion curves from ultrasound intensities
+49,FR3147647,2023,Procédé et dispositif de détermination d’un masque de visibilité par un système de vision embarqué dans un véhicule.,unclear,visibility mask from geometric reconstruction
+50,FR3145324,2023,Gestion d’une fonctionnalité d’assistance à la vision nocturne fournie par un système d’aide la conduite d’un véhicule automobile,no,night-vision function control

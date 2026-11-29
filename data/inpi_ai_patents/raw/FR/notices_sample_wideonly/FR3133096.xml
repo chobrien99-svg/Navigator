@@ -1,0 +1,60 @@
+<fr-patent-document family-id="81648397" date-produced="20240712" kind="A1" doc-number="3133096" country="FR" id="2201728" status="AMENDED" dtd-version="1.6.0" lang="fr"><fr-bibliographic-data><fr-publication-data><fr-publication-reference data-format="inpi"><document-id><country>FR</country><doc-number>3133096</doc-number><kind>A1</kind><date>20230901</date></document-id><fr-bopinum>2023-35</fr-bopinum><fr-nature>Demande française</fr-nature></fr-publication-reference><fr-publication-reference data-format="docdb"><document-id><country>FR</country><doc-number>3133096</doc-number><kind>A1</kind><date>20230901</date></document-id></fr-publication-reference></fr-publication-data><fr-application-reference data-format="inpi" doc-id="572805037"><document-id><country>FR</country><doc-number>2201728</doc-number><kind>A</kind><date>20220228</date></document-id></fr-application-reference><fr-application-reference data-format="docdb"><document-id><country>FR</country><doc-number>2201728</doc-number><kind>A</kind><date>20220228</date></document-id></fr-application-reference><invention-title lang="fr">Proc&#233;d&#233; d&#8217;analyse d&#8217;images par masquage et compl&#233;tion en fonction de l&#8217;incertitude, dispositif et v&#233;hicule associ&#233;s</invention-title><parties><applicants><applicant designation="all" app-type="applicant" data-format="liste" sequence="1"><addressbook lang="fr"><orgname>PSA AUTOMOBILES SA</orgname><iid>542065479</iid><address><address-1>2-10 Boulevard de l'Europe</address-1><city>Poissy</city><postcode>78300</postcode><country>FR</country></address></addressbook></applicant></applicants><inventors><inventor data-format="liste" sequence="1"><addressbook lang="fr"><last-name>HANNAGAN</last-name><first-name>THOMAS</first-name><address><address-1></address-1><city>VINCENNES</city><postcode>94300</postcode><country>FR</country></address></addressbook></inventor><inventor data-format="liste" sequence="2"><addressbook lang="fr"><last-name>FOUQUERAY</last-name><first-name>THIBAULT</first-name><address><address-1></address-1><city>PARIS 03</city><postcode>75003</postcode><country>FR</country></address></addressbook></inventor></inventors></parties><fr-owners><fr-owner sequence="1"><addressbook lang="fr"><orgname>STELLANTIS AUTO SAS</orgname><iid>542065479</iid><address><address-1>2-10 Boulevard de l'Europe</address-1><city>Poissy</city><postcode>78300</postcode><country>FR</country></address></addressbook></fr-owner></fr-owners><classifications-ipcr><classification-ipcr sequence="1"><text>G06V  10/764       20220101AFI20220510BHFR        </text></classification-ipcr><classification-ipcr sequence="2"><text>G06T   7/00        20170101ALI20220510BHFR        </text></classification-ipcr><classification-ipcr sequence="3"><text>G06V  10/82        20220101ALI20220510BHFR        </text></classification-ipcr><classification-ipcr sequence="4"><text>G08G   1/16        20060101ALI20220510BHFR        </text></classification-ipcr></classifications-ipcr><patent-classifications><patent-classification sequence="1"><classification-scheme scheme="CPC" office="EP"><date>20220101</date></classification-scheme><classification-symbol>G06V  10/82    </classification-symbol><symbol-position>F</symbol-position><classification-value>I</classification-value><classification-status>B</classification-status><classification-data-source>H</classification-data-source><action-date><date>20221003</date></action-date></patent-classification><patent-classification sequence="2"><classification-scheme scheme="CPC" office="EP"><date>20220101</date></classification-scheme><classification-symbol>G06V  10/776   </classification-symbol><symbol-position>L</symbol-position><classification-value>I</classification-value><classification-status>B</classification-status><classification-data-source>H</classification-data-source><action-date><date>20221003</date></action-date></patent-classification><patent-classification sequence="3"><classification-scheme scheme="CPC" office="EP"><date>20220101</date></classification-scheme><classification-symbol>G06V  20/58    </classification-symbol><symbol-position>L</symbol-position><classification-value>I</classification-value><classification-status>B</classification-status><classification-data-source>H</classification-data-source><action-date><date>20221003</date></action-date></patent-classification></patent-classifications><language-of-filing>fr</language-of-filing><fr-priority-claims><fr-priority-claim sequence="1"><country>FR</country><doc-number>2201728</doc-number><kind>A</kind><date>20220228</date></fr-priority-claim></fr-priority-claims></fr-bibliographic-data><abstract lang="fr"><p>
+    Procédé d’analyse d’une première image dans un ego véhicule automobile (100), le procédé étant caractérisé en ce qu’il comporte les étapes suivantes :
+    Classification sémantique de la première image par un premier réseau de neurones (111) ayant pour résultat une quatrième image,
+    Estimation par le premier réseau de neurones (111) de l’incertitude de la classification au travers de la quatrième image,Masquage de parties de la quatrième image pour lesquelles l’incertitude dépasse un seuil d’incertitude, Complétion de la classification sémantique dans les parties de la quatrième image par un deuxième réseau de neurones (112).
+    Figure pour l’abrégé : figure 1
+  </p></abstract><fr-patent-life><fr-inscription><registered-number>0264418</registered-number><date>20240423</date><fr-code-inscription>CD</fr-code-inscription><fr-nature-inscription>Changement de nom, de dénomination</fr-nature-inscription><fr-bopinum>2024-22</fr-bopinum></fr-inscription><references-cited><citation><nplcit><text>DAVID BENCE ET AL:  "Highway Situation
+Analysis with Scenario Classification and
+Neural Network based Risk Estimation for
+Autonomous Vehicles",
+2019 IEEE 17TH WORLD SYMPOSIUM ON APPLIED
+MACHINE INTELLIGENCE AND INFORMATICS
+(SAMI), IEEE,
+24 janvier 2019 (2019-01-24), pages
+375-380, XP033587758,
+DOI: 10.1109/SAMI.2019.8782729
+[extrait le 2019-07-30]</text></nplcit></citation><citation><nplcit><text>Yarin Gal ET AL:  "Dropout as a Bayesian
+Approximation: Representing Model
+Uncertainty in Deep Learning",
+,
+4 octobre 2016 (2016-10-04), XP055467519,
+Extrait de l'Internet:
+URL:https://arxiv.org/pdf/1506.02142.pdf
+[extrait le 2018-04-16]</text></nplcit></citation><citation><nplcit><text>LU JIALIN ET AL:  "A Review on Object
+Detection Based on Deep Convolutional
+Neural Networks for Autonomous Driving",
+2019 CHINESE CONTROL AND DECISION
+CONFERENCE (CCDC), IEEE,
+3 juin 2019 (2019-06-03), pages 5301-5308,
+XP033614379,
+DOI: 10.1109/CCDC.2019.8832398
+[extrait le 2019-09-10]</text></nplcit></citation><citation><nplcit><text>SUN YUXIANG ET AL:  "See the Future: A
+Semantic Segmentation Network Predicting
+Ego-Vehicle Trajectory With a Single
+Monocular Camera",
+IEEE ROBOTICS AND AUTOMATION LETTERS,
+IEEE,
+vol. 5, no. 2,
+20 février 2020 (2020-02-20), pages
+3066-3073, XP011776205,
+DOI: 10.1109/LRA.2020.2975414
+[extrait le 2020-03-04]</text></nplcit></citation><citation><nplcit><text>SUN YUXIANG ET AL:  "FuseSeg: Semantic
+Segmentation of Urban Scenes Based on RGB
+and Thermal Data Fusion",
+IEEE TRANSACTIONS ON AUTOMATION SCIENCE
+AND ENGINEERING, IEEE SERVICE CENTER, NEW
+YORK, NY, US,
+vol. 18, no. 3, 4 juin 2020 (2020-06-04),
+pages 1000-1011, XP011864366,
+ISSN: 1545-5955, DOI:
+10.1109/TASE.2020.2993143
+[extrait le 2021-07-01]</text></nplcit></citation><citation><nplcit><text>Alex Kendall ET AL:  "Bayesian SegNet:
+Model Uncertainty in Deep Convolutional
+Encoder-Decoder Architectures for Scene
+Understanding",
+,
+10 octobre 2016 (2016-10-10), XP055719206,
+DOI: 10.5244/C.31.57
+Extrait de l'Internet:
+URL:https://arxiv.org/pdf/1511.02680v2.pdf
+[extrait le 2020-07-30]</text></nplcit></citation></references-cited><fr-date-availability><fr-last-fee-payement percentile="3"><date>20240123</date></fr-last-fee-payement><fr-next-fee-payement percentile="4"><date>20250228</date></fr-next-fee-payement><fr-date-search-completed><date>20230901</date><fr-bopinum>2023-35</fr-bopinum></fr-date-search-completed><fr-date-application-refused><date>20240626</date></fr-date-application-refused></fr-date-availability><fr-status-list><fr-status lang="fr"><fr-nature>Rejeté</fr-nature><date></date><p></p></fr-status></fr-status-list></fr-patent-life></fr-patent-document>

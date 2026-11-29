@@ -1,0 +1,352 @@
+[
+ {
+  "document_id": "FR3155612",
+  "filing_year": "2023",
+  "ipc_codes": "G07C9/30 G06T7/20 G06V20/10",
+  "title": "Dispositif de comptage de passagers à la porte, système de comptage, véhicule et procédé de comptage associés",
+  "abstract": "L’invention concerne un dispositif (10) de comptage de passagers à la porte, configuré de façon à : pour chaque image d’un flux vidéo représentatif d’une porte surveillée, mettre en œuvre un algorithme de détection de personne ;déterminer les résultats de détection qui correspondent à un même passager identifié ;pour chaque passager identifié, calculer une trajectoire respective à partir de chaque image sur laquelle apparaît ledit passager identifié ;mettre en œuvre un algorithme de partitionnement pour affecter chaque trajectoire à une classe respective parmi au moins deux classes ;en fonction de dimensions des passagers identifiés, définir une classe comme une classe entrante, et une autre classe comme une classe sortante ; etestimer le nombre de passagers entrants en fonction d’une taille de la classe entrante et/ou le nombre de passagers sortants en fonction d’une taille de la classe"
+ },
+ {
+  "document_id": "FR3155939",
+  "filing_year": "2023",
+  "ipc_codes": "G06V30/18 G06T7/00",
+  "title": "Procédé d’analyse d’au moins une image, dispositif électronique et produit programme d’ordinateur correspondant",
+  "abstract": "Procédé d’analyse d’au moins une image, dispositif électronique et produit programme d’ordinateur correspondant La présente demande concerne un procédé d’analyse d’image, mis en œuvre par un dispositif électronique et comprenant : une délimitation, dans une image, de blocs de pixels englobant des objets graphiques susceptibles de correspondre à des caractères alphanumériques; au moins une extension d’ un premier des blocs dans une première direction d’extension pour englober, dans le premier bloc à la fois un premier objet graphique déjà englobé dans le premier bloc et au moins un second objet graphique d’au moins un second des blocs de pixels, l’extension dans la première direction d’extension étant mise en œuvre lorsque le premier bloc de pixels est espacé selon la première direction d’extension de moins d’un premier nombre de pixels d’un second bloc de pixels, le premier nombre de pix"
+ },
+ {
+  "document_id": "FR3148972",
+  "filing_year": "2023",
+  "ipc_codes": "B60W40/08 B60W50/14 G06V20/56 G06V20/59 G09B9/052",
+  "title": "Procédé et dispositif de traitement de données d’apprentissage de conduite d’un véhicule",
+  "abstract": "L’invention concerne un procédé de traitement de données d’apprentissage de conduite d’un véhicule comprenant une étape de réception (31) de premières données représentatives d’un comportement d’un conducteur du véhicule et de deuxièmes données représentatives d’un environnement du véhicule depuis un ensemble de capteurs embarqués dans le véhicule. Des troisièmes données représentatives d’une situation de conduite sont déterminées (32) en fonction des premières et deuxièmes données et des quatrièmes données représentatives d’un ensemble de contrôles cibles du véhicule sont sélectionnées (33) en fonction des troisièmes données. Au moins une première valeur représentative d’un niveau de conduite est déterminée (34) par comparaison des premières données aux quatrièmes données et une évolution d’un niveau de conduite courant est déterminée (35). Des données représentatives d’un bilan d’une s"
+ },
+ {
+  "document_id": "FR3150037",
+  "filing_year": "2023",
+  "ipc_codes": "G16H50/30",
+  "title": "Système de télé-suivi d’un patient à domicile",
+  "abstract": "Titre de l’invention Système de télé-suivi d’un patient à domicile L’invention concerne un système de télé-suivi (10) d’un patient (P) traité à domicile au moyen d’un dispositif médical (1), ledit système de télé-suivi (10) comprenant des moyens informatiques de traitement de données (11) coopérant avec le dispositif médical (1) pour recueillir au moins un paramètre de suivi ; un processeur (13) pour traiter le paramètre de suivi et déclencher (14) une alerte lorsqu’il est non-conforme à une référence mémorisée par des moyens de mémorisation (12) ; et une interface homme-machine (20) à écran d’affichage (21) pour afficher une alerte (22) suite à un déclenchement d’alerte (14). L’interface homme-machine (20) comprend des moyens de blocage d’alerte (23) permettant d’empêcher, pendant une durée de blocage, toute répétition par le processeur (13), du déclenchement (14) de l’alerte ayant été "
+ },
+ {
+  "document_id": "FR3149576",
+  "filing_year": "2023",
+  "ipc_codes": "B60W50/08 B60R1/20 B60W50/06 G06V10/10",
+  "title": "Gestion de la réalisation et de la diffusion de prises de vues au moyen d’un écran tactile d’une interface homme-machine d’un véhicule automobile",
+  "abstract": "L’invention porte sur un procédé de gestion de la commande au moyen d’un écran tactile (4) d’une interface homme-machine d’un véhicule automobile (1) d’une fonctionnalité de réalisation et de diffusion de prises de vues de l’environnement du véhicule, lesdites prises de vues étant réalisées au moyen d’un appareillage de capture d’images (3) embarqué à bord du véhicule et interagissant avec un système d’aide à la conduite (2) du véhicule pour fournir au moins une fonctionnalité d’aide au stationnement. L’invention concerne également un dispositif (100) mettant en œuvre un tel procédé, ainsi qu’un véhicule automobile comprenant un tel dispositif. Figure pour l’abrégé : 1"
+ },
+ {
+  "document_id": "FR3104771",
+  "filing_year": "2019",
+  "ipc_codes": "G06T7/00 G06V10/141 G06V30/40",
+  "title": "Procédé, dispositif et produit programme d’ordinateur de décodage d’un bulletin de jeu",
+  "abstract": "Un procédé de décodage d’un bulletin de jeu, dispositif et produit programme d’ordinateur. Le procédé est réalisé au moyen d’un dispositif de décodage. Le dispositif comprend un dispositif d’éclairage du bulletin de jeu et un dispositif d’acquisition d’image du bulletin de jeu. Le décodage comprend une pluralité de traitements. Le procédé comprend les étapes suivantes, mises en œuvre par une unité de traitement du dispositif de décodage : - acquisition d’une première image du bulletin de jeu lorsque le dispositif d’éclairage est allumé et ; - acquisition d’une deuxième image du bulletin de jeu lorsque le dispositif d’éclairage est éteint et ; - décodage principal du bulletin de jeu, réalisant une partie de la pluralité des traitements à partir d’une soustraction de la première image et de la deuxième image. Le procédé comporte en outre une étape de décodage anticipé du bulletin de jeu, r"
+ },
+ {
+  "document_id": "FR3151692",
+  "filing_year": "2023",
+  "ipc_codes": "G06T7/00 G06Q50/16 G06V30/00",
+  "title": "Procédé de génération d’un plan numérique d’évacuation d’un bâtiment",
+  "abstract": "Procédé (100) de génération d’un plan numérique d’évacuation d’un bâtiment caractérisé en ce qu’il comprend : - une étape de réception (110) d’un premier fichier image (40a), appelé plan brut (40a) et illustrant un plan d’évacuation du bâtiment, - une étape de détection (120, 122, 124) sur le plan brut (40a), - une étape de création (130) d’un deuxième fichier image (40b), appelé plan modélisé (40b), dans lequel les traits détectés sont illustrés en tant que murs et les pictogrammes détectés sont illustrés en tant que signalétique. Figure pour l’abrégé : figure 2"
+ },
+ {
+  "document_id": "FR3127319",
+  "filing_year": "2021",
+  "ipc_codes": "G06V10/764 G06T7/00",
+  "title": "Procédé de classification de défauts d’un réseau à analyser",
+  "abstract": "Ce procédé comporte les étapes : a) prévoir une image numérique d’un réseau de référence, montrant une première série de motifs périodiques ; b) définir un motif de référence à partir des motifs de la première série ; c) prévoir une image numérique du réseau à analyser, montrant une deuxième série de motifs périodiques ; d) calculer un coefficient de corrélation entre chaque motif de la deuxième série et le motif de référence ; e) classer, dans une première catégorie, chaque motif de la deuxième série dont le coefficient de corrélation, en valeur absolue, est inférieur à un seuil prédéterminé ; f) extraire une dimension caractéristique pour chaque motif de la deuxième série dont le coefficient de corrélation, en valeur absolue, est supérieur au seuil prédéterminé ; g) calculer une moyenne arithmétique et un écart-type des dimensions caractéristiques extraites lors de l’étape f) ; h) clas"
+ },
+ {
+  "document_id": "FR3128564",
+  "filing_year": "2021",
+  "ipc_codes": "G06V10/82",
+  "title": "PROCÉDÉ DE SUIVI D’AU MOINS UN ÉLÉMENT DANS UNE SUCCESSION TEMPORELLE DE SIGNAUX PHYSIQUES",
+  "abstract": "Selon un aspect, il est proposé un procédé de détection d’événements ou d’éléments dans des signaux physiques par la mise en œuvre d’un réseau de neurones artificiels, le procédé comprenant :- une évaluation (26, 33) d’une probabilité de présence de l’événement ou de l’élément par une mise en œuvre du réseau de neurones, - une mise en œuvre (21) du réseau de neurones selon un mode nominal en prenant en entrée un signal physique présentant une première résolution, dite résolution nominale, tant que la probabilité de présence de l’événement ou de l’élément est inférieure à un seuil, et - une mise en œuvre (28) du réseau de neurones selon un mode de consommation réduite en prenant en entrée un signal physique présentant une deuxième résolution, dite résolution réduite, inférieure à ladite première résolution, tant que la probabilité de présence de l’événement ou de l’élément est supérieure "
+ },
+ {
+  "document_id": "FR3087721",
+  "filing_year": "2018",
+  "ipc_codes": "B60Q1/02 G06V10/143 G06V10/147",
+  "title": "SYSTEME ET PROCEDE POUR L’ECLAIRAGE D’UNE REGION LATERALE D’UN VEHICULE",
+  "abstract": "L'invention concerne un système d'éclairage (1) d'une région latérale (5) d'un véhicule (2), caractérisé en ce qu'il comprend un premier module lumineux (3) arrière apte à émettre un premier faisceau lumineux (7) et un deuxième module lumineux (4) avant apte à émettre un deuxième faisceau lumineux (9), et en ce que le premier et le deuxième module lumineux (3, 4) sont agencés de sorte que leurs faisceaux lumineux (7, 9) respectifs sont orientés l'un vers l'autre. L'invention concerne également un véhicule comprenant un tel système. L'invention concerne enfin un procédé d'éclairage et un procédé d'assistance à la conduite d'un véhicule."
+ },
+ {
+  "document_id": "FR3145227",
+  "filing_year": "2023",
+  "ipc_codes": "G06V40/50 G06T1/40 G06V10/56 G06V10/70",
+  "title": "SYSTÈME, APPAREIL ET PROCÉDÉ DE diagnostic de boucle",
+  "abstract": "SYSTÈME, APPAREIL ET PROCÉDÉ DE diagnostic de boucle La présente invention concerne un système, comprenant : au moins un dispositif serveur ; et un dispositif utilisateur mobile qui inclut une circuiterie de traitement configurée pour exécuter une application qui reçoit une entrée d’informations utilisateur concernant une pluralité de caractéristiques d’au moins des cheveux d’un utilisateur, incluant au moins une image des cheveux de l’utilisateur ; et la circuiterie de traitement de l’au moins un dispositif serveur reçoit l’entrée d’informations utilisateur et détermine un motif de boucle de l’utilisateur en fonction des informations reçues Figure pour l'abrégé : néant"
+ },
+ {
+  "document_id": "FR3048111",
+  "filing_year": "2016",
+  "ipc_codes": "G06T7/20 G06V10/25",
+  "title": "DETECTION OPTIQUE DES GESTES FAITS PAR LES DOIGTS D'UN CONDUCTEUR",
+  "abstract": "Système de détection de la position d'au moins un doigt (F) d'un conducteur d'un véhicule automobile, ledit doigt étant situé à proximité de la jante du volant de conduite (8), du côté opposé au conducteur, le système comprenant un dispositif de détection optique matriciel à détection tridimensionnelle (1), connu en langue anglaise sous le terme de « Time-of-Flight Camera », avec une source de lumière infrarouge et un capteur optique matriciel, le dispositif de détection optique matriciel étant agencé à proximité ou dans un combiné d'instrument du véhicule, et étant configuré pour détecter un ou plusieurs gestes prédéterminés du doigt."
+ },
+ {
+  "document_id": "FR3047588",
+  "filing_year": "2016",
+  "ipc_codes": "G06V10/141 G06V10/145",
+  "title": "PROCEDE DE TRAITEMENT BIOMETRIQUE D'IMAGES",
+  "abstract": "L'invention concerne un procédé de traitement biométrique d'images d'une partie du corps humain comprenant au moins un doigt, ledit procédé étant mis en œuvre par un capteur, et dans lequel : - un écran émissif (1) affiche au moins un premier motif d'affichage pour éclairer ladite partie du corps humain et un imageur (2) acquiert au moins une première image de ladite partie du corps humain, - à partir de cette première image, le système de traitement automatisé de données détermine au moins un second motif d'affichage différent du premier motif d'affichage, - l'écran émissif (1) affiche au moins le second motif pour éclairer ladite partie du corps humain et l'imageur (2) acquiert au moins une deuxième image de ladite partie du corps humain, un traitement biométrique étant mis en œuvre sur une image finale construite à partir d'au moins la deuxième image."
+ },
+ {
+  "document_id": "FR3127298",
+  "filing_year": "2021",
+  "ipc_codes": "G03B37/04 G03B11/00 G06T5/10 G06V10/10 G06V20/13",
+  "title": "Procédé pour l’acquisition d’images multispectrales et d’imagettes panchromatiques",
+  "abstract": "Procédé pour l’acquisition d’images multispectrales et d’imagettes panchromatiques par un capteur matriciel embarqué dans un porteur se déplaçant au-dessus d’une scène et recouvert d’un filtre comportant une bande de filtrage panchromatique suivie d’au moins deux bandes de filtrage spectral, les bande de filtrage panchromatique et spectral étant parallèles et s’étendant selon une direction sensiblement orthogonale au déplacement du porteur, le procédé comprenant les étapes suivantes : dès que la scène est comprise dans l’une des bandes de filtrage du filtre, acquisition d’une image multispectrale au moins à travers les deux bandes de filtrage spectral ;transfert de l’image multispectrale ;acquisition d’une imagette panchromatique uniquement à travers la bande de filtrage panchromatique ;transfert de l’imagette panchromatique ;tant que la scène n’est pas comprise dans une autre des bandes"
+ },
+ {
+  "document_id": "FR3137777",
+  "filing_year": "2022",
+  "ipc_codes": "G06T7/00 G01N21/88 G06T7/10 G06T7/155 G06V10/70",
+  "title": "Procédé et dispositif de traitement de données multidimensionnelles de microscopie pour la localisation de déformations dans un échantillon",
+  "abstract": "Procédé et dispositif de traitement de données multidimensionnelles de microscopie pour la localisation de déformations dans un échantillon L’invention concerne un procédé et un dispositif de traitement de données multidimensionnelles obtenues à partir d’au moins une image de microscopie d’un échantillon, formant un pavé de données d’entrée à N dimensions. Le dispositif met en œuvre des modules de calcul (22), à partir d’un sous-pavé de composante, comportant des données homogènes selon un critère d’homogénéité relatif à au moins un matériau de l’échantillon observé, d’un sous-pavé de gouttes, comportant des gouttes représentatives d’une structure atomique de l’échantillon observé; des modules de masquage (24,26) par un masque de sonde et un masque de référence, appliqués au sous-pavé de gouttes transformé dans un domaine fréquentiel, permettent d’obtenir des sous-pavés de données positi"
+ },
+ {
+  "document_id": "FR3170677",
+  "filing_year": "2024",
+  "ipc_codes": "G06T7/11 G06F21/30 G06V10/20",
+  "title": "Procédé d’authentification d’une image capturée dans un environnement extérieur d’un véhicule automobile.",
+  "abstract": "Procédé d’authentification d’une image capturée dans un environnement d’un véhicule 100 automobile. Procédé d’authentification d’une image candidate acquise par un moyen d’acquisition d’images (2) agencé sur un véhicule (100) automobile pour acquérir des images d’un environnement extérieur audit véhicule (100) automobile, le procédé d’authentification étant mis en œuvre lorsque le véhicule (100) est à l’arrêt, et caractérisé en ce qu’il comprend les étapes suivantes :- une première étape d’acquisition (E01), par le moyen d’acquisition d’images (2), d’au moins une image de référence ; suivie par- une deuxième étape d’acquisition (E02) d’au moins une image candidate, par le moyen d’acquisition d’images (2), d’un individu approchant le véhicule (100) ; Figure pour l’abrégé : Fig.7"
+ },
+ {
+  "document_id": "FR3158814",
+  "filing_year": "2024",
+  "ipc_codes": "G06F16/24 G06F40/00",
+  "title": "PROCÉDÉ ET DISPOSITIF DE GÉNÉRATION AUTOMATIQUE D’UN CONTENU TEXTUEL GUIDÉE PAR UN SYSTÈME EXPERT D’APPLICATION DE TECHNIQUES BIBLIOMÉTRIQUES",
+  "abstract": "TITRE : PROCÉDÉ ET DISPOSITIF DE GÉNÉRATION AUTOMATIQUE D’UN CONTENU TEXTUEL GUIDÉE PAR UN SYSTÈME EXPERT D’APPLICATION DE TECHNIQUES BIBLIOMÉTRIQUES Le procédé (700) de génération de contenu, qui comporte :- une étape (705) de saisie d’un ensemble de mots-clés de recherche,- une étape (710) d’extraction d’un corpus extrait de fichiers relationnels à partir du corpus unique de fichiers enregistrés dans la base de données, en fonction des mots-clés recherchés,- une étape (715) de formation statistique de deux groupements complémentaires de fichiers distincts pour former :- un premier groupement partitionné d’identifiants de fichiers cités classifiés et hiérarchisés,- un deuxième groupement partitionné d’identifiants de fichiers citant classifiés et hiérarchisés,- une étape (745) d’extraction des métadonnées de chaque groupement,- une étape (720) de détermination de deux requêtes pour gran"
+ },
+ {
+  "document_id": "FR3063159",
+  "filing_year": "2017",
+  "ipc_codes": "G06F17/27 G06V30/10 G06V30/40",
+  "title": "RETRANSCRIPTION DES DONNEES OCR.",
+  "abstract": "L'invention concerne un dispositif permettant de saisir sans risques d'erreurs et de perte de temps des factures d'achats de marchandises ou de services. Il est constitué d'un écran de paramétrage de logiciel de reconnaissance, d'un écran de paramétrage par l'utilisateur de labels, de mots clés et du plan comptable, et d'un écran de contrôle et de correction des données retranscrites. Le dispositif selon l'invention est particulièrement destiné à tous les personnes qui saisissent des stocks ou des écritures comptables manuellement."
+ },
+ {
+  "document_id": "FR3147536",
+  "filing_year": "2023",
+  "ipc_codes": "B60W30/09 B60T7/12 B60W10/18 B60W40/06 B60W40/10 B60W40/12 G05D1/43 G06T7/593 G06T7/70 G06V20/56",
+  "title": "Procédé et dispositif de contrôle d’un système de freinage embarqué dans un véhicule.",
+  "abstract": "Procédé de contrôle d’un système de freinage embarqué dans un véhicule (10) se déplaçant sur une route (11), le procédé étant caractérisé en ce qu’il comprend les étapes de réception de premières données représentatives d’une vitesse de déplacement du véhicule, la détermination d’une distance séparant le véhicule (10) d’un point d’arrêt (12) à partir de deuxièmes données reçues d’au moins un capteur embarqué dans le véhicule, le calcul d’une première valeur de décélération du véhicule (10) en fonction de sa vitesse, de la distance le séparant du point d’arrêt (12) et d’une loi de freinage déterminée. Une deuxième valeur de décélération est déterminée en fonction de paramètres intrinsèques du véhicule (10) et de conditions de roulage. Cette deuxième valeur de décélération est alors comparée à la première valeur de décélération et le système de freinage du véhicule (10) est contrôlé en fon"
+ },
+ {
+  "document_id": "FR3117298",
+  "filing_year": "2020",
+  "ipc_codes": "H04W4/21 G06F3/048 G06F8/38 G06F40/35 G06Q10/10 H04W4/06",
+  "title": "Procédé de traitement d’informations, dispositif électronique et produit programme d’ordinateur correspondant",
+  "abstract": "Procédé de traitement d’informations, dispositif électronique et produit programme d’ordinateur correspondant L’invention concerne un procédé mis en œuvre dans un dispositif électronique comprenant : une restitution, au moins partielle, sur une interface utilisateur dudit dispositif électronique, d’items obtenus depuis des applications informatiques et associés à au moins une première classe d’une pluralité de classes d’items; une acquisition d’au moins une première commande à exécuter concernant au moins un des items au moins partiellement restitués. L’invention concerne aussi le dispositif électronique, le produit programme d’ordinateur et le support correspondant. Figure pour l'abrégé : Fig. 1"
+ },
+ {
+  "document_id": "FR3160783",
+  "filing_year": "2024",
+  "ipc_codes": "G06F21/32 G06V40/10 G06V40/50",
+  "title": "Procédé et terminal d’encodage biométrique",
+  "abstract": "Procédé (800, 900, 1000 11000) d’encodage, mise en œuvre par un terminal d’encodage (102, 300), d’un gabarit biométrique (803, 903,1003, 1103) d’épreuve (GE-Bio), ledit procédé prend, en donnée d’entrée, une caractéristique biométrique (801, 901, 1001, 11001) d’épreuve (CE-Bio), et fournit, en donnée de sortie, un gabarit biométrique (803, 903, 1003, 1103) d’épreuve (GE-Bio), dans lequel le gabarit biométrique (803, 903, 1003, 1103) d’épreuve (GE-Bio) est généré à partir de la caractéristique biométrique (801, 901, 1001, 1101) d’épreuve (CE-Bio) selon un schéma (802, 902, 1002, 1102) d’encodage (SE) représentatif de la distance (802a, 902a, 1002a, 11002a), d(CE-Bio, CR-Bio), selon une métrique entre la caractéristique biométrique (801, 901, 1001, 1101) d’épreuve (CE-Bio) et une caractéristique biométrique (802b, 902b, 1002b, 1102b) de référence (CR-Bio)."
+ },
+ {
+  "document_id": "FR3133096",
+  "filing_year": "2022",
+  "ipc_codes": "G06V10/764 G06T7/00 G06V10/82 G08G1/16",
+  "title": "Procédé d’analyse d’images par masquage et complétion en fonction de l’incertitude, dispositif et véhicule associés",
+  "abstract": "Procédé d’analyse d’une première image dans un ego véhicule automobile (100), le procédé étant caractérisé en ce qu’il comporte les étapes suivantes : Classification sémantique de la première image par un premier réseau de neurones (111) ayant pour résultat une quatrième image, Estimation par le premier réseau de neurones (111) de l’incertitude de la classification au travers de la quatrième image,Masquage de parties de la quatrième image pour lesquelles l’incertitude dépasse un seuil d’incertitude, Complétion de la classification sémantique dans les parties de la quatrième image par un deuxième réseau de neurones (112). Figure pour l’abrégé : figure 1"
+ },
+ {
+  "document_id": "FR3067156",
+  "filing_year": "2017",
+  "ipc_codes": "G10L15/20 G10L21/02 G10L21/0316 G10L21/034 G10L25/78",
+  "title": "PROCEDE DE GESTION D'UN SYSTEME COMPRENANT UN DISPOSITIF DE DIFFUSION AUDIO ET UN DISPOSITIF DE RECONNAISSANCE VOCALE",
+  "abstract": "Procédé de gestion d'un système comprenant un dispositif de diffusion audio et un dispositif de reconnaissance vocale, le dispositif de diffusion audio comportant au moins trois haut-parleurs (11) agencés pour diffuser un signal audio d'entrée (Sae) selon une répartition de diffusion sonore nominale, le procédé de gestion comprenant les étapes de : - détecter un signal d'activation pour activer une reconnaissance vocale ; - lorsque le signal d'activation a été détecté, modifier la répartition de diffusion sonore nominale pour appliquer une répartition de diffusion sonore optimisée entre les haut-parleurs permettant d'améliorer la reconnaissance vocale ; - détecter une fin des paroles et, lorsque la fin des paroles a été détectée, modifier la répartition de diffusion sonore optimisée pour revenir à la répartition de diffusion sonore nominale."
+ },
+ {
+  "document_id": "FR3107977",
+  "filing_year": "2020",
+  "ipc_codes": "G06T7/20 G06T7/30 G06V10/143 G06V10/147 G06V10/22",
+  "title": "PROCEDE D'AIDE A LA DETECTION D'ELEMENTS, DISPOSITIF ET PLATEFORME ASSOCIES",
+  "abstract": "Procédé d’aide à la détection d’éléments, dispositif et plateforme associés La présente invention concerne un procédé d’aide à la détection d’éléments dans un environnement, comprenant : - l’acquisition d’une première image grand champ d’un environnement par un premier capteur (14A) ayant un premier champ de vision et une première résolution, - la génération d’une image fusion à partir de premières images petit champ de l’environnement acquises par un deuxième capteur (14B) ayant un deuxième champ de vision strictement inférieur au premier champ de vision et une deuxième résolution plus fine que la première résolution, - en réponse à la détection d’une différence relative à un élément sur une deuxième image grand champ acquise par le premier capteur (14A), par rapport à la première image grand champ, l’acquisition d’une deuxième image petit champ imageant la différence, et - la mise à jo"
+ },
+ {
+  "document_id": "FR3142020",
+  "filing_year": "2022",
+  "ipc_codes": "G06Q10/06 G06Q40/00 G06V30/10",
+  "title": "Procédé d’extraction Semi Automatique de données sensibles dans des documents, soumis à une stricte confidentialité de ces données",
+  "abstract": "L'invention concerne un procédé permettant d’extraire des données saisies dans un document tout en préservant la confidentialité de ces données. Le document dans lequel les données ont été saisies est envoyé dans un noyau sécurisé (27) où il est défiguré (30). Par l’intermédiaire d’une interface de pilotage (31), une personne vérificatrice peut saisir des identifiants permettant de déterminer la nature des données, et vérifier la cohérence d’images élémentaires extraites des données avec des caractères résultant de l’océrisation des données. Une fois ces vérifications effectuées, le noyau sécurisé (27) associe (57) les identifiants vérifiés aux données corrigées, permettant l’obtention d’un fichier de résultats vérifié (59). (Fig. 1)"
+ },
+ {
+  "document_id": "FR3140725",
+  "filing_year": "2022",
+  "ipc_codes": "H04N7/18 G06V10/70 G06V20/70",
+  "title": "système de surveillance",
+  "abstract": "L’invention a pour objet un système de surveillance comprenant : - une pluralité de caméras de surveillance (11, 12, 13, 14, 15, 16) aptes à fournir une pluralité de vidéos de surveillance ; - un dispositif de reconnaissance d’objet de surveillance (30) apte à reconnaitre des attributs d’un objet de surveillance à partir des vidéos de surveillance ; - un dispositif d’enquête (40) apte à recevoir un fichier d’enquête comportant une information indicative d’au moins un objet d’enquête et d’attributs de l’objet d’enquête ; - un premier module d’association (52) apte à associer une pluralité de vidéos de surveillance, pour lesquelles le dispositif de reconnaissance d’objet de surveillance (30) a détecté un objet de surveillance présentant des attributs correspondant aux attributs de l’objet d’enquête, en une première séquence de vidéos de surveillance ; et - un dispositif d’affichage (60) ap"
+ },
+ {
+  "document_id": "FR3145534",
+  "filing_year": "2023",
+  "ipc_codes": "B60W40/08 B60W50/14 G06V20/59 G08B23/00",
+  "title": "Procédé et dispositif de contrôle d’une interface homme-machine d’un système de surveillance d’attention d’un conducteur de véhicule",
+  "abstract": "La présente invention concerne un procédé et un dispositif de contrôle d’une IHM d’un système DMS destinée à être affichée sur un écran tactile du véhicule et étant contrôlé par un dispositif du véhicule. Le procédé génération (102, 105, 106) des signaux de commande d’affichage de contenus graphiques dans une première et deuxième zones de l’IHM suite à des actions tactiles d’un utilisateur du véhicule sur la première zone (103) et selon l’état de fonctionnement du système DMS (101) et du niveau d’attention du conducteur du véhicule (104), ces contenus graphiques étant représentatifs d’un niveau d’attention du conducteur du véhicule et de l’état de fonctionnement du système DMS. Figure pour l’abrégé : Figure 9"
+ },
+ {
+  "document_id": "FR3135552",
+  "filing_year": "2022",
+  "ipc_codes": "G06T15/08 G06V40/16",
+  "title": "Procédé de diagnostic de la peau par analyse faciale 3D",
+  "abstract": "Procédé de diagnostic de la peau par analyse faciale 3D L’invention a pour objet un procédé de modélisation d’un élément d’intérêt d’une zone de la peau d'un utilisateur comprenant (i) une acquisition d’au moins une image d’entrée RVB ou GRAYSCALE de la zone d’intérêt, (ii) une acquisition d’au moins une image d’entrée 2D haute ou moyenne résolution de la zone d’intérêt, (iii) une reconstruction de forme 3D de la zone d’intérêt de l’utilisateur. Figure 1"
+ },
+ {
+  "document_id": "FR3081068",
+  "filing_year": "2018",
+  "ipc_codes": "G06F3/00 A43B3/34 A43B5/14 A61B5/11 G16H50/00",
+  "title": "SYSTEME POUR L'ANALYSE DE LA TECHNIQUE DE PEDALAGE D'UN CYCLISTE ET PROCEDES ASSOCIES",
+  "abstract": "Dispositif d’analyse et de quantification de la technique de pédalage d’un utilisateur, basé sur une paire de semelles, chaque semelle comprenant un boitier électronique compact et miniaturisé, qui comprend une carte électronique contenant une plateforme inertielle composé notamment d’un accéléromètre et d’un gyroscope, servant à recueillir et traiter des données biomécaniques, les deux boitiers étant aptes à communiquer entre eux et avec un terminal externe afin de fournir à l’utilisateur des informations générales sur son activité de pédalage."
+ },
+ {
+  "document_id": "FR3149535",
+  "filing_year": "2023",
+  "ipc_codes": "B29C49/64 B29C49/68 G01J5/00 G06V10/00",
+  "title": "Unité de traitement thermique de préformes comprenant un système de sécurité contre l’exposition à un rayonnement",
+  "abstract": "Unité de traitement thermique de préformes comprenant un système de sécurité contre l’exposition à un rayonnement L’unité de traitement thermique (1) comprend une enceinte (4) au sein de laquelle défilent les préformes (2) selon un trajet (T) prédéfini et une paroi (6) émettrice comprenant au moins un élément d’émission d’un rayonnement électromagnétique, ladite enceinte (4) étant fermée au moins en partie par une paroi amovible (18) disposée dans une zone prédéfinie de l’enceinte (4). L’unité de traitement thermique comprend un système de sécurité comprenant un dispositif d’acquisition d’images (24) tourné vers ladite zone prédéfinie et un dispositif de traitement des images (26) acquises par ledit dispositif d’acquisition d’images (24), ledit dispositif d’acquisition d’images (24) étant agencé pour acquérir au moins une image de ladite zone prédéfinie et le dispositif de traitement (26"
+ },
+ {
+  "document_id": "FR3135811",
+  "filing_year": "2022",
+  "ipc_codes": "G06V10/12 G01C21/34 G06V10/70 G06V10/778",
+  "title": "Dispositif et procédé d'aide à la navigation basé sur l'imagerie monoculaire",
+  "abstract": "L’invention porte sur un dispositif d’aide à la navigation destiné à être embarqué sur un système mobile. Ce dispositif comprend : une caméra monoculaire apte à acquérir simultanément une première image d’une scène (In) avec une première profondeur de champ et au moins une deuxième image de la scène (If) avec une deuxième profondeur de champ inférieure à la première profondeur de champ, une unité d’estimation de profondeur (23) configurée pour déterminer une carte de profondeur (Dm) de la scène à partir de la première image de la scène et de l’au moins une deuxième image de la scène ; une unité de vision par ordinateur (24) configurée pour calculer une trajectoire de navigation à partir de la première image d’une scène et de la carte de profondeur de la scène. Figure pour l’abrégé : Figure 2"
+ },
+ {
+  "document_id": "FR3152185",
+  "filing_year": "2023",
+  "ipc_codes": "G06V10/764 G06T5/10 G06T5/30 G06T7/00 G06T7/11 G06T7/168 G06V10/26 G06V20/69",
+  "title": "Procédé et dispositif de traitement de données multidimensionnelles de microscopie pour la localisation de dislocations dans un échantillon",
+  "abstract": "Procédé et dispositif de traitement de données multidimensionnelles de microscopie pour la localisation de d isloc ations dans un échantillon Ce procédé s’applique sur un pavé à N dimensions de données d’entrée représentatives d’une partie de l’échantillon observé et comporte, pour chaque composante homogéne, l’obtention d’un pavé de gouttes super-résolu, comportant des gouttes représentatives d’une structure atomique d’une partie de l’échantillon observé, suivie d’au moins un parmi un premier traitement (46) d’application d’un filtrage spectral sur ledit pavé de gouttes super-résolu, et/ou un deuxième traitement (48) comportant un calcul de diagramme de diffraction super-résolu du pavé de gouttes super-résolu, et/ou un troisième traitement (50) comportant un calcul d’un tenseur de structure associé à au moins un sous-ensemble de points du pavé de gouttes super-résolu. Un pavé de signatu"
+ },
+ {
+  "document_id": "FR3146793",
+  "filing_year": "2023",
+  "ipc_codes": "A61B10/00 B01L3/00 B01L9/02 G06K7/10 G06T7/20 G06V10/00",
+  "title": "Procédé et dispositif d’anatomopathologie avec identification et suivi d’objets",
+  "abstract": "Procédé d’anatomopathologie comprenant une étape d’introduction d’un tissu dans un premier contenant pourvu d’un moyen de fermeture, une étape de fermeture du premier contenant après introduction du tissu, une étape de placement sur le premier contenant d’un identifiant du tissu introduit dans le premier contenant, une étape d’ouverture du premier contenant et d’extraction du tissu hors du premier contenant, une étape de déplacement d’au moins une partie du tissu extrait du premier contenant dans un deuxième contenant, le deuxième contenant portant un identifiant de la partie de tissu, le procédé étant caractérisé en ce qu’il comprend une identification et suivi d’objets par analyse d’un flux vidéo, l’ouverture du premier contenant étant détectée lors de cette identification et suivi d’objets, le procédé comprenant une étape de détection et lecture de l’identifiant placé sur le premier c"
+ },
+ {
+  "document_id": "FR3150622",
+  "filing_year": "2023",
+  "ipc_codes": "G06V40/12 G06T5/30 G06T7/10 G06V10/82",
+  "title": "Procédé de traitement d’une image d’épreuve, dispositif informatique et programme d’ordinateur associés.",
+  "abstract": "Procédé de traitement d’une image d’épreuve montrant une pluralité d’empreintes latentes, comprenant les étapes suivantes :- génération (E102) par un réseau de neurones d’une carte de segmentation sémantique comprenant, pour chaque bloc d’une pluralité de blocs de l’image d’épreuve, un score indicatif d’une probabilité d’existence d’une empreinte latente passant par le bloc,- génération (E104) d’une carte binaire estimant, pour chaque bloc de la pluralité de blocs, si le bloc montre ou non une partie d’empreinte latente,- détection (E106) d’une pluralité d’instances d’empreintes latentes à partir de la carte binaire,- Pour chaque instance de la pluralité d’instances, obtention (E108) d’un score agrégé par agrégation des scores associés aux blocs de la pluralité de blocs qui appartiennent à ladite instance,- Obtention (E110) d’une pluralité restreinte d’instances par restriction de la plu"
+ },
+ {
+  "document_id": "FR3156187",
+  "filing_year": "2023",
+  "ipc_codes": "F21V7/09 B60Q3/00 F21V13/00 F21W106/00 G06V10/14",
+  "title": "Module d’illumination et dispositif de surveillance des occupants associé",
+  "abstract": "L’invention concerne un module d’illumination comprenant au moins une source lumineuse (220) conçue pour émettre un faisceau lumineux (222) constitué d’un ensemble de rayons lumineux (228), chacune des sources lumineuses étant dotée d’une périphérie et un réflecteur (223) possédant au moins une surface réfléchissante (224R, 225R) agencée pour réfléchir au moins partiellement le faisceau lumineux (222). Selon l’invention, le réflecteur est configuré pour s’étendre seulement sur une partie de la périphérie de la source lumineuse, de manière à ménager un espace libre, la au moins une surface réfléchissante est agencée pour qu'après réflexion sur celle-ci, au moins une partie des rayons lumineux (228) du faisceau lumineux soit réfléchie en dehors du faisceau lumineux émis par la au moins une source lumineuse, la partie des rayons lumineux traversant alors l’espace libre ménagé en périphérie "
+ },
+ {
+  "document_id": "FR3098905",
+  "filing_year": "2019",
+  "ipc_codes": "G01J5/34 G06V30/144",
+  "title": "CAPTEUR ET PROCEDE DE CAPTURE DE MOTIF THERMIQUE A DOUBLE INTEGRATION",
+  "abstract": "Procédé de capture d’un motif thermique par un capteur comportant plusieurs pixels comprenant chacun un élément de mesure thermosensible, le procédé comportant, pour chaque pixel : - chauffage de l’élément de mesure ; - première lecture des charges électriques délivrées par le pixel pendant une première durée de mesure et donnant une première valeur de mesure x1 ; - deuxième lecture des charges électriques délivrées par le pixel pendant une deuxième durée de mesure et donnant une deuxième valeur de mesure x2 ; - calcul d’une différence x1 – α.x2, avec α nombre réel positif, et dans lequel plus de la moitié de la durée de chauffage est mise en œuvre pendant la première durée de mesure et moins de la moitié de la durée de chauffage est mise en œuvre pendant la deuxième durée de mesure. Figure pour l’abrégé : figure 7."
+ },
+ {
+  "document_id": "FR3170085",
+  "filing_year": "2024",
+  "ipc_codes": "G06V40/12 G06F21/32 G06Q20/40",
+  "title": "Procédé d’enrôlement biométrique à réalité augmentée",
+  "abstract": "L’invention concerne un procédé d’enrôlement biométrique, caractérisé en ce qu’il comprend la mise en œuvre des étapes suivantes : - obtention d’un flux vidéo montrant le voisinage d’un dispositif de capture (2) de données biométriques d’une main (3) ; - un utilisateur (4) présentant sa main auprès du dispositif (2) de capture en vue de réaliser un enrôlement biométrique, la main (3) apparaissant au sein du flux vidéo, obtention d’un masque virtuel de la main (3) à partir du flux vidéo; - génération d’une main virtuelle (13) à partir du masque virtuel, de façon à ce que la forme de la main virtuelle (13) corresponde à la forme de la main (3) de l’utilisateur (4); - intégration de la main virtuelle (13) générée dans le flux vidéo dans une position indiquant un positionnement théorique optimal de la main (3) de l’utilisateur (4), permettant un enrôlement optimal de l’utilisateur (4), vis-à"
+ },
+ {
+  "document_id": "FR3149712",
+  "filing_year": "2023",
+  "ipc_codes": "G06T7/00 G06V10/82",
+  "title": "DETECTION D’ANOMALIE DANS UNE PIECE AERONAUTIQUE",
+  "abstract": "L’invention concerne un procédé de détection d’anomalie dans plusieurs zones prédéfinies d’une même pièce aéronautique, comportant : - la fourniture d’une image à inspecter (Img) à un système de détection (300) comportant un réseau de neurones dorsal (BB) conçu pour fournir une représentation intermédiaire (RI) de l’image à inspecter (Img), et des réseaux de neurones de localisation (LA, LB), respectivement associés aux zones, et chacun conçu, à partir de la représentation intermédiaire (RI), pour rechercher une ou plusieurs anomalies et localiser chaque anomalie trouvée dans l’image à inspecter (Img) ; le système de détection (300) ayant été préalablement entraîné, pour chaque zone, par une fourniture, au réseau dorsal (BB), d’images d’entraînement, et à partir des images d’entrainement de la zone considérée, un ajustement adaptatif au cours duquel des paramètres du réseau dorsal (BB) e"
+ },
+ {
+  "document_id": "FR3167845",
+  "filing_year": "2024",
+  "ipc_codes": "A61B5/00 A61B5/01 A61B5/0205 A61B5/11 A61B5/16 A61B5/24 G16H50/20",
+  "title": "Procédé de détermination d’états physiologiques d’un opérateur, et programme d’ordinateur et système de détermination associés",
+  "abstract": "Procédé de détermination d’états physiologiques d’un opérateur, et programme d’ordinateur et système de détermination associés La présente invention concerne un procédé de détermination d’états physiologiques d’un operateur une première étape préliminaire (110) de détermination d’une matrice de correspondance entre un modèle mathématique permettant de déterminer un état physiologique de l’opérateur et un ensemble de types de données nécessaires à la mise en œuvre du modèle mathématique. Le procédé comprenant en outre les étapes suivantes : - vérification (220) de la disponibilité de chaque capteur (12) ; - lorsqu’un capteur (12) est indisponible, exclusion (240) de considération de chaque modèle mathématique utilisant le type de données correspondant à ce capteur (12), conformément à la matrice de correspondance ; - détermination (260) des états physiologiques de l’opérateur à partir des"
+ },
+ {
+  "document_id": "FR3134067",
+  "filing_year": "2022",
+  "ipc_codes": "B61L25/02 G06F40/00 G10L15/08",
+  "title": "Système de vidéoprotection pour un matériel roulant et procédé d’acquisition d’informations contextuelles pour un système de vidéoprotection.",
+  "abstract": "Système de vidéoprotection pour un matériel roulant et procédé d’acquisition d’informations contextuelles pour un système de vidéoprotection L’invention porte principalement sur un système de vidéoprotection (1) pour un matériel roulant ferroviaire (2), comprenant au moins un dispositif d’acquisition d’images et de génération d’au moins un signal vidéo (5), caractérisé en ce qu’il comprend au moins un dispositif d’acquisition sonore (3) prévu pour acquérir au moins un signal audio diffusé dans le matériel roulant (2), et des moyens de traitement comportant au moins un enregistreur et un espace de stockage des signaux audio et vidéo acquis, lesquels moyens de traitement sont configurés pour extraire des données contextuelles à partir du signal audio acquis sur une période de temps déterminée et pour associer lesdites données contextuelles avec une partie du signal vidéo acquis durant la p"
+ },
+ {
+  "document_id": "FR3139403",
+  "filing_year": "2022",
+  "ipc_codes": "G06V20/56 B60W50/14 G06V20/59 G08G1/16 H04W4/44",
+  "title": "Détection d’une utilisation interdite d’une voie de covoiturage",
+  "abstract": "Détection d’une utilisation interdite d’une voie de covoiturage par un véhicule (1) utilisant une unité de contrôle télématique (3) pour générer un signal d’utilisation (S2) interdite de la voie de covoiturage permettant de sanctionner automatiquement l’infraction. Figure 2"
+ },
+ {
+  "document_id": "FR3168383",
+  "filing_year": "2024",
+  "ipc_codes": "B61L23/04 G06V10/764 G06V20/58",
+  "title": "Procédé de détection d’obstacle sur une voie, programme d’ordinateur et dispositif de détection d’obstacle associé",
+  "abstract": "L’invention concerne un procédé (2) de détection d’obstacle sur une voie, le procédé étant mis en œuvre par ordinateur et comprenant, pour au moins une image courante représentative de la voie, les étapes : mise en œuvre (32) d’un modèle de détection d’objets ouverte pour :détecter la présence ou non d’un objet dans une région d’intérêt de l’image courante ; etle cas échéant, affecter l’objet détecté à l’une parmi : une classe d’objets connus non critiques, une classe d’objets connus critiques et une classe d’objets inconnus ; si une classe attribuée à l’objet détecté par le modèle de détection d’objets ouverte est une classe d’objets connus critiques ou une classe d’objets inconnus, génération (36) d’un signal d’alerte indicatif de la présence d’un obstacle sur la voie. Figure 1"
+ },
+ {
+  "document_id": "FR3158484",
+  "filing_year": "2024",
+  "ipc_codes": "B60W50/14 B60W30/14 G05D1/43 G06V20/58",
+  "title": "Procédé et dispositif de contrôle de la vitesse d’un véhicule comprenant un système de régulation de vitesse prédictif",
+  "abstract": "La présente invention concerne un procédé et un dispositif de contrôle de vitesse d’un véhicule embarquant un système de régulation de vitesse prédictif, dit système PCC, et un système d’affichage relié en communication au système PCC. À cet effet, des données représentatives d’une limite de vitesse maximale autorisée sur une portion de route sont reçues. La limite de vitesse maximale autorisée est assignée comme vitesse de consigne du système PCC. Un contenu graphique (34) est affiché sur un dispositif d’affichage (20) du système d’affichage pour indiquer une option d’annulation de l’assignation pendant une durée déterminée à compter de l’assignation. La vitesse du véhicule est contrôlée via le système PCC en fonction de la vitesse de consigne. Figure pour l’abrégé : Figure 3"
+ },
+ {
+  "document_id": "FR3104935",
+  "filing_year": "2019",
+  "ipc_codes": "A61B5/02 A61B5/08 A61B5/103 A61B5/16 G06F17/40 G09B9/00 G16H20/00 G16H50/70",
+  "title": "PROCEDE ET DISPOSITIF D'AIDE AU SUIVI DES ETATS COGNITIFS D'UN INDIVIDU",
+  "abstract": "L’invention concerne un dispositif et un procédé mis en œuvre par ordinateur, d’aide au suivi des états d’un individu opérant sur un système complexe pendant une mission. Le procédé comprend au moins des étapes pour : - collecter régulièrement pendant la mission, des données relatives à l’état du système complexe et de son environnement, des données relatives au contexte de la mission, et des données physiologiques relatives à l’opérateur ; - déterminer à partir des données collectées, d’une part des paramètres de contextualisation, et d’autre part un état instantané individuel de l’opérateur ; - faire une analyse de conformité intra-personnelle par rapport à ses propres états de référence individuels antérieurs, à partir des paramètres de contextualisation et de l’état instantané individuel de l’opérateur ; - faire une analyse de conformité interpersonnelle par rapport à des états de ré"
+ },
+ {
+  "document_id": "FR3146740",
+  "filing_year": "2023",
+  "ipc_codes": "G06F21/32 G06T1/40 G06V40/13",
+  "title": "procédé d’estimation d’une distance inter-crêtes se rapportant à une empreinte digitale",
+  "abstract": "Procédé comprenant: génération (110) d’une carte de classification comprenant, pour chaque bloc faisant partie d’une pluralité de blocs d’une image d’épreuve et pour chaque classe d’une pluralité de classes de distances en pixels, un score indicatif d’une probabilité d’existence dans l’image d’épreuve d’un segment passant par le bloc et dont la longueur en pixels constitue une distance inter-crêtes d’une empreinte digitale incluse dans la classe, génération (112) d’une carte de distances comprenant, pour chaque bloc de la pluralité de blocs, une distance inter-crêtes locale en pixels estimée pour le bloc, et estimation (118) d’une distance inter-crêtes moyenne en pixels de l’empreinte digitale d’épreuve à partir de la carte de distances inter-crêtes, l’estimation (118) comprenant une sélection, dans la carte de distances inter-crêtes, de distances inter-crêtes locales d’intérêt selon un "
+ },
+ {
+  "document_id": "FR3053138",
+  "filing_year": "2016",
+  "ipc_codes": "G06F3/0484 G06F3/0482 G06F40/143",
+  "title": "PROCEDE D'EDITION AUTOMATISEE D'UN BLOC D'UN TEMPLATE INFORMATIQUE",
+  "abstract": ""
+ },
+ {
+  "document_id": "FR3125610",
+  "filing_year": "2021",
+  "ipc_codes": "G06F3/048 A45D44/00 G06F111/18 G06T1/00 G06T13/40 G10L15/22",
+  "title": "MAQUILLEUR NUMÉRIQUE",
+  "abstract": "MAQUILLEUR NUMÉRIQUE L’invention concerne un système de maquilleur numérique comportant un dispositif mobile, un système de base de données stockant des informations de routine cosmétique, des styles de maquillage communs, des produits cosmétiques pour des types de peau et une ethnicité, et des préférences de style d’utilisateur d’un utilisateur. Le dispositif mobile comporte une interface utilisateur pour interagir avec un maquilleur numérique. Le maquilleur numérique réalise un dialogue interactif avec l’utilisateur afin de capturer des besoins de l’utilisateur, notamment des types de style de maquillage, un style intérieur ou extérieur, un état de peau, des zones à problème de visage, des particularités favorites de visage. La circuiterie de calcul analyse l’image de visage de l’utilisateur pour identifier des parties de visage, analyse l’image de visage pour déterminer des caractéris"
+ },
+ {
+  "document_id": "FR3167538",
+  "filing_year": "2024",
+  "ipc_codes": "A61B8/00 G06T7/00 G16H50/30",
+  "title": "PROCEDE ET SYSTEME D’IMAGERIE DE PERFUSION",
+  "abstract": "PROCEDE ET SYSTEME d’IMAGERIE DE PERFUSION Procédé d’imagerie de perfusion dans une région d’intérêt d’un individu, le procédé comprenant un procédé de traitement mis en œuvre par ordinateur, le procédé de traitement comprenant : Générer des courbes intensité-temps à partir d’intensités de pixel/voxels de N blocs de J images élémentaires ultrasonores de la région d’intérêt générées à partir de données brutes ultrasonores, Identifier une courbe intensité-temps de référence d’une zone de référence prédéterminée de la région d’intérêt,Générer au moins un indicateur de perfusion à partir de la courbe d’intensité temps de référence. Figure pour l’abrégé : [FIG.1]"
+ },
+ {
+  "document_id": "FR3147647",
+  "filing_year": "2023",
+  "ipc_codes": "G06T7/30 B60W40/02 G06V10/82 G06V20/56",
+  "title": "Procédé et dispositif de détermination d’un masque de visibilité par un système de vision embarqué dans un véhicule.",
+  "abstract": "Procédé ou dispositif mettant en œuvre un procédé de détermination d’un masque de visibilité par système de vision embarqué dans un véhicule (10), le système de vision comprenant au moins une caméra (11) disposée de manière à acquérir une image d’une scène selon un point de vue déterminé, le procédé étant caractérisé en ce qu’il comprend les étapes de réception de première et deuxième images, des étapes de détermination de caractéristiques géométriques associant les pixels des première et deuxième images, la reconstruction d’images à partir des images reçues et des caractéristiques géométriques déterminées et la détermination d’erreurs de reconstruction par comparaison aux images reçues. Un masque de visibilité associé aux pixels de la première image est déterminé à partir des erreurs de reconstruction déterminées par comparaison des erreurs à des valeurs seuil prédéfinies. Figure pour l"
+ },
+ {
+  "document_id": "FR3145324",
+  "filing_year": "2023",
+  "ipc_codes": "B60R1/30 B60K35/00 B60W50/14 G06V20/58",
+  "title": "Gestion d’une fonctionnalité d’assistance à la vision nocturne fournie par un système d’aide la conduite d’un véhicule automobile",
+  "abstract": "L’invention porte sur un procédé de commande d’une fonctionnalité d’assistance à la vision nocturne fournie par un système d’aide à la conduite (2) d’un véhicule automobile (1). L’invention concerne également un dispositif (100) mettant en œuvre un tel procédé ainsi qu’un véhicule automobile comprenant un tel dispositif. Figure pour l’abrégé : 1"
+ }
+]
