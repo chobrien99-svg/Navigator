@@ -1,0 +1,51 @@
+rank_2025,rank_2024,name,category,fr_applications_2025
+1,1,STELLANTIS,grande_entreprise,1294
+2,2,SAFRAN,grande_entreprise,1266
+3,6,RENAULT GROUP,grande_entreprise,746
+4,3,L'OREAL,grande_entreprise,714
+5,5,CEA (COMMISSARIAT A L'ENERGIE ATOMIQUE ET AUX ENERGIES ALTERNATIVES),etablissement_public,568
+6,4,VALEO,grande_entreprise,457
+7,7,CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE,etablissement_public,350
+8,8,AIRBUS,grande_entreprise,295
+9,11,ORANGE,grande_entreprise,288
+10,9,THALES,grande_entreprise,246
+11,12,STMICROELECTRONICS,grande_entreprise,217
+12,10,MICHELIN,grande_entreprise,212
+13,13,AIR LIQUIDE,grande_entreprise,190
+14,16,SEB S.A.,grande_entreprise,163
+15,14,SAINT-GOBAIN,grande_entreprise,161
+16,19,IFP ENERGIES NOUVELLES,etablissement_public,152
+17,18,GROUPE ARKEMA,grande_entreprise,125
+18,15,FORVIA,grande_entreprise,123
+19,17,TOTALENERGIES,grande_entreprise,113
+20,34,SIDEL PARTICIPATIONS,grande_entreprise,110
+21,21,SCHAEFFLER,grande_entreprise,95
+22,25,EDF (GROUPE),grande_entreprise,70
+23,23,GAZTRANSPORT ET TECHNIGAZ (GTT),eti,68
+24,28,INGENICO,grande_entreprise,67
+25,22,GROUPE SOITEC,eti,66
+26,36,ACC - AUTOMOTIVE CELLS COMPANY SE,eti,65
+27,31,IDEMIA,grande_entreprise,64
+28,26,CEVA SANTE ANIMALE,grande_entreprise,63
+29,28,UNIVERSITE GRENOBLE ALPES,etablissement_public,60
+30,30,SAGEMCOM,grande_entreprise,57
+31,27,INSTITUT NATIONAL DE LA SANTE ET DE LA RECHERCHE MEDICALE,etablissement_public,47
+31,20,ROBERT BOSCH GMBH,grande_entreprise,47
+33,47,DECATHLON,grande_entreprise,44
+34,24,CONTINENTAL,grande_entreprise,43
+35,33,SKF,grande_entreprise,42
+35,35,UNIVERSITE DE BORDEAUX,etablissement_public,42
+37,37,SUEZ,grande_entreprise,41
+37,38,UNIVERSITE CLAUDE BERNARD LYON 1 (UCBL),etablissement_public,41
+39,40,GROUPE SOMFY,grande_entreprise,39
+39,43,LVMH,grande_entreprise,39
+41,NC,BEIJING ROBOROCK TECHNOLOGY CO. LTD.,grande_entreprise,38
+41,40,FIVES,grande_entreprise,38
+41,40,GROUPE SNCF,grande_entreprise,38
+41,49,UNIVERSITE PARIS-SACLAY,etablissement_public,38
+45,NC,LABORATOIRES PIERRE FABRE,grande_entreprise,35
+46,NC,INSTITUT POLYTECHNIQUE DE BORDEAUX,etablissement_public,30
+46,47,VERKOR,eti,30
+48,NC,APTAR,grande_entreprise,27
+49,NC,ARAYMOND,grande_entreprise,25
+49,NC,ARIANEGROUP,grande_entreprise,25

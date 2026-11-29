@@ -53,14 +53,24 @@ After about 100 calls the API began answering every request with:
 
 `HTTP 429 — "You have exhausted your API Request Quota"`
 
-No numeric quota is documented and the reset window is unknown (hourly, daily or monthly). This changes the plan:
+The 2021 technical PDF gives no number. It mentions quotas only to say that an `x-forwarded-for` header is "indispensable pour la gestion des quotas utilisateurs", and its list of error codes leaves out 429.
+
+**Measured on 29 November 2026:** about 25 minutes after the cutoff, one test call worked again. The response headers state the limits:
+
+- `X-Rate-Limit-Remaining: 99`, which means **100 requests per window**
+- `X-Size-Limit-Remaining: 49999999`, which means **about 50 MB of responses per window**
+
+The window is under 30 minutes and is probably one hour (calls began at about 13:50 UTC and were refused from 14:06). That needs confirming by watching the header. Plan for 100 calls per hour, and read `X-Rate-Limit-Remaining` on every response so the run stops before it hits zero.
+
+This changes the plan:
 
 - The brief's month-by-code slicing (about 600 queries per collection) **is not needed and would not fit the quota**. Since there is no pagination ceiling, the whole wide set for one collection and one year is a few pages of 500.
 - Reading SIREN from full records means one call per application (thousands). That does not fit either. Cheaper options: (a) one `[DESI=<siren>]` count query per organisation for the top-50 denominators and the Navigator match; (b) match applicant names (`DENM`) to SIREN locally.
 
 ## Not checked yet
 
-- INPI's Swagger page and palmaresbrevets.inpi.fr are blocked by this environment's network rules, so the top-50 list has not been fetched.
+- INPI's Swagger page and palmaresbrevets.inpi.fr are blocked by this environment's network rules. The top 50 has been transcribed from the 3 March 2026 press release instead, into `palmares_2025_top50.csv` (it has 9 public institutions and 4 ETIs, as the release says).
+- The PDF says patent families are not in the API; they come from the EPO's OPS service. Matching FR, EP and WO filings of the same invention would need OPS or a per-record notice call (the notice carries `family-id`).
 - `CPC` versus `IPCR`: which scheme INPI's `IPCR` field holds (the full record lists CPC symbols from the EPO) and why `CPC=G06N` gives fewer hits.
 - Code definitions against the current CPC/IPC schemes.
 - The full keyword validation query, without accents.
