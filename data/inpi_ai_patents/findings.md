@@ -136,6 +136,10 @@ Total counts were checked against INPI where possible: Renault had 568 published
 Source: INPI, *Palmarès 2023 des déposants et titulaires de brevets auprès de l'INPI*, pages 2 and 8 (methodology annex).
 
 - **The method changed with the 2023 edition.** The ranking is now "établi par rapport au nombre de dépôts de demandes de brevet sur une année civile entière et non plus sur les publications des demandes accessibles au public 18 mois après le dépôt". Earlier editions ranked applications *published* in the year. INPI's stated reason is to show the volume of inventions protected during the year just ended. The report does not say the old method undercounted.
+- **How INPI's website dates the change.** The site says: "jusqu'en 2023, les classements des déposants à l'INPI ont été établis par rapport au nombre de demandes de brevet publiées sur une année civile entière … Depuis 2024, l'INPI adopte une nouvelle méthodologie puisque le palmarès est établi par rapport au nombre de dépôts de demandes de brevet sur une année civile entière". The site dates rankings by the year they were *released*; this note dates them by the year of the *data*. It is the same change:
+  - The last publication-based ranking covers 2022 data and was released in May 2023.
+  - The first filing-based ranking covers 2023 data and was released in April 2024.
+  - Rankings for data years 2023 onward are on the same basis as this dataset (filing date). Earlier ones are not.
 - **What is counted:**
   - Applications filed at INPI by legal persons (companies, research bodies, universities) between 1 January and 31 December, including utility certificates and provisional applications.
   - National route only: "Les demandes européennes (EP) et les demandes internationales (PCT) … ne sont pas comptabilisées dans ce palmarès national."
