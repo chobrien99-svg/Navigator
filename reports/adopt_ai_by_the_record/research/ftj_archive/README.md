@@ -65,3 +65,52 @@ and public procurement is hard.
    each is described with its own definition.
 3. **The "91% under €100k" figure** fits the procurement data in section 7 and could be
    tested against the DECP join (share of start-up contracts below €100k).
+
+## Follow-up, 29 November 2026
+
+### The €2 billion figure
+
+- **June 2025 milestone (confirmed, secondary source).** Maddyness, 13 June 2025: "le milliard
+  d'euros mobilisés par dix grands groupes français (ADP, AXA, BPCE, CMA CGM, Capgemini, EDF,
+  FDJ United, Orange, SNCF et Sopra Steria) à destination des startups et scaleups tricolores de
+  2024 à 2026" — money *mobilised* (committed) by ten groups for 2024–2026, not purchases made.
+  Same article: the goal is to go from €6bn of public and private orders in 2022 to €12bn;
+  600 companies (100 large groups) and 90 institutional partners signed up; 12,000 introductions.
+  https://www.maddyness.com/2025/06/13/je-choisis-la-french-tech-le-cap-du-milliard-deuros-mobilises-par-10-grands-groupes-franchi-en-grande-pompe-a-vivatech/
+- **June 2026 milestone (primary source located, not yet read).** Mission French Tech press
+  release of 17 June 2026, "Je choisis la French Tech franchit le cap des 2 milliards d'euros et
+  s'étend à toute l'Europe":
+  https://lafrenchtech.gouv.fr/app/uploads/2026/06/805_-_CP_-_Je_choisis_la_French_Tech_franchit_le_cap_des_2_milliards_deuros_et_setend_a_toute_lEurope.pdf
+  A search-engine summary of it says 23 large groups "s'engagent collectivement à dépasser
+  2 milliards d'euros d'achats" (commit collectively to exceed €2bn of purchases) and that nine
+  groups joined (Safran, Eutelsat, Atos, Bouygues Construction, Groupe Rocher, Fnac Darty,
+  Crédit Agricole S.A., Groupama…). **Quote the PDF itself before publishing.**
+- **Conclusion so far:** both milestones are commitments by a small set of large groups, not
+  realised spending. The report's wording ("pledges, most recently €2 billion from 23 large
+  groups, but no update on spending") fits; FTJ's July 2026 line "more than €2 billion in
+  contracts have now been signed" does not.
+
+### The "91% of public deals under €100,000" claim
+
+Primary source: Médiateur des entreprises, *Observatoire des relations entre start-ups et grands
+comptes*, 2nd edition (Bercy, February 2026), https://www.economie.gouv.fr/node/3239043 — not yet
+read, so its data source and counting rule are unknown.
+
+Test against DECP (file of 29 November 2026, current versions, notified 2019 to date, one row per
+contract, amounts flagged as anomalous or missing excluded):
+
+| Contracts | Number | Under €100k | Under €40k | Median amount |
+|---|---:|---:|---:|---:|
+| All published contracts | 1,772,614 | 47.3% | 20.7% | €108,398 |
+| Held by Navigator start-ups | 12,044 | 37.7% | 15.3% | €162,170 |
+| Held by venture-backed start-ups | 6,844 | 38.1% | 15.9% | €162,344 |
+| Venture-backed, excluding framework agreements | 3,349 | 49.8% | 22.2% | €100,000 |
+
+By year, start-up contracts under €100k: 2019 49%, 2022 39%, 2023 33%, 2025 36%.
+
+DECP cannot reproduce 91%. That is expected rather than a contradiction: buyers only have to
+publish contracts from €40,000 excluding tax (so most small purchases are missing), and framework
+agreements are published at their ceiling. A 91% share almost certainly counts every purchase,
+for example from invoice or spending data. **Consequence for the report:** the "double by 2027"
+block in section 7 counts DECP contracts, so it sees the larger contracts only and misses most
+start-up deals by number. Say so in that block's caveat.
