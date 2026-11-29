@@ -37,7 +37,7 @@ for k, (siren, name, orig) in nav.items():
                  'FR_wide': v['FR'], 'EP_wide': v['EP'], 'WO_wide': v['WO'], 'all_wide': v['total'], 'all_core': v['core'],
                  'all_wide_2022_2025': v['since2022'],
                  'match_basis': 'exact name after removing legal forms, vs Navigator organization or legal name'
-                 + ('; weak: generic name, check' if orig in ('MEDTECH',) else '') + ('; matched by hand (Navigator spells it differently)' if orig in ('ANOTHER BRAIN','DENTAL MONITORING','GRAI MATTER LABS') else '') + ('; two SIRENs in Navigator' if '/' in siren else '')})
+                 + ('; weak: generic name, check' if orig in ('MEDTECH',) else '') + ('; matched by hand (Navigator spells it differently)' if orig in ('ANOTHER BRAIN','DENTAL MONITORING','GRAI MATTER LABS','SUBSTRATE HD','DIGITAL FOR MENTAL HEALTH','OSO AI') else '') + ('; added to Navigator 2026-11-29 (phase44)' if orig in ('MYSCRIPT','ID4US','UNISSEY','KERQUEST','ZHOR TECH','OSO AI') else '') + ('; two SIRENs in Navigator' if '/' in siren else '')})
 rows.sort(key=lambda x: -x['all_wide'])
 w = csv.DictWriter(open(OUT + '/navigator_matches.csv', 'w', newline=''), fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
 
