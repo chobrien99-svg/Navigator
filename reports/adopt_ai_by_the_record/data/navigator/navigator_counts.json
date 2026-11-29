@@ -1,0 +1,5 @@
+{
+ "startups_with_siren": 6451,
+ "startups_without_siren": 3908,
+ "source": "France Navigator (Supabase project oxqpmtttgicvxmesrjzy), count queries in sql/navigator_startups.sql, run 29 November 2026."
+}

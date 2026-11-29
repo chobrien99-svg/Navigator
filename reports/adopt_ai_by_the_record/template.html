@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Adopt AI by the Record</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Serif:ital,wght@0,400;0,500;1,400&display=swap">
+<style>
+/* Layout: long-read column in the France Navigator style; evidence panels (charts, tables) sit wider than the prose; sticky section nav */
+:root{
+  --bg:#f4f5f7; --panel:#ffffff; --fg:#161b22; --muted:#56606c; --rule:#d8dce2; --soft:#eceff3;
+  --accent:#1d4f7a; --accent-soft:#e2ebf4; --warm:#a3472b; --warm-soft:#f6e6df;
+  --series:#257de0; --deemph:#aab3bd; --grid:#e3e7ec;
+  --ok:#24613f; --ok-bg:#e1efe6; --mid:#7e5410; --mid-bg:#f4e9d6; --low:#9b3b2e; --low-bg:#f6e3df;
+  --display:"IBM Plex Sans Condensed","Arial Narrow",system-ui,sans-serif;
+  --serif:"IBM Plex Serif",Georgia,"Times New Roman",serif;
+  --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f1318; --panel:#171c23; --fg:#e6eaef; --muted:#9aa5b1; --rule:#2a313b; --soft:#1e242c;
+  --accent:#8db8e3; --accent-soft:#1b2a3a; --warm:#e79a7d; --warm-soft:#3a2420;
+  --series:#338ced; --deemph:#55606c; --grid:#262d36;
+  --ok:#8fd3ad; --ok-bg:#1d3226; --mid:#e3b56a; --mid-bg:#33291a; --low:#ee9a8c; --low-bg:#3a221e; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1318; --panel:#171c23; --fg:#e6eaef; --muted:#9aa5b1; --rule:#2a313b; --soft:#1e242c;
+  --accent:#8db8e3; --accent-soft:#1b2a3a; --warm:#e79a7d; --warm-soft:#3a2420;
+  --series:#338ced; --deemph:#55606c; --grid:#262d36;
+  --ok:#8fd3ad; --ok-bg:#1d3226; --mid:#e3b56a; --mid-bg:#33291a; --low:#ee9a8c; --low-bg:#3a221e; color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--sans);font-size:15px;line-height:1.55}
+.wrap{max-width:1060px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left,0px)) 72px;display:grid;gap:56px}
+a{color:var(--accent);text-underline-offset:2px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+p{margin:0}
+.kicker{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.hero{display:grid;gap:18px;padding-top:44px}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(40px,8vw,72px);line-height:.98;margin:0;letter-spacing:-.01em;text-wrap:balance}
+.dek{font-family:var(--display);font-weight:500;font-size:clamp(20px,3vw,26px);line-height:1.25;max-width:40ch;color:var(--muted);text-wrap:balance}
+.lede{display:grid;gap:14px;font-family:var(--serif);font-size:18.5px;line-height:1.65;max-width:66ch}
+.draft{border-left:4px solid var(--warm);background:var(--warm-soft);padding:12px 16px;display:grid;gap:4px;max-width:76ch;font-size:14px}
+.draft b{font-family:var(--display);font-size:15px;letter-spacing:.02em;text-transform:uppercase;color:var(--warm)}
+nav.toc{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-block:1px solid var(--rule);margin-inline:-16px;padding:8px 16px;overflow-x:auto;white-space:nowrap}
+nav.toc a{font-family:var(--mono);font-size:12px;text-decoration:none;color:var(--muted);padding:4px 8px;border-radius:3px;display:inline-block}
+nav.toc a:hover{color:var(--fg);background:var(--soft)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule)}
+.fact{background:var(--panel);padding:14px 16px;display:grid;gap:4px;align-content:start}
+.fact b{font-family:var(--display);font-size:32px;line-height:1;font-variant-numeric:tabular-nums}
+.fact span{color:var(--muted);font-size:13px}
+section{display:grid;gap:18px;scroll-margin-top:56px}
+section>*{min-width:0;max-width:100%}
+.sec-head{display:grid;gap:8px;border-top:3px solid var(--fg);padding-top:14px}
+.sec-head .kicker{color:var(--accent)}
+h2{font-family:var(--display);font-weight:700;font-size:clamp(28px,4.4vw,40px);line-height:1.05;margin:0;text-wrap:balance}
+h3{font-family:var(--display);font-weight:600;font-size:20px;line-height:1.2;margin:0;text-wrap:balance}
+.intro{font-family:var(--serif);font-size:17.5px;line-height:1.65;max-width:66ch;display:grid;gap:12px}
+.note{font-size:13.5px;color:var(--muted);max-width:76ch}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.grid2>*{min-width:0}
+.card{background:var(--panel);border:1px solid var(--rule);padding:16px 18px;display:grid;gap:8px;align-content:start;min-width:0}
+.card.feature{border-top:3px solid var(--accent)}
+.card p{font-size:14.5px}
+.panel{background:var(--panel);border:1px solid var(--rule);padding:18px;display:grid;gap:12px;min-width:0}
+.panel .sub{font-size:13.5px;color:var(--muted)}
+.chart{position:relative;width:100%;min-width:0}
+.chart svg{display:block;width:100%;height:auto;overflow:visible}
+.chart text{font-family:var(--sans);font-size:12.5px;fill:var(--fg)}
+.chart text.ax{font-family:var(--mono);font-size:11px;fill:var(--muted)}
+.chart text.val{font-family:var(--mono);font-size:11.5px;fill:var(--fg);font-variant-numeric:tabular-nums}
+.chart .grid{stroke:var(--grid);stroke-width:1}
+.chart .base{stroke:var(--rule);stroke-width:1}
+.chart .target{stroke:var(--warm);stroke-width:1.5;stroke-dasharray:4 3}
+.chart text.tlabel{fill:var(--warm);font-family:var(--mono);font-size:11px}
+.chart .hit{fill:transparent}
+.tip{position:absolute;pointer-events:none;background:var(--fg);color:var(--bg);font:400 12px/1.45 var(--sans);padding:7px 9px;border-radius:4px;max-width:260px;z-index:6}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12.5px;color:var(--muted)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.legend i.line{height:0;border-top:2px dashed var(--warm);width:16px;border-radius:0;vertical-align:3px}
+.chip{display:inline-block;font-family:var(--mono);font-size:11px;letter-spacing:.03em;padding:2px 7px;border-radius:3px;white-space:nowrap;font-weight:500}
+.c-off{color:var(--ok);background:var(--ok-bg)} .c-press{color:var(--mid);background:var(--mid-bg)} .c-low{color:var(--low);background:var(--low-bg)}
+.tbl{overflow-x:auto;border:1px solid var(--rule);background:var(--panel);max-width:100%}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:9px 12px;border-bottom:1px solid var(--rule)}
+th{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:500;background:var(--soft)}
+tr:last-child td{border-bottom:0}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td small{color:var(--muted);display:block;margin-top:2px}
+td.date{font-family:var(--mono);font-size:12.5px;white-space:nowrap;color:var(--muted)}
+details{background:var(--panel);border:1px solid var(--rule);min-width:0}
+details>summary{cursor:pointer;list-style:none;padding:12px 16px;font-weight:600;font-size:14.5px;display:flex;gap:10px;align-items:center}
+details>summary::-webkit-details-marker{display:none}
+details>summary::before{content:"+";font-family:var(--mono);width:18px;height:18px;display:inline-grid;place-items:center;border:1px solid var(--rule);border-radius:3px;color:var(--accent);flex:none}
+details[open]>summary::before{content:"−"}
+details>summary small{font-weight:400;color:var(--muted);font-size:13px}
+details .body{padding:0 16px 16px;display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
+ul.plain{margin:0;padding-left:1.1rem;display:grid;gap:8px;max-width:72ch}
+footer{border-top:1px solid var(--rule);padding-top:18px;font-size:13px;color:var(--muted);display:grid;gap:10px}
+footer h3{font-size:16px;color:var(--fg)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+  <div class="kicker">French Tech Journal · France Navigator · Draft of 29 November 2026</div>
+  <h1>Adopt AI by the Record</h1>
+  <p class="dek">What France's companies say about AI on stage this week, and what public records show they have done</p>
+  <div class="lede">
+    <p>The Adopt AI summit opens at the Grand Palais on 3 December with 328 sessions on how large organisations should put AI to work. We checked the summit's themes against public records: the programme itself, Eurostat's business survey, France's database of company labour agreements, court rulings, procurement data, EU and national research funding, the national archive of research papers and the patent office's records, plus FTJ's own funding database.</p>
+    <p>The records show a country where large companies have caught up with Germany, small ones have not, and the bargaining over what AI means for employees is happening almost entirely off stage. In the patent office, French AI filings have risen nineteen-fold since 2016, yet for most of the country's biggest patent filers AI is still a sideline.</p>
+  </div>
+  <div class="draft"><b>Draft for review</b><p>Figures come from the sources named in each section and were computed on 28 and 29 November 2026. Nothing here has been through FTJ fact-checking. Items that need a human check before publication are listed in the method section.</p></div>
+</header>
+
+<nav class="toc" aria-label="Sections">
+  <a href="#stage">On stage</a><a href="#gap">Adoption gap</a><a href="#bargaining">Bargaining table</a><a href="#ties">Corporate ties</a><a href="#lab">In the lab</a><a href="#patents">Patents</a><a href="#state">State as buyer</a><a href="#y2027">2027</a><a href="#method">Method</a>
+</nav>
+
+<section id="keyfacts">
+  <div class="facts">
+    <div class="fact"><b>58%</b><span>of French companies with 250+ staff used AI in 2025. The 2030 target is 100%</span></div>
+    <div class="fact"><b>17%</b><span>of those with 10 to 249 staff did. The target is 80%</span></div>
+    <div class="fact"><b>772</b><span>company labour agreements mention AI. About 15 are about AI</span></div>
+    <div class="fact"><b>0 of 328</b><span>summit session titles mention unions, social dialogue or works councils</span></div>
+    <div class="fact"><b>309</b><span>machine-learning patent applications French organisations filed at INPI in 2024, up from 16 in 2016</span></div>
+    <div class="fact"><b>2.7%</b><span>of French patent filing at INPI was AI in 2024. At Stellantis, the biggest AI filer, it was 3.8% in 2023 to 2025</span></div>
+    <div class="fact"><b>0</b><span>public contracts held in Mistral AI's own name since 2023, in the published records</span></div>
+  </div>
+</section>
+
+<section id="stage">
+  <div class="sec-head"><div class="kicker">1 · On stage</div><h2>What the industry is talking about at Adopt AI</h2></div>
+  <div class="intro">
+    <p>The programme lists <span data-v="prog.sessions"></span> sessions, <span data-v="prog.speakers"></span> speakers and about 480 organisations across nine stages and roughly 111 hours. Agents are the dominant subject. Nearly one session title in five uses the word.</p>
+    <p>Workforce questions get far less room. Ten titles mention skills, jobs, training or the workforce, and none mentions unions, social dialogue or works councils. The "AI for People" track has 13 sessions and 4.3 hours, about 4% of stage time.</p>
+  </div>
+  <div class="panel">
+    <div><h3>Subjects named in session titles</h3><p class="sub">Number of the 328 session titles matching each subject. A title can match more than one.</p></div>
+    <div class="chart" id="c-themes"></div>
+  </div>
+  <div class="grid2">
+    <div class="panel"><div><h3>Sessions by track</h3><p class="sub">As tagged by the organiser.</p></div><div class="chart" id="c-tracks"></div></div>
+    <div class="panel"><div><h3>Most speaker slots</h3><p class="sub">Speaker appearances by organisation. Artefact is the organiser.</p></div><div class="chart" id="c-orgs"></div></div>
+  </div>
+  <p class="note">Source: adoptai.artefact.com programme, read on 29 November 2026. The site listed 311 sessions a day earlier. Subjects are matched on English keywords in titles only, so a session can cover a subject without being counted.</p>
+</section>
+
+<section id="gap">
+  <div class="sec-head"><div class="kicker">2 · The adoption gap</div><h2>Large French firms have caught up. Small ones are far from the target</h2></div>
+  <div class="intro">
+    <p>At last year's summit the government set adoption goals for 2030: every large company, 80% of small and mid-sized ones and half of very small firms using AI. Eurostat's 2025 business survey is the latest measure, and it was taken before the targets were announced. It is the starting line.</p>
+    <p>France's large companies sit at 58%, level with Germany and just above the EU average. Companies with 10 to 249 staff are at 17%, below the EU average and less than half Denmark's rate. Eurostat publishes no French figure for firms under 10 staff, so the third target has no baseline here.</p>
+  </div>
+  <div class="grid2">
+    <div class="panel"><div><h3>Companies with 250 or more staff</h3><p class="sub">Share using at least one AI technology, 2025.</p></div><div class="chart" id="c-large"></div></div>
+    <div class="panel"><div><h3>Companies with 10 to 249 staff</h3><p class="sub">Share using at least one AI technology, 2025.</p></div><div class="chart" id="c-sme"></div></div>
+  </div>
+  <div class="legend"><span><i style="background:var(--series)"></i>France</span><span><i style="background:var(--deemph)"></i>Other countries and EU average</span><span><i class="line"></i>France's 2030 target</span></div>
+  <div class="grid2">
+    <div class="card feature"><h3>Fast from a low base</h3><p>Across all French companies with 10 or more staff, AI use went from 9.9% in 2024 to 18.2% in 2025. Germany moved from 19.8% to 26.0% and the EU from 13.5% to 20.0%.</p></div>
+    <div class="card feature"><h3>The Finance track has no baseline</h3><p>Eurostat's survey excludes the financial sector. Banks and insurers, the summit's third-largest track, are not in these figures.</p></div>
+  </div>
+  <details>
+    <summary>AI use by industry, France against Germany and the EU <small>companies with 10+ staff, 2025</small></summary>
+    <div class="body"><div class="tbl"><table id="t-sectors"><thead><tr><th>Industry</th><th class="num">France</th><th class="num">Germany</th><th class="num">EU</th></tr></thead><tbody></tbody></table></div>
+    <p class="note">French retail stands out: 10% against Germany's 23%. Travel agencies are the one listed industry where France is well ahead.</p></div>
+  </details>
+  <details>
+    <summary>France over time <small>2021 to 2025</small></summary>
+    <div class="body"><div class="tbl"><table id="t-years"><thead><tr><th>Survey year</th><th class="num">All 10+</th><th class="num">250+</th><th class="num">10 to 249</th><th class="num">Germany, all 10+</th><th class="num">EU, all 10+</th></tr></thead><tbody></tbody></table></div></div>
+  </details>
+  <p class="note">Source: Eurostat, AI use in enterprises by size class (isoc_eb_ai) and by industry (isoc_eb_ain2), last updated 15 June 2026. Scope: companies with 10 or more staff, excluding agriculture, mining and finance. The 2026 survey had not been published when this was written. <span class="chip c-off">Official record</span></p>
+</section>
+
+<section id="bargaining">
+  <div class="sec-head"><div class="kicker">3 · AI at the bargaining table</div><h2>Hundreds of agreements mention AI. A handful negotiate it</h2></div>
+  <div class="intro">
+    <p>French companies must file their collective agreements with the state, which publishes them. A search of that database finds 772 agreements containing the phrase "intelligence artificielle", and the number more than doubled in 2024 and again in 2025. In 2025 that was still about one agreement in 180.</p>
+    <p>Most are passing references inside deals about something else. In the three most recent weekly batches we read in full, 31 of 2,608 agreements mentioned AI and none was about it. The mentions sat in jobs-and-careers plans, annual pay rounds and working-conditions deals, and they mostly promised training.</p>
+  </div>
+  <div class="panel">
+    <div><h3>Company agreements mentioning AI, by year signed</h3><p class="sub">Agreements containing "intelligence artificielle". A further 92 date from September 2017 to 2021. The 2026 figure runs to late November and will rise as filings are published.</p></div>
+    <div class="chart" id="c-acco"></div>
+  </div>
+  <h3>What the dedicated agreements commit to</h3>
+  <p class="note">We read thirteen texts in full: the eleven with AI in the title on Légifrance, plus France Télévisions' agreement and Malakoff Humanis's press release. Four more with "IA" in the title have not been read.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Employer</th><th>Signed</th><th>Jobs</th><th>What staff and their representatives get</th></tr></thead>
+    <tbody>
+      <tr><td>AXA France<small>three texts</small></td><td class="date">Nov 2024<br>Jun 2025<br>Sep 2026</td><td>No commitment</td><td>A pilot AI committee inside the central works council, information at three stages of each project, training for staff representatives. Each entity applies the principles as it chooses. Extended to 30 June 2027.</td></tr>
+      <tr><td>Prisma Media</td><td class="date">27 Feb 2025</td><td>No commitment</td><td>A generative-AI committee meeting quarterly, 20 extra hours a quarter for its members, an outside expert capped at €1,200 a day for 45 days. Experiments continue during the review.</td></tr>
+      <tr><td>MetLife France</td><td class="date">26 Jun 2025</td><td><b>No economic layoffs or job cuts motivated solely by the listed tools, for two years</b></td><td>An AI committee, a pledge not to use tool metrics to assess staff or set bonuses, and a statement that the project is not meant to manage pay, careers or discipline.</td></tr>
+      <tr><td>AP Solutions<small>Allianz Partners</small></td><td class="date">16 Jan 2026</td><td>None yet. Opens jobs-planning talks</td><td>The company pays in full for an expert review of its virtual agent and "Copilot-IA" tools, and rules out further reviews of the same tools.</td></tr>
+      <tr><td>Crédit Mutuel Alliance Fédérale</td><td class="date">12 Feb 2026</td><td>Pledges "employability within the group" for staff whose jobs AI makes fragile. Details deferred to talks in the second half of 2026</td><td>A common training base for all staff, AI added to workplace risk assessments, consultation when a tool significantly changes the skills a job requires.</td></tr>
+      <tr><td>Bpifrance</td><td class="date">11 Mar 2026</td><td>No commitment</td><td>A quarterly committee of nine elected members, a register of AI systems, and the works councils' expert reviews paid in full by the company. Four years.</td></tr>
+      <tr><td>STMicroelectronics</td><td class="date">20 Mar 2026</td><td>No commitment</td><td>AI becomes part of the yearly strategy consultation and the works council's annual expert review, with three dedicated committee meetings in 2026.</td></tr>
+      <tr><td>France Télévisions</td><td class="date">24 Mar 2026<small>handwritten date</small></td><td>No commitment</td><td>A register of AI tools, a committee every two months in 2026, and a definition of AI that covers algorithmic management of staff. Three years.</td></tr>
+      <tr><td>GRDF</td><td class="date">3 Jul 2026</td><td>No commitment</td><td>AI uses are sorted into four classes. Any "structuring" use requires works-council consultation before a pilot. Every reorganisation file must include an AI chapter, even to say none is used, and a rollback plan.</td></tr>
+      <tr><td>Crédit Mutuel<small>second text</small></td><td class="date">8 Jul 2026</td><td>No commitment</td><td>A group-wide expert review by Secafi, paid by the company up to €100,000. The final report is due by 4 December 2026.</td></tr>
+      <tr><td>Malakoff Humanis<small>press release only</small></td><td class="date">Sep 2026</td><td><b>Deploying an AI system cannot alone justify an economic layoff</b></td><td>A governance committee and an internal "AI school", according to the company. The agreement's text is not public. <span class="chip c-press">Company statement</span></td></tr>
+    </tbody></table></div>
+  <div class="grid2">
+    <div class="card feature"><h3>Two job guarantees in thirteen texts</h3><p>MetLife's is time-limited and tied to named tools. Malakoff Humanis's is known only from its press release. Crédit Mutuel's pledge is softer and its terms are still to be negotiated. The other agreements set up committees, information rights and training.</p></div>
+    <div class="card feature"><h3>MetLife's agreement settles a court case</h3><p>MetLife's works council sued in June 2024. On 14 February 2025 a Nanterre judge suspended four AI tools until consultation was complete. The agreement ends the dispute: the council drops its second suit, and the company pays the €7,000 the court awarded and an expert bill of up to €70,400. Two of its clauses are marked confidential yet appear in the published file.</p></div>
+    <div class="card feature"><h3>A report due during the summit</h3><p>Secafi's review of Crédit Mutuel's AI rollout is due by 4 December 2026, the summit's second day. Its brief excludes "any speculation on possible futures" beyond investments the bank has committed to.</p></div>
+    <div class="card feature"><h3>Courts are being asked to pause rollouts</h3><p>A search of court rulings since 2022 returns 22 that combine AI, works councils and consultation. In one we read in full, a Nanterre judge on 29 January 2026 ordered CS Group France to consult its works council and suspend two AI-based skills tools, with a penalty of €500 a day.</p></div>
+  </div>
+  <p class="note">Sources: Légifrance search of the ACCO database of company agreements, 28 November 2026; DILA weekly ACCO files of 9, 16 and 23 November 2026; agreement texts downloaded from Légifrance; Pappers Justice. Légifrance's count is a floor, because its exact-phrase search and indexing lag miss some texts. <span class="chip c-off">Official record</span></p>
+</section>
+
+<section id="ties">
+  <div class="sec-head"><div class="kicker">4 · Corporate ties</div><h2>Banks back French AI start-ups. Industrial groups do research with them</h2></div>
+  <div class="intro">
+    <p>Two records show how France's large companies connect to its AI start-ups and labs: who invests in funding rounds, and who joins EU-funded research projects. They point in different directions.</p>
+    <p>In the funding rounds, banks and insurers are the most frequent corporate names and industrial groups appear once or twice each. In EU research, the order reverses: Thales and STMicroelectronics lead and the banks are absent.</p>
+  </div>
+  <h3>Corporate investors in AI-tagged start-ups since 2023</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>Group</th><th class="num">Start-ups backed</th><th>Through</th><th>Examples</th></tr></thead>
+    <tbody>
+      <tr><td>BNP Paribas</td><td class="num">25</td><td>BNP Paribas Développement, BNP Paribas, CIB</td><td>Mistral AI, Sekoia, InBolt, Eden AI</td></tr>
+      <tr><td>Crédit Agricole</td><td class="num">16</td><td>Group and seven regional or specialist arms</td><td>Genial, Miura Simulation, MountAIn</td></tr>
+      <tr><td>Groupe BPCE</td><td class="num">9</td><td>Caisse d'Epargne and Banque Populaire regional banks</td><td>Namkin, BuyCo, KLODIOS</td></tr>
+      <tr><td>Orange</td><td class="num">6</td><td>Orange Ventures</td><td>Biolevate, Moments Lab, Ringover</td></tr>
+      <tr><td>CMA CGM</td><td class="num">6</td><td>Zebox Ventures, CMA CGM Ventures, Pulse</td><td>Nabla, Filigran, Jimini AI</td></tr>
+      <tr><td>Crédit Mutuel Alliance Fédérale</td><td class="num">6</td><td>Crédit Mutuel Innovation, Crédit Mutuel</td><td>Harfanglab, Glopal</td></tr>
+      <tr><td>Nvidia</td><td class="num">6</td><td>Nvidia, NVentures</td><td>Mistral AI, AMI Labs, Pigment, Gradium</td></tr>
+      <tr><td>Samsung</td><td class="num">5</td><td>Samsung, Samsung NEXT, Samsung Ventures</td><td>Mistral AI, H Company, AMI Labs</td></tr>
+      <tr><td>Insurers and mutuals</td><td class="num">3 or fewer each</td><td>AG2R La Mondiale, MACSF, MAIF Avenir, Malakoff Humanis, CNP, Groupama</td><td>Gleamer, Surge, Edflex</td></tr>
+      <tr><td>Industrial groups</td><td class="num">1 or 2 each</td><td>Schneider Electric, Safran, Thales, Airbus, Sanofi, Veolia, Stellantis, Dassault Aviation, EDF, Vinci, Bouygues</td><td>Harmattan AI, Ellona, Purecontrol</td></tr>
+    </tbody></table></div>
+  <div class="grid2">
+    <div class="card"><h3>Mistral's corporate backers are mostly foreign</h3><p>The corporate names recorded on Mistral AI's rounds are Nvidia, Samsung, ASML, Salesforce, Cisco, IBM, ServiceNow, Databricks and Snowflake. BNP Paribas is the French one.</p></div>
+    <div class="card"><h3>What this table does not show</h3><p>It counts appearances in funding rounds, not amounts, and it covers companies tagged "AI" in the Navigator database, a tag that is applied loosely. Acquisitions and customer contracts are not recorded well enough to count.</p></div>
+  </div>
+  <p class="note">Source: France Navigator database, 1,061 funding rounds since January 2023 in 821 companies tagged Artificial Intelligence or Voice AI. Investor names were merged by hand into parent groups. Motier Ventures, the Galeries Lafayette family's fund, is the most active backer with 34 companies and is left out as a family office. <span class="chip c-press">Navigator</span></p>
+
+  <h3>French companies in EU-funded AI research</h3>
+  <div class="intro"><p>Under Horizon Europe, the EU's 2021 to 2027 research programme, French companies take part in 483 projects centred on AI, worth €338 million to them. That is about 14% of all Horizon money awarded to French companies. Small and mid-sized companies receive more of it (€181 million) than large ones (€109 million).</p></div>
+  <div class="tbl"><table id="t-he"><thead><tr><th>Company</th><th class="num">AI projects</th><th class="num">EU funding to the company</th></tr></thead><tbody></tbody></table></div>
+  <p class="note">Source: French research ministry, Horizon Europe projects and participants, data as of September 2026. A project counts as AI-centred when AI, machine learning, deep learning or language or foundation models appear in its title or keywords, or at least three times in its abstract. Subsidiaries are grouped under their parent by name. CS Group, in this table, is the company a Nanterre judge ordered to pause two internal AI tools in January 2026. <span class="chip c-off">Official record</span></p>
+</section>
+
+<section id="lab">
+  <div class="sec-head"><div class="kicker">5 · In the lab</div><h2>Companies' share of French public AI research peaked in 2022</h2></div>
+  <div class="intro">
+    <p>France's open research archive, HAL, holds <span data-v="lab.docs"></span> publications from 2016 onwards that their authors filed under AI, machine learning, computer vision or language processing. <span data-v="lab.codocs"></span> of them list an author from one of about 80 company groups we checked for. That share doubled from 5% in 2016 to 10.6% in 2022 and has fallen each year since.</p>
+    <p>The national research agency's grants show the same direction over a longer period. In 2014, 17.7% of the projects it funded included a company receiving money. In 2025 the figure was 7.2%, while the agency's budget for those projects more than doubled.</p>
+  </div>
+  <div class="panel">
+    <div><h3>AI publications with a company co-author</h3><p class="sub">Share of AI-tagged publications on HAL, by publication year, in %. The 2026 figure runs to 29 November.</p></div>
+    <div class="chart" id="c-hal"></div>
+  </div>
+  <h3>Companies that publish AI research with French public labs</h3>
+  <div class="tbl"><table id="t-hal"><thead><tr><th>Company</th><th class="num">2016 to 2020</th><th class="num">2021 to 2025</th><th class="num">2016 to date</th><th>Most frequent public partners</th></tr></thead><tbody></tbody></table></div>
+  <div class="grid2">
+    <div class="card"><h3>French groups lead, ahead of the US labs</h3><p>Orange and Thales have more AI publications with French public labs than Meta or Google. Naval Group went from 4 publications in 2016 to 2020 to 92 in the next five years, most of them with IMT Atlantique. Valeo nearly quadrupled, Safran and Huawei about tripled, and EDF more than doubled. Technicolor and its successor InterDigital fell from 72 to 13.</p></div>
+    <div class="card"><h3>Who is nearly absent</h3><p>Banks and insurers, the most frequent corporate investors in section 4, barely publish: BNP Paribas has 31 publications, AXA 19, Crédit Agricole and Société Générale 11 each. The new AI companies are scarce too: Hugging Face 19, Owkin 6, LightOn 4, Mistral AI 1. HAL records what public researchers deposit, so research done entirely inside a company is mostly missing.</p></div>
+  </div>
+  <div class="panel">
+    <div><h3>Research agency projects with a funded company partner</h3><p class="sub">Share of all projects funded under the ANR's annual work programme, all fields, by year, in %.</p></div>
+    <div class="chart" id="c-anr"></div>
+  </div>
+  <div class="grid2">
+    <div class="card feature"><h3>In AI projects, companies get 7% of the money</h3><p>The agency lists <span data-v="lab.anr_ai.projects"></span> AI projects in its work programme for 2018 to 2024. <span data-v="lab.anr_ai.with_co"></span> of them include a funded company, and companies received €<span data-v="lab.anr_ai.co_aid"></span> million of €<span data-v="lab.anr_ai.aid"></span> million. Of 122 companies, 86 are small or mid-sized. Among large groups, Orange appears in 10 projects, EDF in 5 and Thales in 4.</p></div>
+    <div class="card feature"><h3>France 2030's AI money goes to public institutions</h3><p>The agency also manages 161 AI projects under the France 2030 investment plan, worth €1.43 billion. Universities, public research bodies and foundations receive about 95% of it. Companies including Thales, EDF, Renault and Dassault Systèmes are named as partners with no funding recorded against them.</p></div>
+  </div>
+  <p class="note">Sources: HAL search API, 29 November 2026, publications dated 2016 to 2026 in the domains artificial intelligence, machine learning (computer science and statistics), computer vision, computation and language, and neural computing; company names matched by hand-built patterns, so smaller companies are missed and the share is a floor. ANR open data portal: funded projects and partners of the work programme 2014 to 2025, the agency's list of AI projects, and France 2030 partners. The ANR files list funded partners only, and their categories contain errors: the engineering school Eurecom is classed as a small company and is counted here. <span class="chip c-off">Official record</span></p>
+</section>
+
+<section id="patents">
+  <div class="sec-head"><div class="kicker">6 · On file</div><h2>AI patent filing has risen nineteen-fold. For most big filers it is still a sideline</h2></div>
+  <div class="intro">
+    <p>In 2016, French organisations filed 16 applications at INPI, the national patent office, that examiners classified as machine learning or neural networks. In 2024 they filed 309. Over the same years total French filing stayed flat, so AI's share went from 0.1% to 2.7%. A wider set of codes, for image and speech recognition, language processing and medical-diagnosis software, adds more applications. But when two readers checked 50 of those extra applications, only 8 were clearly about AI, so this section uses the machine-learning codes alone.</p>
+    <p>That count covers only the national route. Many French AI inventions go straight to the European Patent Office or the international PCT route, and those filings are substantial: in 2024, French applicants filed 207 machine-learning applications at the European office and 141 international ones. The same invention can sit in all three registers, so the figures cannot be added. INPI's own annual ranking of patent filers counts the national route only.</p>
+  </div>
+  <div class="panel">
+    <div><h3>Machine-learning patent applications filed at INPI by French organisations</h3><p class="sub">Core definition, by filing year. *2025 is incomplete: applications are published 18 months after filing, and about a third of 2025 filings are public so far.</p></div>
+    <div class="chart" id="c-pat"></div>
+  </div>
+  <div class="grid2">
+    <div class="panel"><div><h3>Largest filers at INPI since 2022</h3><p class="sub">Core AI applications filed 2022 to 2025, French register only.</p></div><div class="chart" id="c-pat-fr"></div></div>
+    <div class="panel"><div><h3>Including European and international filings</h3><p class="sub">Core AI applications filed 2022 to 2025 in the French, European and international registers. Not de-duplicated across registers.</p></div><div class="chart" id="c-pat-all"></div></div>
+  </div>
+  <div class="grid2">
+    <div class="card feature"><h3>Foreign-owned French labs move to the top</h3><p>Counting European and international filings, Schlumberger's French arm becomes the largest filer, almost entirely outside the French register, and InterDigital's French subsidiaries, the former Technicolor research teams, enter the top five. Both belong to foreign groups.</p></div>
+    <div class="card feature"><h3>The same names as in the lab</h3><p>Orange and Thales, the two companies that publish the most AI research with French public labs in section 5, are also among the four largest AI patent filers, both at INPI and across all three registers.</p></div>
+  </div>
+  <h3>AI's share of filing among INPI's 50 largest filers</h3>
+  <p class="note">Selected organisations from INPI's 2025 ranking. Published French applications filed 2023 to 2025. Across all 50, AI is 2.8% of filing, against 2.3% for all French filers.</p>
+  <div class="tbl"><table id="t-pat50"><thead><tr><th>Organisation</th><th class="num">AI applications</th><th class="num">All applications</th><th class="num">AI share</th></tr></thead><tbody></tbody></table></div>
+  <div class="grid2">
+    <div class="card"><h3>The biggest filers patent little AI</h3><p>Stellantis files more AI patents than any other French company, but they are 3.8% of its applications. At Safran, France's second-largest patent filer, the share is 1.3%. Twenty of the 50 largest filers, among them STMicroelectronics, Arkema, Soitec, Bosch, Continental, LVMH and the battery makers ACC and Verkor, filed no core AI application at INPI from 2023 to 2025.</p></div>
+    <div class="card"><h3>Checked against INPI's own ranking</h3><p>INPI's ranking counts applications filed, including those never published; this count uses published applications. For 2024, published counts reach 96% of INPI's figure for Stellantis, 99% for the CEA, 100% for Thales and 94% for Orange. The method of the ranking changed with its 2023 edition, so earlier rankings are not comparable.</p></div>
+  </div>
+  <h3>Start-ups and smaller companies that patent AI</h3>
+  <div class="intro"><p>Outside the large groups and public research, 141 companies have filed at least two machine-learning patent applications since 2016 across the three registers. Three stand out: GrAI Matter Labs and Mipsology, which design chips and software to run neural networks, and Pasqal, the quantum-computing company, which has filed 24 since 2022. Not all survive: Datakalab, with nine filings, was struck off in 2025. Some busy filers are missing because they file under image-recognition codes rather than machine learning: MyScript, the Nantes handwriting-recognition company, has 65 such filings but only 3 in machine learning.</p></div>
+  <div class="tbl"><table id="t-patsu"><thead><tr><th>Company</th><th class="num">Machine-learning filings 2016 to 2025</th><th class="num">Since 2022</th><th>What its AI patents cover</th></tr></thead><tbody></tbody></table></div>
+  <p class="note">Source: INPI patents API, French (FR), European (EP) and international (WO) applications filed 2016 to 2025, extracted 29 November 2026; INPI rankings of patent filers 2023, 2024 and 2025. AI is defined by patent classification codes, not keywords. Core: G06N excluding quantum computing (G06N 10). A wider set of codes (G06V, G10L 15, G06F 40, G16H 50) is not used: of 50 applications carrying only those codes, 8 were clearly about AI, 11 could not be judged from their summaries and 31 were not about AI. These are published applications, not granted patents. Codes miss some AI: in 2022, 29% of applications using AI terms in their title or abstract carried no AI code. Applications with several applicants count once for each. Start-up descriptions are drawn from patent titles. <span class="chip c-off">Official record</span></p>
+</section>
+
+<section id="state">
+  <div class="sec-head"><div class="kicker">7 · The state as buyer</div><h2>Public buyers purchase AI through integrators, not from model makers</h2></div>
+  <div class="intro">
+    <p>France's published procurement records hold about 1.9 million current contracts. <span data-v="decp.ai.0"></span> mention AI in their subject line, from <span data-v="decp.ai.1"></span> public buyers. More than half belong to one buyer: France Télévisions, whose "Data and AI" purchasing scheme registered 142 suppliers. Setting it aside, AI contracts rose from 47 in 2023 to 126 in 2025.</p>
+    <p>The companies holding these contracts are training firms, consultancies and IT integrators. The model makers at the centre of France's sovereignty policy barely appear in their own name. Mistral AI, OpenAI, Scaleway and Outscale hold no contract in the records since 2023. LightOn holds one, worth €47,000, with the Île-de-France region.</p>
+  </div>
+  <div class="panel">
+    <div><h3>Public contracts mentioning AI, by year awarded</h3><p class="sub">Excluding France Télévisions' purchasing scheme. The 2026 figure runs to 27 November.</p></div>
+    <div class="chart" id="c-decp"></div>
+  </div>
+  <div class="grid2">
+    <div class="panel"><div><h3>Most frequent contract holders</h3><p class="sub">Contracts mentioning AI, excluding France Télévisions.</p></div><div class="tbl"><table id="t-sup" style="min-width:0"><thead><tr><th>Supplier</th><th class="num">Contracts</th><th class="num">Buyers</th></tr></thead><tbody></tbody></table></div></div>
+    <div class="panel"><div><h3>Most frequent buyers</h3><p class="sub">Excluding France Télévisions (482 contracts).</p></div><div class="tbl"><table id="t-buy" style="min-width:0"><thead><tr><th>Buyer</th><th class="num">Contracts</th></tr></thead><tbody></tbody></table></div></div>
+  </div>
+  <div class="grid2">
+    <div class="card feature"><h3>The large frameworks</h3><p>Caisse des Dépôts awarded Computacenter two "AI solutions" frameworks in February 2026 with ceilings of €80 million and €60 million. The hospital purchasing network RESAH and the local-government training body CNFPT run multi-supplier AI frameworks with ceilings of €40 million to €50 million. Ceilings are maximums, not spending.</p></div>
+    <div class="card feature"><h3>More bidders in 2026</h3><p>AI contracts drew a median of 3 bids in 2024 and 2025, the same as public service contracts in general. In 2026 the median is 6. For AI training contracts it went from 2 or 3 bids to 21. The bid counts are self-reported by buyers and uneven in quality.</p></div>
+  </div>
+  <h3>The "double by 2027" target, measured in contracts</h3>
+  <div class="intro"><p>In June 2023 the government launched "Je choisis la French Tech" with the aim of doubling public and private purchases from start-ups by 2027. Its own observatory put public purchases from start-ups at about €1.75 billion in 2022, around 1% of public buying. The programme has since reported pledges, most recently €2 billion from 23 large groups, but no update on spending. The procurement records allow a partial check on the public side: contracts won by the venture-backed companies in FTJ's database rose from <span data-v="su.c2022"></span> in 2022 to <span data-v="su.c2025"></span> in 2025, a {{su.vc_growth}}% increase against {{su.all_growth}}% for all published contracts. Their share of contracts went from {{su.share2022}}% to {{su.share2025}}%.</p></div>
+  <div class="panel">
+    <div><h3>Share of public contracts won by venture-backed start-ups</h3><p class="sub">Contracts awarded each year to companies in the Navigator with a seed or later funding round, in % of all published contracts. The 2026 figure runs to 29 November.</p></div>
+    <div class="chart" id="c-su"></div>
+  </div>
+  <div class="grid2">
+    <div class="card"><h3>More contracts, the same number of winners</h3><p>{{su.firms2022}} venture-backed start-ups won a public contract in 2022 and {{su.firms2025}} in 2025. The ten largest holders account for {{su.top10_2025}} of the {{su.c2025}} contracts in 2025. The meal-voucher providers Swile and Bimpli are among the five largest since 2022. Central state bodies awarded {{su.state2022}} such contracts in 2022 and {{su.state2025}} in 2025.</p></div>
+    <div class="card"><h3>What this check cannot show</h3><p>The target is set in euros and this counts contracts, because amounts in the records mix prices with framework ceilings. "Start-up" here means a company in the Navigator with a seed or series round, which includes some mature businesses. About {{nav.no_siren_about}} Navigator start-ups have no company number and are not matched, so the figures are a floor.</p></div>
+  </div>
+  <p class="note">Sources: French Tech mission and economy ministry pages on "Je choisis la French Tech"; first report of the observatory of relations between start-ups and large accounts (2023 edition, 2021 and 2022 data); DECP file of 28 November 2026 matched by company number to {{nav.with_siren}} start-ups in the France Navigator database. <span class="chip c-off">Official record</span> <span class="chip c-press">Navigator</span></p>
+  <p class="note">Source: consolidated public procurement data (DECP) on data.gouv.fr, file of 28 November 2026, current versions of contracts only. A contract counts when its subject names AI, generative AI, language models, machine learning, chatbots or Copilot. The "sovereign-only" purchasing line cannot be tested here: the records name the contract holder, not the model used. Defence and security purchases are not published, and purchases through the central buying agency UGAP hide the end supplier. <span class="chip c-off">Official record</span></p>
+</section>
+
+<section id="y2027">
+  <div class="sec-head"><div class="kicker">8 · After the summit</div><h2>What 2027 candidates propose on AI and work</h2></div>
+  <div class="intro">
+    <p>The presidential election comes in spring 2027, and the questions settled company by company in section 3 are now campaign material. A tracker run by the agency WYP records <span data-v="pres.total"></span> AI-related proposals from <span data-v="pres.candidates"></span> declared, likely or withdrawn candidates. <span data-v="pres.work_direct"></span> of them, from <span data-v="pres.work_people"></span> people, deal directly with AI in the workplace, jobs and training.</p>
+    <p>They fall into three broad kinds: training and retraining programmes, tax measures to speed adoption or share its gains, and new rights for employees or their representatives over AI deployment. The full list is below, in alphabetical order, with each proposal's source.</p>
+  </div>
+  <details>
+    <summary>All <span data-v="pres.work_direct"></span> proposals on AI, work, jobs and training <small>titles as recorded by the tracker, in French</small></summary>
+    <div class="body"><div class="tbl"><table id="t-pres"><thead><tr><th>Candidate</th><th>Proposal</th><th>Theme</th><th>Source date</th></tr></thead><tbody></tbody></table></div></div>
+  </details>
+  <p class="note">Source: Observatoire IA · Présidentielle 2027 (WYP.agency), published on data.gouv.fr, as updated on <span data-v="pres.updated"></span>. Proposal titles are the tracker's summaries, not the candidates' words. We have not checked them against the linked sources, and the number of proposals recorded per person reflects what the tracker has collected. <span class="chip c-low">Unverified</span></p>
+</section>
+
+<footer id="method">
+  <h3>How we did this, and what still needs checking</h3>
+  <p>Programme: all 11 pages of the summit's online programme, parsed into 328 sessions; speaker organisations merged by name. Adoption: Eurostat's dissemination service. Agreements: Légifrance search counts by signing year, three weekly ACCO files read in full (2,608 agreements), and thirteen agreement texts read in full. France Télévisions' agreement is a scan read by text recognition. Rulings: Pappers Justice keyword search. Corporate ties: France Navigator and the research ministry's Horizon Europe file. Research: 53,442 HAL records downloaded through its API, and the ANR's project and partner files. Patents: 7,343 AI applications from INPI's patents API, plus every French application filed 2023 to 2025 for the company totals; applicant names grouped into parent companies by hand-built rules. Procurement: the consolidated DECP file (3.4 million rows, 1.9 million current contracts). Start-up contracts: the same file matched by company number to {{nav.with_siren}} start-ups in France Navigator, of which {{su.holders}} hold a contract awarded since 2019 and {{su.holders_vc}} of those have a seed or later round on record.</p>
+  <p><b>To check before publication:</b> the four unread "IA"-titled agreements; the 20 court rulings identified but not read; the handwritten date on the France Télévisions agreement; whether to quote MetLife clauses marked confidential; every presidential proposal against its source; the hand-merged investor groups; the definition of start-up used in the procurement match, which lets in some mature companies; the company name patterns used on HAL and the ANR's company categories; and the claim that named AI vendors hold no public contracts, which rests on name matching.</p>
+  <p><b>Patents section, to check before publication:</b></p>
+  <ul class="plain">
+    <li><b>Company grouping.</b> Applicant names were grouped into parent companies by hand-built rules. Checked against INPI's 2023 and 2024 rankings, published counts reach 90% to 91% of INPI's overall, and 94% to 100% for Stellantis, the CEA, Thales and Orange in 2024. Coverage is low for TotalEnergies, LVMH, Schaeffler, Ceva and Arkema, so their AI shares are less reliable.</li>
+    <li><b>French or foreign.</b> Whether each co-applicant is French is inferred from its name, for example a foreign legal-form suffix such as GmbH or Inc. The patent records give a country for each application, not for each co-applicant.</li>
+    <li><b>Foreign-owned French labs.</b> Whether to count Schlumberger's and InterDigital's French subsidiaries as French AI filers is an editorial decision. Both lead once European and international filings are included.</li>
+    <li><b>What counts as AI.</b> All figures use the machine-learning codes only. In a first sample, all 15 applications with those codes were about AI. A second sample of 50 applications carrying only the wider codes (image and speech recognition, language processing, medical diagnosis) found 8 clearly about AI, 11 that could not be judged from their summaries and 31 not about AI, so the wider codes were dropped. A second reader reviewed the cases the first could not decide. Verdicts rest on summaries only; the full patent texts were not read (file wide_only_sample_50.csv).</li>
+    <li><b>Start-up descriptions</b> are written from patent titles. Confirm them with the companies or their websites.</li>
+    <li><b>Company status.</b> Datakalab's removal from the register comes from the company register as of 29 November 2026. Recheck on publication day.</li>
+    <li><b>Years and registers.</b> 2025 is incomplete and must not be read as a fall. French, European and international filings are not de-duplicated and must not be added together.</li>
+    <li><b>INPI's change of method.</b> The switch from published to filed applications is confirmed by INPI's 2023 ranking report and its website. A reported addition of European filings to INPI's 2025 regional ranking has not been verified.</li>
+  </ul>
+  <p>The French Tech Journal · frenchtechjournal.com</p>
+</footer>
+</div>
+
+<script>
+const D={{DATA_D}};
+const NS='http://www.w3.org/2000/svg';
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const nf=n=>Number(n).toLocaleString('en-GB');
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
+function tip(c,target,html){let t=c.querySelector('.tip');if(!t){t=document.createElement('div');t.className='tip';t.hidden=true;c.appendChild(t)}
+  const show=e=>{t.innerHTML=html;t.hidden=false;const r=c.getBoundingClientRect();let x=e.clientX-r.left+12,y=e.clientY-r.top+12;if(x+t.offsetWidth>r.width)x=Math.max(0,x-t.offsetWidth-24);t.style.left=x+'px';t.style.top=y+'px'};
+  target.addEventListener('pointermove',show);target.addEventListener('pointerenter',show);target.addEventListener('pointerleave',()=>t.hidden=true)}
+function hpath(x,y,w,h){const r=Math.min(4,h/2,w);return w<=0?'':`M${x},${y}H${x+w-r}Q${x+w},${y} ${x+w},${y+r}V${y+h-r}Q${x+w},${y+h} ${x+w-r},${y+h}H${x}Z`}
+function vpath(x,y,w,h){const r=Math.min(4,w/2,h);return h<=0?'':`M${x},${y+h}V${y+r}Q${x},${y} ${x+r},${y}H${x+w-r}Q${x+w},${y} ${x+w},${y+r}V${y+h}Z`}
+// horizontal bars: rows [{label,value,emph,tip}]
+function hbars(id,rows,o){o=o||{};const c=document.getElementById(id),W=o.W||520,rowH=26,L=o.L||190,R=54,T=o.target!=null?18:4,B=22,H=T+B+rows.length*rowH,iw=W-L-R,max=o.max||Math.max(...rows.map(r=>r.value))*1.05||1;
+  const s=el('svg',{viewBox:`0 0 ${W} ${H}`,role:'img','aria-label':o.aria||''},c);
+  (o.ticks||[0,max/2,max]).forEach(v=>{const x=L+iw*v/max;el('line',{x1:x,x2:x,y1:T,y2:H-B,class:v?'grid':'base'},s);el('text',{x,y:H-6,'text-anchor':'middle',class:'ax'},s).textContent=(o.tickfmt||o.fmt||nf)(Math.round(v))});
+  rows.forEach((r,i)=>{const y=T+i*rowH+5,h=16,w=Math.max(r.value>0?2:0,iw*r.value/max);
+    el('text',{x:L-10,y:y+12,'text-anchor':'end'},s).textContent=r.label;
+    if(w)el('path',{d:hpath(L,y,w,h),fill:(o.emphAll||r.emph)?'var(--series)':'var(--deemph)'},s);
+    el('text',{x:L+w+6,y:y+12,class:'val'},s).textContent=(o.fmt||nf)(r.value);
+    const hit=el('rect',{x:0,y:T+i*rowH,width:W,height:rowH,class:'hit'},s);tip(c,hit,r.tip||`<b>${esc(r.label)}</b><br>${(o.fmt||nf)(r.value)}`)});
+  if(o.target!=null){const x=L+iw*o.target/max;el('line',{x1:x,x2:x,y1:T-2,y2:H-B,class:'target'},s);el('text',{x:x-4,y:11,'text-anchor':'end',class:'tlabel'},s).textContent='2030 target '+o.target+'%'}}
+function cols(id,rows,o){o=o||{};const c=document.getElementById(id),W=920,H=280,L=44,R=10,T=22,B=30,iw=W-L-R,ih=H-T-B,max=o.max,band=iw/rows.length,bw=Math.min(56,band*.55);
+  const s=el('svg',{viewBox:`0 0 ${W} ${H}`,role:'img','aria-label':o.aria||''},c);
+  o.ticks.forEach(v=>{const y=T+ih-ih*v/max;el('line',{x1:L,x2:W-R,y1:y,y2:y,class:v?'grid':'base'},s);el('text',{x:L-8,y:y+4,'text-anchor':'end',class:'ax'},s).textContent=v});
+  rows.forEach((r,i)=>{const x=L+band*i+(band-bw)/2,h=ih*r.value/max,y=T+ih-h;
+    el('path',{d:vpath(x,y,bw,h),fill:'var(--series)'},s);el('text',{x:x+bw/2,y:y-6,'text-anchor':'middle',class:'val'},s).textContent=nf(r.value);
+    el('text',{x:x+bw/2,y:H-9,'text-anchor':'middle',class:'ax'},s).textContent=r.label;
+    const hit=el('rect',{x:L+band*i,y:T,width:band,height:ih,class:'hit'},s);tip(c,hit,r.tip||`<b>${esc(r.label)}</b><br>${nf(r.value)}`)})}
+const pct=v=>(Math.round(v*10)/10).toFixed(1)+'%';
+// fill inline values
+document.querySelectorAll('[data-v]').forEach(n=>{let v=D;n.dataset.v.split('.').forEach(k=>v=v[k]);n.textContent=typeof v==='number'?nf(v):v});
+hbars('c-themes',D.prog.themes.map(t=>({label:t.label,value:t.value,emph:/Agents|Skills|Unions/.test(t.label),tip:`<b>${esc(t.label)}</b><br>${t.value} sessions · ${t.hours} hours`})),{W:920,L:290,ticks:[0,20,40,60],max:62,aria:'Bar chart of subjects named in session titles'});
+hbars('c-tracks',D.prog.tracks.map(t=>({label:t.label.replace(' For ',' for ').replace(' The ',' the '),value:t.value,emph:/People/.test(t.label),tip:`<b>${esc(t.label)}</b><br>${t.value} sessions · ${t.hours} hours`})),{L:170,ticks:[0,50,100],max:100,aria:'Sessions by track'});
+hbars('c-orgs',D.prog.orgs_top.slice(0,10).map(t=>({label:t.label,value:t.value,emph:false})),{L:150,ticks:[0,25,50],max:56,aria:'Speaker slots by organisation'});
+const ad=(rows)=>rows.map(r=>({label:r.label,value:r.value,emph:r.label==='France'}));
+hbars('c-large',ad(D.adopt.large),{L:110,max:100,ticks:[0,25,50,75,100],fmt:pct,tickfmt:v=>v+'%',target:100,aria:'AI use among large companies by country'});
+hbars('c-sme',ad(D.adopt.sme),{L:110,max:100,ticks:[0,25,50,75,100],fmt:pct,tickfmt:v=>v+'%',target:80,aria:'AI use among companies with 10 to 249 staff by country'});
+cols('c-acco',[{label:'2022',value:42},{label:'2023',value:45},{label:'2024',value:100},{label:'2025',value:233},{label:'2026 to date',value:260}],{max:300,ticks:[0,100,200,300],aria:'Agreements mentioning AI by year'});
+cols('c-decp',D.decp.by_year.map(r=>({label:r.label,value:r.value,tip:`<b>${r.label}</b><br>${r.value} contracts from ${r.buyers} buyers`})),{max:150,ticks:[0,50,100,150],aria:'Public contracts mentioning AI by year'});
+const fill=(id,html)=>document.querySelector('#'+id+' tbody').innerHTML=html;
+const p1=v=>v==null?'n/a':pct(v);
+fill('t-sectors',D.adopt.sectors.map(s=>`<tr><td>${esc(s.label)}</td><td class="num">${p1(s.fr)}</td><td class="num">${p1(s.de)}</td><td class="num">${p1(s.eu)}</td></tr>`).join(''));
+fill('t-years',D.adopt.fr_years.map(s=>`<tr><td>${s.year}</td><td class="num">${p1(s.all)}</td><td class="num">${p1(s.large)}</td><td class="num">${p1(s.sme)}</td><td class="num">${p1(s.de_all)}</td><td class="num">${p1(s.eu_all)}</td></tr>`).join(''));
+fill('t-he',D.he.top.map(r=>`<tr><td>${esc(r[0])}</td><td class="num">${r[1]}</td><td class="num">€${r[2].toFixed(1)}M</td></tr>`).join(''));
+const clean=n=>n.replace(/\s*\(.*$/,'').replace('Ernst et Young Advisory','EY Advisory');
+fill('t-sup',D.decp.suppliers.slice(0,12).map(r=>`<tr><td>${esc(clean(r[0]))}</td><td class="num">${r[1]}</td><td class="num">${r[2]}</td></tr>`).join(''));
+const bn={"Direction de l'Evaluation de la Performance et des Affaires Financieres et Immobilières":"Interior ministry (DEPAFI)","Caisse des Depots et Consignations":"Caisse des Dépôts","Réseau des Acheteurs Hospitaliers":"RESAH (hospital purchasing network)","Centre National de la Fonction Publique Territoriale":"CNFPT (local-government training)","Chambre de Commerce et d'Industrie":"Chamber of Commerce and Industry","Chambre Commerce Industrie Nantes - Saint-Nazaire":"CCI Nantes Saint-Nazaire","Établissement Francais du Sang":"Établissement Français du Sang","Région Île de France":"Île-de-France region","Réseau Canope":"Réseau Canopé"};
+fill('t-buy',D.decp.buyers.map(r=>`<tr><td>${esc(bn[r[0]]||clean(r[0]))}</td><td class="num">${r[1]}</td></tr>`).join(''));
+fill('t-pres',D.pres.rows.map(r=>`<tr><td>${esc(r.c)}</td><td lang="fr">${/^https?:\/\//.test(r.u)?`<a href="${esc(r.u)}">${esc(r.t)}</a>`:esc(r.t)}</td><td>${esc(r.k)}</td><td class="date">${esc(r.d||'n/a')}</td></tr>`).join(''));
+cols('c-hal',D.lab.hal_years.map(r=>({label:r.label,value:r.value,tip:`<b>${r.label}</b><br>${r.co} of ${nf(r.n)} publications · ${r.value}%`})),{max:12,ticks:[0,4,8,12],aria:'Share of AI publications with a company co-author by year'});
+cols('c-anr',D.lab.anr_years.map(r=>({label:r.label,value:r.value,tip:`<b>${r.label}</b><br>${r.co} of ${nf(r.n)} projects · ${r.value}%<br>Companies received ${r.aid}% of the funding`})),{max:24,ticks:[0,8,16,24],aria:'Share of ANR projects with a funded company partner by year'});
+fill('t-hal',D.lab.top.map(r=>`<tr><td>${esc(r.g)}</td><td class="num">${r.p1}</td><td class="num">${r.p2}</td><td class="num">${r.all}</td><td>${esc(r.pub)}</td></tr>`).join(''));
+const P={{DATA_P}};
+cols('c-pat',P.years.map(r=>({label:r.label,value:r.value,tip:`<b>${r.label}</b><br>${r.value} applications<br>${r.share}% of French filing`})),{max:350,ticks:[0,100,200,300],aria:'Core AI patent applications at INPI by filing year'});
+hbars('c-pat-fr',P.fr.map(r=>({label:r.label,value:r.value})),{L:150,ticks:[0,50,100,150],max:160,emphAll:true,aria:'Largest AI patent filers at INPI since 2022'});
+hbars('c-pat-all',P.all.map(r=>({label:r.label,value:r.value})),{L:190,ticks:[0,100,200,300],max:340,emphAll:true,aria:'Largest AI patent filers across registers since 2022'});
+fill('t-pat50',P.p50.map(r=>`<tr><td>${esc(r[0])}</td><td class="num">${r[1]}</td><td class="num">${nf(r[3])}</td><td class="num">${pct(r[4])}</td></tr>`).join(''));
+const SU=[["GrAI Matter Labs",45,9,"Event-based, neuromorphic neural-network processing"],["Mipsology",32,0,"Accelerating neural-network computation"],["Pasqal",26,24,"Graph computation and quantum-processor configuration"],["Anotherbrain",9,0,"Anomaly detection"],["SoftAtHome",8,6,"Detecting infected machines and slowdowns from home gateways"],["Quantum Surgical",7,3,"Planning surgical trajectories, segmenting medical images"],["OSO-AI",7,6,"Analysing sound data to monitor and alert for people in care"],["Wandercraft",7,3,"Training neural networks"],["Dental Monitoring",6,0,"Analysing images of teeth"],["Extrality",6,1,"Physics simulation by deep learning"],["Adagos",5,0,"Building resource-efficient neural networks"],["Aryballe",5,2,"Odour detection for an electronic nose"],["Diabeloop",4,4,"Insulin-dose recommendations by deep reinforcement learning"]];
+fill('t-patsu',SU.map(r=>`<tr><td>${esc(r[0])}</td><td class="num">${r[1]}</td><td class="num">${r[2]}</td><td>${esc(r[3])}</td></tr>`).join(''));
+cols('c-su',D.su.years.map(r=>({label:r.label,value:r.value,tip:`<b>${r.label}</b><br>${nf(r.n)} of ${nf(r.all)} contracts · ${r.value}%<br>${r.firms} start-ups, ${r.buyers} buyers`})),{max:0.6,ticks:[0,0.2,0.4,0.6],aria:'Share of public contracts won by venture-backed start-ups by year'});
+</script>
+</body>
+</html>

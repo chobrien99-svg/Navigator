@@ -1,0 +1,1066 @@
+{
+ "prog": {
+  "sessions": 328,
+  "speakers": 674,
+  "orgs": 478,
+  "hours": 110.8,
+  "themes": [
+   {
+    "label": "Agents and agentic AI",
+    "value": 58,
+    "hours": 18.8
+   },
+   {
+    "label": "Scaling, adoption, deployment",
+    "value": 43,
+    "hours": 16.7
+   },
+   {
+    "label": "Trust, governance, regulation",
+    "value": 36,
+    "hours": 10.8
+   },
+   {
+    "label": "Data",
+    "value": 32,
+    "hours": 12.0
+   },
+   {
+    "label": "Value, ROI, productivity",
+    "value": 32,
+    "hours": 10.6
+   },
+   {
+    "label": "Sovereignty",
+    "value": 23,
+    "hours": 8.5
+   },
+   {
+    "label": "Customers and marketing",
+    "value": 16,
+    "hours": 5.8
+   },
+   {
+    "label": "Compute and infrastructure",
+    "value": 16,
+    "hours": 5.1
+   },
+   {
+    "label": "Skills, jobs, workforce",
+    "value": 10,
+    "hours": 3.8
+   },
+   {
+    "label": "Unions, social dialogue, works councils",
+    "value": 0,
+    "hours": 0.0
+   }
+  ],
+  "tracks": [
+   {
+    "label": "Tech & AI",
+    "value": 93,
+    "hours": 30.7
+   },
+   {
+    "label": "AI For Industry",
+    "value": 64,
+    "hours": 21.9
+   },
+   {
+    "label": "AI For Finance",
+    "value": 51,
+    "hours": 18.9
+   },
+   {
+    "label": "AI For Health",
+    "value": 39,
+    "hours": 14.0
+   },
+   {
+    "label": "AI For Retail & Consumers",
+    "value": 27,
+    "hours": 7.9
+   },
+   {
+    "label": "AI For Society",
+    "value": 15,
+    "hours": 5.5
+   },
+   {
+    "label": "AI For People",
+    "value": 13,
+    "hours": 4.3
+   },
+   {
+    "label": "AI For Travel",
+    "value": 11,
+    "hours": 2.6
+   },
+   {
+    "label": "AI For Defense",
+    "value": 8,
+    "hours": 2.6
+   },
+   {
+    "label": "AI For The Planet",
+    "value": 4,
+    "hours": 1.5
+   }
+  ],
+  "orgs_top": [
+   {
+    "label": "Artefact",
+    "value": 52
+   },
+   {
+    "label": "Nvidia",
+    "value": 12
+   },
+   {
+    "label": "European Commission",
+    "value": 11
+   },
+   {
+    "label": "Aramco",
+    "value": 10
+   },
+   {
+    "label": "Dell Technologies",
+    "value": 8
+   },
+   {
+    "label": "Groupe BPCE",
+    "value": 8
+   },
+   {
+    "label": "Crédit Agricole",
+    "value": 7
+   },
+   {
+    "label": "BNP Paribas",
+    "value": 6
+   },
+   {
+    "label": "Capgemini",
+    "value": 6
+   },
+   {
+    "label": "AXA",
+    "value": 6
+   },
+   {
+    "label": "Microsoft",
+    "value": 5
+   },
+   {
+    "label": "Accor",
+    "value": 5
+   },
+   {
+    "label": "Servier",
+    "value": 5
+   },
+   {
+    "label": "HPE",
+    "value": 5
+   },
+   {
+    "label": "NTT DATA",
+    "value": 4
+   },
+   {
+    "label": "Google",
+    "value": 4
+   }
+  ]
+ },
+ "adopt": {
+  "large": [
+   {
+    "label": "Finland",
+    "value": 79.4
+   },
+   {
+    "label": "Belgium",
+    "value": 76.41
+   },
+   {
+    "label": "Denmark",
+    "value": 74.52
+   },
+   {
+    "label": "Sweden",
+    "value": 71.87
+   },
+   {
+    "label": "Netherlands",
+    "value": 67.64
+   },
+   {
+    "label": "Norway",
+    "value": 66.04
+   },
+   {
+    "label": "France",
+    "value": 58.01
+   },
+   {
+    "label": "Spain",
+    "value": 57.46
+   },
+   {
+    "label": "Germany",
+    "value": 56.99
+   },
+   {
+    "label": "EU average",
+    "value": 55.03
+   },
+   {
+    "label": "Italy",
+    "value": 53.09
+   }
+  ],
+  "sme": [
+   {
+    "label": "Denmark",
+    "value": 40.99
+   },
+   {
+    "label": "Finland",
+    "value": 36.41
+   },
+   {
+    "label": "Sweden",
+    "value": 33.63
+   },
+   {
+    "label": "Belgium",
+    "value": 32.97
+   },
+   {
+    "label": "Netherlands",
+    "value": 31.87
+   },
+   {
+    "label": "Norway",
+    "value": 27.94
+   },
+   {
+    "label": "Germany",
+    "value": 24.93
+   },
+   {
+    "label": "Spain",
+    "value": 19.13
+   },
+   {
+    "label": "EU average",
+    "value": 18.9
+   },
+   {
+    "label": "France",
+    "value": 17.01
+   },
+   {
+    "label": "Italy",
+    "value": 15.7
+   }
+  ],
+  "fr_years": [
+   {
+    "year": "2021",
+    "all": 6.67,
+    "large": 30.95,
+    "sme": 6.03,
+    "de_all": 10.56,
+    "eu_all": 7.65
+   },
+   {
+    "year": "2023",
+    "all": 5.88,
+    "large": 20.94,
+    "sme": 5.44,
+    "de_all": 11.55,
+    "eu_all": 8.06
+   },
+   {
+    "year": "2024",
+    "all": 9.91,
+    "large": 32.74,
+    "sme": 9.25,
+    "de_all": 19.75,
+    "eu_all": 13.48
+   },
+   {
+    "year": "2025",
+    "all": 18.16,
+    "large": 58.01,
+    "sme": 17.01,
+    "de_all": 25.97,
+    "eu_all": 19.95
+   }
+  ],
+  "sectors": [
+   {
+    "label": "Information and communication",
+    "code": "J",
+    "eurostat_label": "Information and communication",
+    "fr": 58.98,
+    "de": 75.38,
+    "eu": 62.52
+   },
+   {
+    "label": "Pharmaceuticals",
+    "code": "C21",
+    "eurostat_label": "Manufacture of basic pharmaceutical products and pharmaceutical preparations",
+    "fr": 48.27,
+    "de": null,
+    "eu": 41.32
+   },
+   {
+    "label": "Travel agencies and tour operators",
+    "code": "N79",
+    "eurostat_label": "Travel agency, tour operator and other reservation service and related activities",
+    "fr": 47.83,
+    "de": 32.32,
+    "eu": 34.96
+   },
+   {
+    "label": "Professional, scientific and technical services",
+    "code": "M",
+    "eurostat_label": "Professional, scientific and technical activities",
+    "fr": 32.5,
+    "de": 48.3,
+    "eu": 40.43
+   },
+   {
+    "label": "Wholesale trade",
+    "code": "G46",
+    "eurostat_label": "Wholesale trade, except of motor vehicles and motorcycles",
+    "fr": 18.79,
+    "de": 32.36,
+    "eu": 23.42
+   },
+   {
+    "label": "Manufacturing",
+    "code": "C",
+    "eurostat_label": "Manufacturing",
+    "fr": 16.93,
+    "de": 24.38,
+    "eu": 17.27
+   },
+   {
+    "label": "Accommodation and food services",
+    "code": "I",
+    "eurostat_label": "Accommodation and food service activities",
+    "fr": 11.83,
+    "de": 14.63,
+    "eu": 11.98
+   },
+   {
+    "label": "Retail trade",
+    "code": "G47",
+    "eurostat_label": "Retail trade, except of motor vehicles and motorcycles",
+    "fr": 9.93,
+    "de": 23.42,
+    "eu": 15.46
+   },
+   {
+    "label": "Construction",
+    "code": "F",
+    "eurostat_label": "Construction",
+    "fr": 9.52,
+    "de": 14.28,
+    "eu": 10.79
+   },
+   {
+    "label": "Transport and storage",
+    "code": "H",
+    "eurostat_label": "Transportation and storage",
+    "fr": 8.96,
+    "de": 12.22,
+    "eu": 11.15
+   }
+  ]
+ },
+ "decp": {
+  "total_current": 1895153,
+  "ai": [
+   906,
+   183,
+   441
+  ],
+  "ftv": [
+   482,
+   142
+  ],
+  "by_year": [
+   {
+    "label": "2019",
+    "value": 6,
+    "buyers": 6
+   },
+   {
+    "label": "2020",
+    "value": 22,
+    "buyers": 13
+   },
+   {
+    "label": "2021",
+    "value": 23,
+    "buyers": 18
+   },
+   {
+    "label": "2022",
+    "value": 19,
+    "buyers": 17
+   },
+   {
+    "label": "2023",
+    "value": 47,
+    "buyers": 16
+   },
+   {
+    "label": "2024",
+    "value": 82,
+    "buyers": 47
+   },
+   {
+    "label": "2025",
+    "value": 126,
+    "buyers": 61
+   },
+   {
+    "label": "2026 to date",
+    "value": 96,
+    "buyers": 56
+   }
+  ],
+  "suppliers": [
+   [
+    "Ascent",
+    11,
+    10
+   ],
+   [
+    "Orsys",
+    10,
+    8
+   ],
+   [
+    "Wintics",
+    8,
+    1
+   ],
+   [
+    "Onepoint",
+    7,
+    5
+   ],
+   [
+    "Eviden France",
+    6,
+    4
+   ],
+   [
+    "Just AI",
+    6,
+    2
+   ],
+   [
+    "Videtics",
+    6,
+    1
+   ],
+   [
+    "Flandrin Technologies",
+    6,
+    1
+   ],
+   [
+    "Ernst et Young Advisory (EY Consulting-EY Parthenon-EY Fabernovel)",
+    5,
+    4
+   ],
+   [
+    "Orange Business Services",
+    5,
+    4
+   ],
+   [
+    "Capgemini Consulting ( )",
+    4,
+    4
+   ],
+   [
+    "Sopra Steria Group",
+    4,
+    3
+   ],
+   [
+    "Pyxis-Support",
+    4,
+    3
+   ],
+   [
+    "Collective Thinking",
+    4,
+    2
+   ]
+  ],
+  "buyers": [
+   [
+    "Caisse des Depots et Consignations",
+    26
+   ],
+   [
+    "Direction de l'Evaluation de la Performance et des Affaires Financieres et Immobilières",
+    23
+   ],
+   [
+    "Région Île de France",
+    21
+   ],
+   [
+    "Réseau des Acheteurs Hospitaliers",
+    16
+   ],
+   [
+    "Chambre de Commerce et d'Industrie",
+    15
+   ],
+   [
+    "Centre National de la Fonction Publique Territoriale",
+    15
+   ],
+   [
+    "Chambre Commerce Industrie Nantes - Saint-Nazaire",
+    12
+   ],
+   [
+    "Établissement Francais du Sang",
+    8
+   ],
+   [
+    "Région Provence-Alpes-Côte d'Azur (Conseil Régional P.A.C.A.)",
+    7
+   ],
+   [
+    "Réseau Canope",
+    7
+   ]
+  ],
+  "maxdate": "2026-11-27",
+  "bids": [
+   {
+    "year": 2024,
+    "n": 68,
+    "median": 3.0,
+    "single": 32.0
+   },
+   {
+    "year": 2025,
+    "n": 123,
+    "median": 3.0,
+    "single": 41.0
+   },
+   {
+    "year": 2026,
+    "n": 88,
+    "median": 6.0,
+    "single": 26.0
+   }
+  ],
+  "bids_training": [
+   [
+    2024,
+    21,
+    3.0
+   ],
+   [
+    2025,
+    22,
+    2.0
+   ],
+   [
+    2026,
+    31,
+    21.0
+   ]
+  ],
+  "bids_base": [
+   [
+    2024,
+    85403,
+    3.0
+   ],
+   [
+    2025,
+    91554,
+    3.0
+   ],
+   [
+    2026,
+    75307,
+    3.0
+   ]
+  ]
+ },
+ "he": {
+  "top": [
+   [
+    "Thales",
+    49,
+    29.28,
+    "Grandes entreprises"
+   ],
+   [
+    "STMicroelectronics",
+    17,
+    24.36,
+    "Grandes entreprises"
+   ],
+   [
+    "ArianeGroup",
+    3,
+    11.93,
+    "Grandes entreprises"
+   ],
+   [
+    "Nxp semiconductors France",
+    5,
+    5.35,
+    "Entreprises de taille intermédiaire"
+   ],
+   [
+    "Airbus",
+    11,
+    4.53,
+    "Grandes entreprises"
+   ],
+   [
+    "EDF",
+    14,
+    4.53,
+    "Grandes entreprises"
+   ],
+   [
+    "Philips France",
+    4,
+    3.51,
+    "Entreprises de taille intermédiaire"
+   ],
+   [
+    "Orange",
+    11,
+    3.45,
+    "Grandes entreprises"
+   ],
+   [
+    "Robert Bosch France",
+    2,
+    3.18,
+    "Grandes entreprises"
+   ],
+   [
+    "Valeo",
+    10,
+    3.17,
+    "Grandes entreprises"
+   ],
+   [
+    "CS Group",
+    5,
+    2.82,
+    "Grandes entreprises"
+   ],
+   [
+    "Nokia France",
+    10,
+    2.67,
+    "Grandes entreprises"
+   ]
+  ]
+ },
+ "pres": {
+  "total": 635,
+  "candidates": 31,
+  "work_all": 55,
+  "work_direct": 49,
+  "work_people": 22,
+  "themes": [
+   [
+    "Souveraineté numérique et cloud",
+    77
+   ],
+   [
+    "Recherche, investissement et entreprises",
+    65
+   ],
+   [
+    "Régulation de l'IA et AI Act",
+    52
+   ],
+   [
+    "Services aux usagers et démarches",
+    49
+   ],
+   [
+    "Droits, libertés et désinformation",
+    44
+   ],
+   [
+    "Gouvernance et outils publics",
+    34
+   ]
+  ],
+  "updated": "2026-11-27",
+  "rows": [
+   {
+    "c": "Nathalie Arthaud",
+    "t": "Réduire les horaires de tous sans licenciement ni baisse de salaire quand l'IA prend une partie du travail",
+    "u": "https://www.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html",
+    "d": "2026-09-29",
+    "k": "Industry and work"
+   },
+   {
+    "c": "Gabriel Attal",
+    "t": "Créer un crédit d'impôt productivité pour financer l'adoption de l'IA dans les entreprises",
+    "u": "https://attalpresident.fr/actualites/gabriel-attal-appelle-a-une-rupture-economique-dans-les-echos",
+    "d": "2026-06-17",
+    "k": "Industry and work"
+   },
+   {
+    "c": "Gabriel Attal",
+    "t": "Financer en partie la baisse des cotisations salariales par les gains de productivité de l'IA",
+    "u": "https://attalpresident.fr/actualites/dans-le-telegramme-gabriel-attal-veut-un-choc-de-salaires-et-instaurer-le-droit-au-brut",
+    "d": "2026-07-22",
+    "k": "Industry and work"
+   },
+   {
+    "c": "Gabriel Attal",
+    "t": "Former 20 millions de salariés à l'IA d'ici 2030",
+    "u": "https://attalpresident.fr/actualites/gabriel-attal-appelle-a-une-rupture-economique-dans-les-echos",
+    "d": "2026-06-17",
+    "k": "Jobs and training"
+   },
+   {
+    "c": "Gabriel Attal",
+    "t": "Former l'ensemble des Français à l'IA, du primaire à la reconversion professionnelle",
+    "u": "https://attalpresident.fr/programme/intelligence-artificielle",
+    "d": "",
+    "k": "Jobs and training"
+   },
+   {
+    "c": "Olivier Becht",
+    "t": "Créer un CDI portable garantissant un revenu tout au long de la vie active, face aux emplois menacés par l'IA",
+    "u": "https://becht2027.fr/chapitre/partie-5/",
+    "d": "2026-10-19",
+    "k": "Jobs and training"
+   },
+   {
+    "c": "Juan Branco",
+    "t": "Développer une filière robotique dans tous les domaines, y compris humanoïde",
+    "u": "https://ruches.org/projet-1784217879253.pdf",
+    "d": "2026-05-27",
+    "k": "Industry and work"
+   },
+   {
+    "c": "Bernard Cazeneuve",
+    "t": "Garantir le droit de se former tout au long de la vie face à l'IA",
+    "u": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599=",
+    "d": "2026-07-15",
+    "k": "Jobs and training"
+   },
+   {
+    "c": "Bernard Cazeneuve",
+    "t": "Organiser une réflexion collective dans l'entreprise sur le déploiement des outils d'IA",
+    "u": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599=",
+    "d": "2026-07-15",
+    "k": "Industry and work"
+   },
+   {
+    "c": "Nicolas Dupont-Aignan",
+    "t": "Créer un visa spécial « IA et Tech » pour les talents étrangers",
+    "u": "https://www.debout-la-france.fr/projet/intelligence-artificielle/",
+    "d": "2026-02-16",
+    "k": "Jobs and training"
+   },
+   {
+    "c": "Nicolas Dupont-Aignan",
+    "t": "Développer des solutions industrielles 4.0 intégrant l'IA et l'autonomie en robotique",
+    "u": "https://www.debout-la-france.fr/projet/sciences-souverainete-industrielle/",
+    "d": "",
+    "k": "Industry and work"
+   },
+   {
+    "c": "Olivier Faure",
+    "t": "Créer un « dividende IA » pour financer la protection sociale",
+    "u": "https://www.21news.be/olivier-faure-dans-une-entreprise-ou-il-y-a-dix-comptables-demain-avec-lia-il-ny-en-aura-peut-etre-plus-quun-seul/",
+    "d": "2026-09-26",
+    "k": "Industry and work"
+   },
+   {
+    "c": "Raphaël Glucksmann",
+    "t": "Ouvrir un campus international de l'IA pour former codeurs, juristes et scientifiques",
+    "u": "https://place-publique.eu/document/3Ari5O0s5O1L4iK1uyUhI0/pp-acte-un.pdf",
+    "d": "2026-03-25",
+    "k": "Jobs and training"
+   },
+   {
+    "c": "Jérôme Guedj",
+    "t": "Encadrer les mutations du travail portées par l'intelligence artificielle",
+    "u": "https://www.jeromeguedj2027.fr/lettre",
+    "d": "",
+    "k": "Industry and work"
+   },
+   {
+    "c": "David Lisnard",
+    "t": "Créer des clusters et filières d'avenir en robotique, cybersécurité, IA et data sciences",
+    "u": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+    "d": "",
+    "k": "Industry and work"
+   },
+   {
+    "c": "David Lisnard",
+    "t": "Former à l'IA à tous les niveaux, du BTS à la reconversion",
+    "u": "https://www.unenouvelleenergie.fr/lintelligence-artificielle-menace-ceux-qui-ne-pensent-plus/",
+    "d": "2026-02-11",
+    "k": "Jobs and training"
+   },
+   {
+    "c": "Bruno Le Maire",
+    "t": "Faire de l'adoption de l'IA une priorité pour les PME et toutes les administrations",
+    "u": "https://www.uneautrefrance.fr/_files/ugd/96b22b_a036d45b2acf415f90142b2ab83681b2.pdf",
+    "d": "2026-08-23",
+    "k": "Industry and work"
+   },
+   {
+    "c": "Bruno Le Maire",
+    "t": "Revoir les cartes de formation et privilégier l'alternance face à l'arrivée de l'IA",
+    "u": "https://www.uneautrefrance.fr/_files/ugd/96b22b_a036d45b2acf415f90142b2ab83681b2.pdf",
+    "d": "2026-08-23",
+    "k": "Jobs and training"
+   },
+   {
+    "c": "Bruno Le Maire",
+    "t": "Treizième mois exonéré de charges et d'impôt pour partager les gains de productivité liés à l'IA",
+    "u": "https://www.uneautrefrance.fr/_files/ugd/96b22b_a036d45b2acf415f90142b2ab83681b2.pdf",
+    "d": "2026-08-23",
+    "k": "Industry and work"
+   },
+   {
+    "c": "Jean-Luc Mélenchon",
+    "t": "Concerter entreprises, syndicats et métiers pour développer des IA qui assistent les travailleurs sans les surveiller ni les remplacer",
+    "u": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre7/",
+    "d": "2026-11-06",
+    "k": "Industry and work"
+   },
+   {
+    "c": "Jean-Luc Mélenchon",
+    "t": "Convertir les heures de travail supprimées par l'IA en temps libre plutôt qu'en chômage",
+    "u": "https://melenchon.fr/2026/07/22/une-nouvelle-gauche-daction-a-surgi-elle-est-faite-dinsoumis-et-de-verts-tous-ecologistes-interview-reporterre/",
+    "d": "2026-07-22",
+    "k": "Industry and work"
+   },
+   {
+    "c": "Jean-Luc Mélenchon",
+    "t": "Développer des filières de robotique dans la santé, la mer et l’espace",
+    "u": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2/",
+    "d": "2026-11-06",
+    "k": "Industry and work"
+   },
+   {
+    "c": "Jean-Luc Mélenchon",
+    "t": "Imposer le contrôle humain des décisions du management algorithmique et un droit de veto des travailleurs",
+    "u": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1/",
+    "d": "2026-11-06",
+    "k": "Industry and work"
+   },
+   {
+    "c": "Jean-Luc Mélenchon",
+    "t": "Porter la robotisation de l’industrie à 400 robots pour 10 000 salariés, au niveau de l’Allemagne",
+    "u": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2/",
+    "d": "2026-11-06",
+    "k": "Industry and work"
+   },
+   {
+    "c": "Marine Le Pen",
+    "t": "Développer la robotisation et l'IA pour créer des emplois et augmenter les salaires, non pour remplacer l'Homme",
+    "u": "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-orleans",
+    "d": "2026-10-25",
+    "k": "Industry and work"
+   },
+   {
+    "c": "Édouard Philippe",
+    "t": "Instaurer un droit à la reconversion pour les métiers menacés par l'IA",
+    "u": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-conquerante",
+    "d": "",
+    "k": "Jobs and training"
+   },
+   {
+    "c": "Florian Philippot",
+    "t": "Mener une réflexion stratégique pour concilier le développement de l'IA et l'emploi",
+    "u": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
+    "d": "2026-09-03",
+    "k": "Jobs and training"
+   },
+   {
+    "c": "Natacha Polony",
+    "t": "Préparer la révolution de l'IA et de la robotisation en relançant la production industrielle",
+    "u": "https://natachapolony2027.fr/natacha-polony/ma-vision",
+    "d": "2026-10-13",
+    "k": "Industry and work"
+   },
+   {
+    "c": "Natacha Polony",
+    "t": "Soutenir les filières de l'IA et de la robotique par un protectionnisme raisonné, une loi de programmation et la fiscalité",
+    "u": "https://natachapolony2027.fr/projet",
+    "d": "2026-10-22",
+    "k": "Industry and work"
+   },
+   {
+    "c": "Bruno Retailleau",
+    "t": "Appliquer un suramortissement de 100 % sur trois ans aux investissements dans l'IA, la robotique et le calcul",
+    "u": "https://www.avecretailleau.fr/projet/mesure/equiper-les-entreprises-francaises-en-intelligence",
+    "d": "2026-09-12",
+    "k": "Industry and work"
+   },
+   {
+    "c": "Bruno Retailleau",
+    "t": "Créer un Observatoire de l'emploi face à l'IA, métier par métier et bassin d'emploi par bassin d'emploi",
+    "u": "https://www.avecretailleau.fr/api/media/file/LR_IA.pdf",
+    "d": "2026-07-07",
+    "k": "Jobs and training"
+   },
+   {
+    "c": "Bruno Retailleau",
+    "t": "Former plusieurs millions d'actifs à l'IA en deux ans, avec un socle de vingt heures",
+    "u": "https://www.avecretailleau.fr/projet/mesure/former-des-millions-d-actifs-a-l-ia-en-deux-ans",
+    "d": "2026-09-12",
+    "k": "Jobs and training"
+   },
+   {
+    "c": "Bruno Retailleau",
+    "t": "Lancer un « Starter Pack IA » d'équipement des ETI et grandes PME, opéré avec des intégrateurs français",
+    "u": "https://www.avecretailleau.fr/projet/mesure/equiper-les-entreprises-francaises-en-intelligence",
+    "d": "2026-09-12",
+    "k": "Industry and work"
+   },
+   {
+    "c": "Bruno Retailleau",
+    "t": "Mettre en place un volet de reconversion pour les actifs dont le métier est transformé par l'IA",
+    "u": "https://www.avecretailleau.fr/api/media/file/LR_IA.pdf",
+    "d": "2026-07-07",
+    "k": "Jobs and training"
+   },
+   {
+    "c": "Bruno Retailleau",
+    "t": "Orienter le Fonds France Production vers la robotisation et l'automatisation des usines",
+    "u": "https://www.avecretailleau.fr/projet/mesure/creer-un-fonds-france-production-pour-moderniser-nos-usines",
+    "d": "2026-09-11",
+    "k": "Industry and work"
+   },
+   {
+    "c": "Fabien Roussel",
+    "t": "Donner aux salariés un droit de regard sur les usages de l'IA dans chaque entreprise",
+    "u": "https://www.humanite.fr/en-debat/big-data/fabien-roussel-lia-sera-avec-nous-si-elle-est-a-nous",
+    "d": "2026-06-11",
+    "k": "Industry and work"
+   },
+   {
+    "c": "François Ruffin",
+    "t": "Créer un Volontariat national de l'IA pour 5 000 jeunes ingénieurs",
+    "u": "https://nouspresident.fr/de-la-colonie-numerique-aux-souverainetes-numeriques/",
+    "d": "2026-11-17",
+    "k": "Jobs and training"
+   },
+   {
+    "c": "François Ruffin",
+    "t": "Donner aux représentants du personnel un pouvoir de codécision sur le déploiement des outils numériques",
+    "u": "https://nouspresident.fr/de-la-colonie-numerique-aux-souverainetes-numeriques/",
+    "d": "2026-11-17",
+    "k": "Industry and work"
+   },
+   {
+    "c": "François Ruffin",
+    "t": "Imposer aux algorithmes de planification et de logistique la pénibilité et la santé comme contraintes légales",
+    "u": "https://nouspresident.fr/de-la-colonie-numerique-aux-souverainetes-numeriques/",
+    "d": "2026-11-17",
+    "k": "Industry and work"
+   },
+   {
+    "c": "François Ruffin",
+    "t": "Prélever une contribution sur l'utilisation des algorithmes quand l'IA remplace massivement le travail humain",
+    "u": "https://nouspresident.fr/de-la-colonie-numerique-aux-souverainetes-numeriques/",
+    "d": "2026-11-17",
+    "k": "Industry and work"
+   },
+   {
+    "c": "François Ruffin",
+    "t": "Sanctuariser une liste de métiers définie démocratiquement face à l'IA, dont celui de professeur",
+    "u": "https://nouspresident.fr/de-la-colonie-numerique-aux-souverainetes-numeriques/",
+    "d": "2026-11-17",
+    "k": "Jobs and training"
+   },
+   {
+    "c": "Marine Tondelier",
+    "t": "Permettre aux CSE de rendre un avis conforme avant tout déploiement d'IA en entreprise",
+    "u": "https://marinetondelier.fr/s/Programme-2027.pdf",
+    "d": "2026-07-15",
+    "k": "Industry and work"
+   },
+   {
+    "c": "Marine Tondelier",
+    "t": "Reconnaître et valoriser le travail numérique, dont celui des travailleurs de la donnée",
+    "u": "https://marinetondelier.fr/s/Programme-2027.pdf",
+    "d": "2026-07-15",
+    "k": "Industry and work"
+   },
+   {
+    "c": "Marine Tondelier",
+    "t": "Reconnaître un droit à la transparence algorithmique dans les entreprises",
+    "u": "https://marinetondelier.fr/s/Programme-2027.pdf",
+    "d": "2026-07-15",
+    "k": "Industry and work"
+   },
+   {
+    "c": "Dominique de Villepin",
+    "t": "Adopter une loi d'accompagnement de l'IA avec revenu de transition pour les métiers à risque",
+    "u": "https://lafrancehumaniste.fr/articles/ia-pouvoir-de-dire-non-monopole-americain.html",
+    "d": "2026-06-13",
+    "k": "Jobs and training"
+   },
+   {
+    "c": "Dominique de Villepin",
+    "t": "Associer systématiquement les représentants des salariés aux décisions de déploiement de l'IA",
+    "u": "https://lafrancehumaniste.fr/articles/ia-pouvoir-de-dire-non-monopole-americain.html",
+    "d": "2026-06-13",
+    "k": "Industry and work"
+   },
+   {
+    "c": "Dominique de Villepin",
+    "t": "Principe d'une IA qui augmente le salarié sans le remplacer",
+    "u": "https://lafrancehumaniste.fr/articles/ia-pouvoir-de-dire-non-monopole-americain.html",
+    "d": "2026-06-13",
+    "k": "Industry and work"
+   },
+   {
+    "c": "Dominique de Villepin",
+    "t": "Élargir l'assiette de la CSG aux dépenses d'IA des entreprises et des ménages",
+    "u": "https://lafrancehumaniste.fr/articles/big-bang-la-regle-republicaine.html",
+    "d": "2026-08-28",
+    "k": "Industry and work"
+   },
+   {
+    "c": "Éric Zemmour",
+    "t": "Recourir à l'IA et à la robotique pour occuper des emplois aujourd'hui tenus par des travailleurs immigrés",
+    "u": "https://actu.orange.fr/politique/presidentielle-2027-eric-zemmour-place-l-ia-et-la-remigration-au-centre-du-programme-reconquete-magic-CNT000002rSkIx.html",
+    "d": "2026-09-13",
+    "k": "Jobs and training"
+   }
+  ]
+ }
+}
