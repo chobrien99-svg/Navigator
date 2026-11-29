@@ -131,6 +131,20 @@ Total counts were checked against INPI where possible: Renault had 568 published
 - **Duplicates merged:** Another Brain into Anotherbrain, and Dental Monitoring into DentalMonitoring.
 - **SIRENs added:** Aptimiz, BrightHeart and Emobot.
 
+## Note on INPI's ranking methodology (added 29 November 2026, not yet verified at source)
+
+Web-search summaries of INPI's ranking pages and reports say the method changed. The INPI site and the sites hosting copies of its reports could not be opened from this environment, so this must be checked against INPI's own methodology notes before publication.
+
+- **Up to the 2022 edition:** rankings counted applications *published* in the year, which were generally filed about 18 months earlier.
+- **From the 2023 edition:** rankings count applications *filed* in the calendar year by legal persons. INPI says this gives a more accurate picture of the year's activity. Utility certificates and provisional applications are included, and co-applicants are counted in full.
+- **Regional ranking 2025:** applications published by the EPO are reportedly added to those published by INPI, without double counting. It is not clear whether the national ranking does the same.
+
+**What this means for this dataset:**
+1. **INPI's ranking counts will always be higher than ours.** This dataset holds published applications only. INPI's own data includes applications that are never published (withdrawn, kept secret, or provisional applications not converted). This fits what was found: about 85% of 2023–2024 filings are published, and Renault has 568 published 2024 applications against INPI's 587.
+2. **AI shares stay valid; mixed ratios would not.** AI shares in `palmares_2025_ai.csv` divide published AI applications by published total applications, so both sides are on the same basis. Do not divide this dataset's AI counts by INPI's ranking figures (`inpi_count_2025_ranking`), which are on a different basis.
+3. **Older rankings are not comparable.** Ranking figures from before the 2023 edition count a different set of applications (by publication year) and cannot be compared with filing-year figures here, or with recent editions, without adjustment.
+4. **The EPO addition backs this dataset's approach.** INPI adding EPO-published applications suggests it also sees the French national route as undercounting French patenting. That supports reporting EP and WO filings alongside FR and not using FR alone as the headline.
+
 ## Checks that did not fully pass
 
 - **Not verified against INPI's ranking:** the 2024 ranking for Stellantis and Safran was not available, so their total counts are consistent with the 2025 ranking but not checked against INPI's own figures.
