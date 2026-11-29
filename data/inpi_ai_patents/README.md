@@ -40,7 +40,7 @@ INPI returns *current* codes for old applications too. That is why G06V and G06F
 | `palmares_2025_ai.csv` | The 50: published FR applications 2023/2024/2025, AI applications (core, wide) 2023–2025, AI share |
 | `parent_groups.csv` | Every raw name merged into a parent group, with the basis for the merge (343 names) |
 | `navigator_matches.csv` | Applicants found in Navigator (`organizations` + `legal_entities`), with SIREN and AI filing counts |
-| `smaller_companies.csv` | 383 companies with at least 2 wide-set filings, excluding the big groups and public research, flagged by Navigator presence (138 in Navigator after the phase44 additions) |
+| `smaller_companies.csv` | 383 companies with at least 2 wide-set filings, excluding the big groups and public research, flagged by Navigator presence (in Navigator after the phase44 and phase45 updates) |
 | `notes/inpi_api_findings.md` | What Step 0 established about the API |
 | `scripts/` | `extract.py` (API, needs `INPI_USERNAME`/`INPI_PASSWORD`), `parse.py`, `analyze.py`, `companies.py`, `groups.py` (merge rules) |
 | `raw/` | Raw API pages as returned. `raw/FR/all_2023-2025` (32 MB, every FR application, used for the top-50 denominators) is git-ignored and can be re-downloaded in about 32 calls |

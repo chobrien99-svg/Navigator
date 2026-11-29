@@ -108,7 +108,7 @@ Total counts were checked against INPI where possible: Renault had 568 published
 
 ## 4. Which start-ups and smaller companies appear, and are they in Navigator?
 
-383 companies outside the big groups and public research have at least two wide-set AI filings (FR+EP+WO). Of these, 138 are in Navigator. Source: `smaller_companies.csv`, column `in_navigator`; an AI filing count of at least 2 is required.
+383 companies outside the big groups and public research have at least two wide-set AI filings (FR+EP+WO). Of these, 141 are in Navigator. Source: `smaller_companies.csv`, column `in_navigator`; an AI filing count of at least 2 is required.
 
 **Most active** (filings, all collections): MyScript 65 (27 since 2022), GrAI Matter Labs 48, Dental Monitoring 34, Mipsology 32, Pasqal 26 (24 since 2022), Isorg 25, ID4US 22, Diabeloop 19, Another Brain 18, Prophesee 15, Volta Medical (filing as Substrate HD) 15 and Quantum Surgical 12.
 
@@ -127,9 +127,9 @@ Total counts were checked against INPI where possible: Renault had 568 published
   - Avantix, Egg-Chick and Cynove (established companies, not start-ups)
   - Lysia and Moduleus (no clear registry match)
 
-**Navigator data notes:**
-- Navigator appears to hold duplicate records for Another Brain / Anotherbrain and Dental Monitoring / DentalMonitoring. Only one of each pair has a SIREN.
-- Aptimiz, BrightHeart and Emobot are in Navigator without a SIREN.
+**Navigator cleanup, 29 November 2026** (`supabase/migrations/phase45`):
+- **Duplicates merged:** Another Brain into Anotherbrain, and Dental Monitoring into DentalMonitoring.
+- **SIRENs added:** Aptimiz, BrightHeart and Emobot.
 
 ## Checks that did not fully pass
 
