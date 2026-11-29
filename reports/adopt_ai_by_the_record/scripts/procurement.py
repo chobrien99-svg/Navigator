@@ -50,6 +50,7 @@ COL = {
     'subject': 'objet',
     'amount': 'montant',
     'current': 'donneesActuelles',
+    'amount_flag': 'montant_anomalie',
 }
 
 
@@ -65,7 +66,7 @@ def join(decp, startups, out, start='2019-01-01'):
     con.execute(f"""CREATE TABLE decp AS SELECT DISTINCT
         "{c['uid']}" uid, left("{c['holder_id']}", 9) siren, "{c['holder_name']}" holder,
         year("{c['date']}"::DATE) yr, "{c['buyer_id']}" buyer_id, "{c['buyer_name']}" buyer,
-        "{c['buyer_category']}" buyer_category, "{c['subject']}" subject, "{c['amount']}" amount
+        "{c['buyer_category']}" buyer_category, "{c['subject']}" subject, "{c['amount']}" amount, "{c['amount_flag']}" amount_flag
         FROM read_parquet('{decp}')
         WHERE "{c['current']}" AND "{c['date']}"::DATE >= DATE '{start}'""")
     con.execute(f"CREATE TABLE su AS SELECT * FROM read_csv_auto('{startups}', types={{'siren':'VARCHAR'}})")
@@ -86,7 +87,7 @@ def join(decp, startups, out, start='2019-01-01'):
     os.makedirs(out, exist_ok=True)
     json.dump([list(r) for r in rows], open(os.path.join(out, 'startup_contracts_by_year.json'), 'w'))
     con.execute(f"""COPY (SELECT yr notif_year, uid, holder, siren, buyer, buyer_category, subject,
-        amount amount_eur, '' amount_flag, vc venture_backed, ai ai_tagged FROM m ORDER BY yr, holder, uid)
+        amount amount_eur, amount_flag, vc venture_backed, ai ai_tagged FROM m ORDER BY yr, holder, uid)
         TO '{os.path.join(out, 'public_contracts_won_by_navigator_startups.csv')}' (HEADER, DELIMITER ',')""")
     con.execute(f"""COPY (SELECT DISTINCT siren, vc, ai FROM m ORDER BY siren)
         TO '{os.path.join(out, 'startup_contract_holders_flags.csv')}' (HEADER, DELIMITER ',')""")

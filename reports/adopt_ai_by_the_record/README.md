@@ -21,7 +21,8 @@ writes `build/adopt_ai_by_the_record.html` (git-ignored) and compares it with a 
 | `scripts/hal_dl.py`, `hal_co.py`, `anr.py` | Section 5 pipeline from the handoff, paths adapted; raw downloads go to `work/` (git-ignored) |
 | `data/page_static.json` | Data for sections 1–4 and 8 (`D.prog`, `D.adopt`, `D.decp`, `D.he`, `D.pres`), frozen from the live page: those analyses were built outside this repo |
 | `data/lab/` | HAL and ANR summaries from the handoff |
-| `data/procurement/` | Join outputs. **Currently the handoff's files** (DECP of 28 Nov 2026); replace by running `procurement.py join` |
+| `data/procurement/` | Join outputs, rebuilt on 29 November 2026 from the DECP file of 29 November 2026 and the Navigator export. The handoff's outputs (DECP of 28 November) are kept in `handoff_decp_2026-11-28/` for comparison |
+| `data/navigator/navigator_startups.csv` | Navigator export used by the join (6,451 SIRENs; 4,408 venture-backed; 760 AI-tagged), 29 November 2026 |
 | `data/navigator/navigator_counts.json` | Start-up counts from Navigator |
 | `reference/` | The live page (version 1795982630-860d) without its outer wrapper, for `--check` |
 | `HANDOFF.md` | The handoff note that described the changes made outside the repo |
@@ -33,9 +34,12 @@ writes `build/adopt_ai_by_the_record.html` (git-ignored) and compares it with a 
 3. `python scripts/procurement.py join --decp work/decp.parquet`
 4. `python scripts/build.py --check reference/live_1795982630-860d_inner.html` and review the differences.
 
-The join's DECP column names (`COL` in `procurement.py`) are assumptions: `join` prints the file's schema and stops if any is missing. The method reproduces the handoff's yearly file exactly when checked against its per-contract file, except buyer counts, which need buyer ids (not in that file).
+The join's DECP column names (`COL` in `procurement.py`) were checked against the file of 29 November 2026 (66 columns, 3,407,529 rows); `join` prints the schema and stops if any is missing. The method reproduces the handoff's yearly file exactly when checked against its per-contract file, except buyer counts, which need buyer ids (not in that file).
 
-## Known differences with the live page
+## Known differences with the live page (version 1795982630-860d)
+
+- Start-up procurement figures rebuilt: venture-backed contracts in 2025 are 1,410 (live: 1,408), growth since 2022 36% (live: 37%), winners 257 and 276 (live: 254 and 274), venture-backed holders 698 (live: 690). The rest of the block is unchanged. The differences come from a day-newer DECP file and from Navigator funding records added since the handoff.
+- Datakalab: "was folded into its parent company in 2025" (live: "Not all survive: … was struck off in 2025"), and the checklist item now cites the BODACC notices.
 
 - The live page is wrapped in an extra document skeleton (first and last lines). The build does not add it.
 - With current Navigator counts, "About 3,850 Navigator start-ups have no company number" becomes "About 3,900" (3,908 on 29 November 2026).

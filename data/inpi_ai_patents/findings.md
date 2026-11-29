@@ -120,7 +120,7 @@ AI is a small share of filing for most of the top 50. Together the 50 published 
 | Mipsology | 32 | 0 | yes |
 | Pasqal | 26 | 24 | yes |
 | Anotherbrain | 9 | 0 | yes |
-| Datakalab (struck off 2025) | 9 | 5 | no |
+| Datakalab (folded into its parent company, 2025) | 9 | 5 | no |
 | SoftAtHome | 8 | 6 | yes |
 | Quantum Surgical | 7 | 3 | yes |
 | OSO-AI | 7 | 6 | yes |
@@ -147,7 +147,7 @@ Their filings are mainly in handwriting or image recognition, sensors or medical
 - **Linked to its legal entity:** the existing Oso record (OSO-AI) now carries ORIKIO, SIREN 844900639.
 - **Already in Navigator under a brand name:** Volta Medical (Substrate HD) and MyndBlue (Digital for Mental Health).
 - **Not added:**
-  - Datakalab (struck off 2025)
+  - Datakalab (dissolved without liquidation by its sole shareholder, November 2025; removed from the register January 2026)
   - Sispia (ceased 2022)
   - Eclypia (in liquidation since January 2026)
   - Avantix, Egg-Chick and Cynove (established companies, not start-ups)
