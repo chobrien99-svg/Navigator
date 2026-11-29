@@ -1,129 +1,149 @@
 # Findings: AI patent applications with French applicants, 2016–2025
 
-Source: INPI patents API, extracted 29 November 2026. Definitions, method and checks are in `README.md`.
+Source: INPI patents API, extracted 29 November 2026. Definitions, method and checks are in `README.md`. **Final version: all AI figures use the core definition only** (see section 5).
 
 **Caveats for every figure:**
 - These are published applications, not granted patents.
 - 2024 is mostly published; 2025 is partial (about 31% of 2025 FR filings published so far).
-- Classification codes miss some AI inventions: 29% of keyword hits in 2022 had no wide-set code.
+- Classification codes miss some AI. In 2022, 29% of keyword hits carried no AI code even on the wider set of codes. Against the core codes alone the gap is larger, but it was not measured.
 - Applicant counts double-count co-filed applications.
 - FR, EP and WO filings are reported separately and not added together, because one invention can be filed in all three.
 
-> **Update, 29 November 2026: use core figures only.** A check of 50 applications carrying only the wide-set codes (G06V, G10L 15, G06F 40, G16H 50), read in full, found, after a second reader reviewed the 14 unclear cases, 8 clearly about AI, 11 unclear and 31 not about AI (`wide_only_sample_50.csv`). Even counting every unclear case as AI, under 40% are. Wide-set figures below overstate AI patenting and should not be published. Core figures were reliable in the first sample (15 of 15).
-> - On the core definition, 141 smaller companies have at least two filings, against 383 on the wide one.
-> - The core leaders are GrAI Matter Labs (45 filings), Mipsology (32) and Pasqal (26, 24 since 2022).
-> - MyScript has 3 core filings (65 wide), and ID4US, Isorg and Volta Medical have none.
-> - The report section now uses core figures only.
+**Definition.** Core = patent code G06N (machine learning, neural networks, knowledge-based and probabilistic models), excluding G06N 10 (quantum computing). The wider set of codes (G06V image recognition, G10L 15 speech recognition, G06F 40 language processing, G16H 50 medical diagnosis) is not used for any published figure: most applications carrying only those codes are not about AI (section 5). Columns marked `wide` in the CSV files are kept for reference only.
 
 ## 1. How many AI patent applications with a French applicant were filed each year?
 
-In the French national collection (FR), AI filings with a French applicant rose nineteen-fold from 2016 to 2024 on the core definition (16 to 309; sixfold on the wide definition, 73 to 435), while total French filings stayed flat at about 11,400 to 13,400 a year (`by_year.csv`, columns `FR_core`, `FR_all_with_french_applicant`).
+In the French national collection (FR), AI applications with a French applicant rose nineteen-fold from 2016 to 2024, from 16 to 309. Total French filing stayed flat at about 11,400 to 13,400 a year (`by_year.csv`, columns `FR_core`, `FR_all_with_french_applicant`).
 
-- **FR, core set** (machine learning and related, quantum excluded): 16 (2016), 34, 107, 142, 175, 193 (2021), 178, 198 (2023), 309 (2024, mostly published), 132 (2025, partial). Source: `by_year.csv`, `FR_core`.
-- **FR, wide set** (core plus image, speech, language and medical-diagnosis codes): 73 (2016), 69, 158, 233, 239, 292, 374, 381 (2023), 435 (2024), 202 (2025, partial). Source: `by_year.csv`, `FR_wide`.
-- **Share of all French-applicant FR filings:**
-  - Core: 0.12% in 2016, 1.68% in 2023, 2.66% in 2024.
-  - Wide: 0.54% in 2016, 3.23% in 2023, 3.74% in 2024.
-  - Source: `by_year.csv`, `FR_core_share_pct`, `FR_wide_share_pct`.
-- **EP and WO filings with a French applicant are as large again** (`by_year.csv`, `EP_wide`, `WO_wide`):
-  - EP: 93 (2016), 271 (2020), 350 (2023), 390 (2024).
-  - WO: 43 (2016), 164 (2020), 294 (2023), 299 (2024).
-- **The FR national route alone understates French AI patenting.** In 2020 there were 183 FR applications in plain G06N, against 434 patent families in the ministry baseline (`by_year.csv`, `FR_g06n`).
-- **Totals 2016–2025, FR with a French applicant:** 1,484 core and 2,456 wide.
+- **FR, by filing year:** 16 (2016), 34, 107, 142, 175, 193 (2021), 178, 198 (2023), 309 (2024, mostly published), 132 (2025, partial). Source: `by_year.csv`, `FR_core`.
+- **Growth pattern:** a fourfold rise from 2017 to 2019 (34 to 142), slower growth to 198 in 2023, then +56% in 2024.
+- **Share of all French-applicant FR filing:** 0.12% in 2016, 1.54% in 2020, 1.68% in 2023, 2.66% in 2024 (`FR_core_share_pct`).
+- **Total 2016–2025:** 1,484 FR applications.
+- **European and international filings with a French applicant** (`EP_core`, `WO_core`):
 
-## 2. Who are the top 30 French applicants of AI patents?
+| Year | EP | WO |
+|---|---|---|
+| 2016 | 25 | 17 |
+| 2020 | 127 | 82 |
+| 2023 | 188 | 157 |
+| 2024 | 207 | 141 |
 
-**FR collection, core set, 2016–2025** (`top_applicants.csv`, scope FR, period 2016-2025, set core):
+  These are comparable in size to the FR figures and cannot be added to them.
+- **The FR national route alone understates French AI patenting.** In 2020 there were 183 FR applications in plain G06N, against 434 patent families in the ministry baseline (`FR_g06n`).
 
-1. Stellantis 223
-2. CEA 165
-3. Orange 157
-4. Thales 137
-5. CNRS 86
-6. Safran 75
-7. Idemia 46
-8. Renault Group 45
-9. L'Oréal 37
-10. STMicroelectronics 24
+## 2. Who are the top French applicants of AI patents?
+
+**FR collection, 2016–2025** (`top_applicants.csv`, scope FR, set core):
+
+| Rank | Organisation | Applications |
+|---|---|---|
+| 1 | Stellantis | 223 |
+| 2 | CEA | 165 |
+| 3 | Orange | 157 |
+| 4 | Thales | 137 |
+| 5 | CNRS | 86 |
+| 6 | Safran | 75 |
+| 7 | Idemia | 46 |
+| 8 | Renault Group | 45 |
+| 9 | L'Oréal | 37 |
+| 10 | STMicroelectronics | 24 |
 
 Then Valeo 21, Atos/Eviden/Bull 18, b<>com 18, Université Paris-Saclay 15 and EDF 15.
 
-**Since 2022** (same file, period 2022-2025):
+**FR collection, 2022–2025:**
 
-1. Stellantis 150
-2. Orange 114
-3. CEA 74
-4. Thales 70
-5. CNRS 47
-6. Safran 43
-7. Renault 32
-8. L'Oréal 28
-9. Idemia 19
-10. Valeo 16
+| Rank | Organisation | Applications |
+|---|---|---|
+| 1 | Stellantis | 150 |
+| 2 | Orange | 114 |
+| 3 | CEA | 74 |
+| 4 | Thales | 70 |
+| 5 | CNRS | 47 |
+| 6 | Safran | 43 |
+| 7 | Renault Group | 32 |
+| 8 | L'Oréal | 28 |
+| 9 | Idemia | 19 |
+| 10 | Valeo | 16 |
 
-Orange moves from third to second; carmakers and telecoms lead the national route.
+**Counting EP and WO filings too, the order changes** (scope FR+EP+WO filings):
 
-**Counting EP and WO filings too, the leader changes** (`top_applicants.csv`, scope FR+EP+WO filings):
-- **2016–2025 core:**
-  1. Schlumberger/SLB 454
-  2. CEA 336
-  3. Thales 304
-  4. Orange 250
-  5. Stellantis 246
-  6. CNRS 217
-  7. InterDigital 182
-  8. Safran 109
-- **2022–2025 core:**
-  1. SLB 327
-  2. Orange 185
-  3. Thales 164
-  4. Stellantis 163
-  5. InterDigital 148
-  6. CEA 142
-- **About the two newcomers:**
-  - Schlumberger's French arm (Services Pétroliers Schlumberger) files almost entirely at EP/WO, with foreign group entities as co-applicants.
-  - InterDigital's French subsidiaries (ex-Technicolor research in Rennes) belong to a US-owned group.
+| Rank | 2016–2025 | | 2022–2025 | |
+|---|---|---|---|---|
+| 1 | Schlumberger (SLB) | 454 | Schlumberger (SLB) | 327 |
+| 2 | CEA | 336 | Orange | 185 |
+| 3 | Thales | 304 | Thales | 164 |
+| 4 | Orange | 250 | Stellantis | 163 |
+| 5 | Stellantis | 246 | InterDigital | 148 |
+| 6 | CNRS | 217 | CEA | 142 |
+| 7 | InterDigital | 182 | CNRS | 117 |
+| 8 | Safran | 109 | Safran | 62 |
 
-Whether to count foreign-owned French entities is an editorial choice; they are flagged in `parent_groups.csv`.
+About the two foreign-owned groups:
+- Schlumberger's French arm (Services Pétroliers Schlumberger) files almost entirely at EP and WO, with foreign group entities as co-applicants.
+- InterDigital's French subsidiaries are the former Technicolor research teams in Rennes; the group is US-owned.
+
+Whether to count foreign-owned French entities is an editorial choice. They are flagged in `parent_groups.csv`.
 
 ## 3. How much AI do INPI's 50 largest filers patent?
 
-AI is a small share of filing for most of the top 50. Taken together, the 50 published 19,426 FR applications filed in 2023–2025, of which 537 (2.8%) are core AI and 813 (4.2%) wide AI. Across all French-applicant FR filings, the shares are 2.3% and 3.7%. Source: `palmares_2025_ai.csv`; summed totals double-count a few co-filings among the 50.
+AI is a small share of filing for most of the top 50. Together the 50 published 19,426 FR applications filed in 2023–2025, of which 537 (2.8%) are AI. Across all French-applicant FR filing the share is 2.3%. Source: `palmares_2025_ai.csv`. Summed totals double-count a few co-filings among the 50.
 
-**Highest AI shares, 2023–2025** (core share / wide share, AI filings / total):
+**Highest AI shares, 2023–2025:**
 
-| Organisation | Core share | Wide share | AI filings / total |
+| Organisation | AI applications | All applications | AI share |
 |---|---|---|---|
-| Orange | 19.0% | 23.0% | 95 core / 499 |
-| Idemia | 11.9% | 36.7% | 40 wide / 109 |
-| SNCF | 9.1% | 24.7% | 19 wide / 77 |
-| Thales | 10.4% | 13.1% | 55 core / 528 |
-| Université Paris-Saclay | 11.1% | 12.7% | |
-| Ingenico | 0% | 14.9% | wide only |
-| EDF | 6.5% | 7.4% | |
+| Orange | 95 | 499 | 19.0% |
+| Idemia | 13 | 109 | 11.9% |
+| Université Paris-Saclay | 7 | 63 | 11.1% |
+| Thales | 55 | 528 | 10.4% |
+| SNCF | 7 | 77 | 9.1% |
+| EDF | 7 | 108 | 6.5% |
+| Inserm | 4 | 87 | 4.6% |
+| CNRS | 32 | 795 | 4.0% |
+| CEA | 51 | 1,298 | 3.9% |
+| Stellantis | 122 | 3,234 | 3.8% |
 
-**The two largest filers, by contrast:**
-- Stellantis has the largest AI count (122 core, 205 wide), but that is only 3.8% / 6.3% of its 3,234 applications.
-- Safran's share is 1.3% / 1.7% (35 core out of 2,690).
-
-**CEA and CNRS are about 4%** (51 and 32 core).
-
-**20 of the 50 have no core-AI filings in 2023–2025:** STMicroelectronics, SEB, Arkema, Schaeffler, GTT, Soitec, ACC, Bosch, Continental, SKF, Somfy, LVMH, Sidel, Fives, Verkor, Aptar, ARaymond, Ceva, Roborock and Ingenico.
-
-Total counts were checked against INPI where possible: Renault had 568 published applications for 2024, against INPI's 587.
+- **The largest filers patent little AI.** Stellantis has the largest AI count but it is 3.8% of its applications. Safran's share is 1.3% (35 of 2,690), Renault's 1.9% and L'Oréal's 1.3%.
+- **Small numbers.** Idemia, Paris-Saclay, SNCF and EDF have high shares on small counts (7 to 13 applications), so treat their percentages with care.
+- **20 of the 50 have no AI applications in 2023–2025:** STMicroelectronics, SEB, Arkema, Schaeffler, GTT, Soitec, ACC, Bosch, Continental, SKF, Somfy, LVMH, Sidel, Fives, Verkor, Aptar, ARaymond, Ceva, Roborock and Ingenico.
+- **Reliability.** Shares for TotalEnergies, LVMH, Schaeffler, Ceva and Arkema are less reliable because their published totals fall well short of INPI's counts (see the methodology section).
 
 ## 4. Which start-ups and smaller companies appear, and are they in Navigator?
 
-383 companies outside the big groups and public research have at least two wide-set AI filings (FR+EP+WO). Of these, 141 are in Navigator. Source: `smaller_companies.csv`, column `in_navigator`; an AI filing count of at least 2 is required.
+141 companies outside the big groups and public research have at least two AI applications (FR, EP and WO combined, 2016–2025). 61 of them are in Navigator. Source: `smaller_companies.csv`, columns `core_filings` and `in_navigator`.
 
-**Most active** (filings, all collections): MyScript 65 (27 since 2022), GrAI Matter Labs 48, Dental Monitoring 34, Mipsology 32, Pasqal 26 (24 since 2022), Isorg 25, ID4US 22, Diabeloop 19, Another Brain 18, Prophesee 15, Volta Medical (filing as Substrate HD) 15 and Quantum Surgical 12.
+**Most active:**
 
-**Most active since 2022:** MyScript 27, Pasqal 24, ID4US 22, Volta Medical 11, Unissey 10, Eclypia 10, then Isorg, GrAI Matter Labs and Diabeloop with 9 each.
+| Company | AI filings 2016–2025 | Since 2022 | In Navigator |
+|---|---|---|---|
+| GrAI Matter Labs | 45 | 9 | yes |
+| Mipsology | 32 | 0 | yes |
+| Pasqal | 26 | 24 | yes |
+| Anotherbrain | 9 | 0 | yes |
+| Datakalab (struck off 2025) | 9 | 5 | no |
+| SoftAtHome | 8 | 6 | yes |
+| Quantum Surgical | 7 | 3 | yes |
+| OSO-AI | 7 | 6 | yes |
+| Wandercraft | 7 | 3 | yes |
+| Dental Monitoring | 6 | 0 | yes |
+| Extrality | 6 | 1 | yes |
+| Netri | 6 | 3 | yes |
 
-**Navigator matches:** `navigator_matches.csv` lists the applicants found in Navigator, with SIREN and AI filing counts.
+Avantix (8) and Lysia (6) are excluded: Avantix is an established firm founded in 1979, and "Lysia" has no clear registry match.
+
+**Companies that drop out on the core definition.** Several busy filers file almost entirely under the wider codes:
+
+| Company | Core filings | Wider codes |
+|---|---|---|
+| MyScript | 3 | 65 |
+| ID4US | 0 | 22 |
+| Isorg | 0 | 25 |
+| Volta Medical | 0 | 15 |
+
+Their filings are mainly in handwriting or image recognition, sensors or medical devices. Some may involve AI, but the patent codes do not show it, so they are not counted.
 
 **Navigator update, 29 November 2026** (`supabase/migrations/phase44`):
-- **Added:** MyScript, ID4US, Unissey, KerQuest and Zhor Tech, each with a SIREN checked against the registry.
+- **Added:** MyScript, ID4US, Unissey, KerQuest and Zhor Tech, each with a SIREN checked against the registry. They were chosen on the wider codes. They are real, active companies, but most have few or no core AI filings.
 - **Linked to its legal entity:** the existing Oso record (OSO-AI) now carries ORIKIO, SIREN 844900639.
 - **Already in Navigator under a brand name:** Volta Medical (Substrate HD) and MyndBlue (Digital for Mental Health).
 - **Not added:**
@@ -136,6 +156,22 @@ Total counts were checked against INPI where possible: Renault had 568 published
 **Navigator cleanup, 29 November 2026** (`supabase/migrations/phase45`):
 - **Duplicates merged:** Another Brain into Anotherbrain, and Dental Monitoring into DentalMonitoring.
 - **SIRENs added:** Aptimiz, BrightHeart and Emobot.
+
+## 5. What counts as AI: the two checks
+
+**Sample 1, all AI codes, 20 applications.** One was quantum computing only and is outside both definitions. All 15 with a core code were about AI. 3 of the 4 with only the wider codes were not.
+
+**Sample 2, wider codes only, 50 applications.** Drawn at random from 902 French applications filed 2016–2024 (`wide_only_sample_50.csv`). Each title and summary was read. A second, independent reader then reviewed the cases the first could not decide, without seeing the first reader's verdicts.
+
+| Verdict | First reader | Final |
+|---|---|---|
+| Clearly AI | 7 | **8 (16%)** |
+| Cannot tell from the summary | 14 | **11 (22%)** |
+| Not AI | 29 | **31 (62%)** |
+
+- The second reader moved one case to AI. Its summary states "méthode de classification par apprentissage machine", in a part of the text the first reader had not read; the first reading used summaries cut to 520 characters. The second reader moved two cases to not AI (explicit signal processing; fixed thresholds) and agreed on the other 11.
+- **Conclusion:** even counting every undecided case as AI, fewer than 4 in 10 applications with only the wider codes are about AI. The wider codes were dropped from all figures.
+- **Limit:** verdicts rest on summaries only. The INPI records contain no claims or full descriptions, so the 11 undecided cases could only be settled by reading the full patents.
 
 ## INPI's ranking methodology (confirmed from the 2023 and 2024 ranking reports)
 
