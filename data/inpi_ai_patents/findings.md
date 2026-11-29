@@ -9,7 +9,7 @@ Source: INPI patents API, extracted 29 November 2026. Definitions, method and ch
 - Applicant counts double-count co-filed applications.
 - FR, EP and WO filings are reported separately and not added together, because one invention can be filed in all three.
 
-> **Update, 29 November 2026: use core figures only.** A check of 50 applications carrying only the wide-set codes (G06V, G10L 15, G06F 40, G16H 50), read in full, found 7 clearly about AI, 14 unclear and 29 not about AI (`wide_only_sample_50.csv`). Wide-set figures below overstate AI patenting and should not be published. Core figures were reliable in the first sample (15 of 15).
+> **Update, 29 November 2026: use core figures only.** A check of 50 applications carrying only the wide-set codes (G06V, G10L 15, G06F 40, G16H 50), read in full, found, after a second reader reviewed the 14 unclear cases, 8 clearly about AI, 11 unclear and 31 not about AI (`wide_only_sample_50.csv`). Even counting every unclear case as AI, under 40% are. Wide-set figures below overstate AI patenting and should not be published. Core figures were reliable in the first sample (15 of 15).
 > - On the core definition, 141 smaller companies have at least two filings, against 383 on the wide one.
 > - The core leaders are GrAI Matter Labs (45 filings), Mipsology (32) and Pasqal (26, 24 since 2022).
 > - MyScript has 3 core filings (65 wide), and ID4US, Isorg and Volta Medical have none.
