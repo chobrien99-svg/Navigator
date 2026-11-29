@@ -14,7 +14,7 @@ Classification codes are the definition. Keywords are used only to check the gap
 |---|---|---|
 | Plain G06N | G06N (any group) | As in the 2010–2021 baseline, including quantum computing |
 | Core | G06N excluding G06N 10/ | Machine learning, neural networks (G06N 3), knowledge-based models (G06N 5), probabilistic/fuzzy models (G06N 7), machine learning (G06N 20) |
-| Wide | Core + G06V + G10L 15/ + G06F 40/ + G16H 50/ | Adds image and video recognition, speech recognition, natural-language processing, and medical diagnosis, simulation or data mining |
+| Wide | Core + G06V + G10L 15/ + G06F 40/ + G16H 50/ | Adds image and video recognition, speech recognition, natural-language processing, and medical diagnosis, simulation or data mining **Not used for published figures:** most applications with only these codes are not AI (see `findings.md`, section 5). |
 
 **Code definitions checked against IPC 2024/2025:**
 - G06N 10 has been quantum computing since IPC 2022.01, so it is excluded from core.
@@ -41,7 +41,7 @@ INPI returns *current* codes for old applications too. That is why G06V and G06F
 | `palmares_2025_ai.csv` | The 50: published FR applications 2023/2024/2025, AI applications (core, wide) 2023–2025, AI share |
 | `parent_groups.csv` | Every raw name merged into a parent group, with the basis for the merge (343 names) |
 | `navigator_matches.csv` | Applicants found in Navigator (`organizations` + `legal_entities`), with SIREN and AI filing counts |
-| `smaller_companies.csv` | 383 companies with at least 2 wide-set filings, excluding the big groups and public research, flagged by Navigator presence (in Navigator after the phase44 and phase45 updates) |
+| `smaller_companies.csv` | 383 companies with at least 2 wide-set filings (column `core_filings` gives core counts: 141 have at least 2, of which 61 are in Navigator), excluding the big groups and public research, flagged by Navigator presence |
 | `notes/inpi_api_findings.md` | What Step 0 established about the API |
 | `scripts/` | `extract.py` (API, needs `INPI_USERNAME`/`INPI_PASSWORD`), `parse.py`, `analyze.py`, `companies.py`, `groups.py` (merge rules) |
 | `raw/` | Raw API pages as returned. `raw/FR/all_2023-2025` (32 MB, every FR application, used for the top-50 denominators) is git-ignored and can be re-downloaded in about 32 calls |
@@ -66,6 +66,7 @@ The search results do not include SIREN, and fetching it per record would cost o
 | Total FR applications per year vs INPI's published totals | **Pass, with a known gap.** Published: 13,362 (2023), 13,137 (2024), 5,175 (2025). INPI totals: 15,458 (2024) and 16,807 (2025). About 85% of applications filed in 2023 and 2024 are published; the rest are withdrawn before publication or kept secret. 2025 is 31% published so far. |
 | Ranked organisations vs INPI's ranking counts | **Pass.** Against INPI's 2023 and 2024 rankings (filing-date basis, both years past publication), the matchable organisations reach 90% (2023) and 91% (2024) of INPI's counts. Big AI filers match closely: Stellantis 96%/96%, CEA 91%/99%, Orange 100%/94%, Thales 79%/100%, Renault 96%/97%. Low coverage for Schaeffler, Ceva, TotalEnergies, LVMH and Arkema. See `palmares_check_2023_2024.csv` and the methodology section of `findings.md`. |
 | 20 random wide-set applications read by title and abstract | 1 was quantum-only (outside both sets). **3 of the other 19 are not AI:** a rule-based patent-text tool, a regex string parser (both G06F 40 only) and a classical 3D descriptor method (G06V only). All 3 come from the wide-only codes. |
+| 50 random applications with only the wider codes, read by two readers | 8 AI, 11 cannot tell from the summary, 31 not AI. The wider codes were dropped from all published figures. See `wide_only_sample_50.csv` and `findings.md` section 5. |
 | No slice hit the pagination ceiling | **Pass.** There is no ceiling. Every query was paged to the end and the row count matches the reported total for all 7 slices. |
 | Every merge has a stated basis | **Pass.** 343 merged names, each with a `basis`. |
 | Keyword gap (FR, filed 2022) | 132 applications match the keyword query; **38 (29%) carry no wide-set code**. The elided form ("d'intelligence artificielle") returns the same 132. Accents had to be stripped (the engine returns 0 for accented terms). |
