@@ -67,6 +67,13 @@ This changes the plan:
 - The brief's month-by-code slicing (about 600 queries per collection) **is not needed and would not fit the quota**. Since there is no pagination ceiling, the whole wide set for one collection and one year is a few pages of 500.
 - Reading SIREN from full records means one call per application (thousands). That does not fit either. Cheaper options: (a) one `[DESI=<siren>]` count query per organisation for the top-50 denominators and the Navigator match; (b) match applicant names (`DENM`) to SIREN locally.
 
+## Settled during the extraction run (29 November 2026)
+
+- **Volume:** the run used 90 calls with pages of 1,000 (no `size` cap was hit). `X-Rate-Limit-Remaining` went from 98 to about 9 without a 429.
+- **Keyword validation:** run without accents for FR 2022. 132 hits, 38 of which carry no wide-set code. The elided variant gives the same 132.
+- **Code definitions:** checked (see README). G06N 10 is quantum computing.
+- **`IPCR` field:** the returned `IPCR` values contain the codes used to compute set membership locally. Every record the search returned carries at least one G06N, G06V, G10L 15, G06F 40 or G16H 50 code, so search and local flags agree.
+
 ## Not checked yet
 
 - INPI's Swagger page and palmaresbrevets.inpi.fr are blocked by this environment's network rules. The top 50 has been transcribed from the 3 March 2026 press release instead, into `palmares_2025_top50.csv` (it has 9 public institutions and 4 ETIs, as the release says).

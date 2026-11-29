@@ -1,0 +1,127 @@
+{
+ "FR_all_2016": {
+  "collection": "FR",
+  "query": "[DEPD=2016]",
+  "count": 15077
+ },
+ "FR_all_depaFR_2016": {
+  "collection": "FR",
+  "query": "[DEPD=2016] ET [DEPA=FR]",
+  "count": 13421
+ },
+ "FR_all_2017": {
+  "collection": "FR",
+  "query": "[DEPD=2017]",
+  "count": 15004
+ },
+ "FR_all_depaFR_2017": {
+  "collection": "FR",
+  "query": "[DEPD=2017] ET [DEPA=FR]",
+  "count": 13410
+ },
+ "FR_all_2018": {
+  "collection": "FR",
+  "query": "[DEPD=2018]",
+  "count": 15060
+ },
+ "FR_all_depaFR_2018": {
+  "collection": "FR",
+  "query": "[DEPD=2018] ET [DEPA=FR]",
+  "count": 13412
+ },
+ "FR_all_2019": {
+  "collection": "FR",
+  "query": "[DEPD=2019]",
+  "count": 14664
+ },
+ "FR_all_depaFR_2019": {
+  "collection": "FR",
+  "query": "[DEPD=2019] ET [DEPA=FR]",
+  "count": 13073
+ },
+ "FR_all_2020": {
+  "collection": "FR",
+  "query": "[DEPD=2020]",
+  "count": 12722
+ },
+ "FR_all_depaFR_2020": {
+  "collection": "FR",
+  "query": "[DEPD=2020] ET [DEPA=FR]",
+  "count": 11383
+ },
+ "FR_all_2021": {
+  "collection": "FR",
+  "query": "[DEPD=2021]",
+  "count": 13079
+ },
+ "FR_all_depaFR_2021": {
+  "collection": "FR",
+  "query": "[DEPD=2021] ET [DEPA=FR]",
+  "count": 11904
+ },
+ "FR_all_2022": {
+  "collection": "FR",
+  "query": "[DEPD=2022]",
+  "count": 12957
+ },
+ "FR_all_depaFR_2022": {
+  "collection": "FR",
+  "query": "[DEPD=2022] ET [DEPA=FR]",
+  "count": 11751
+ },
+ "FR_all_2023": {
+  "collection": "FR",
+  "query": "[DEPD=2023]",
+  "count": 13362
+ },
+ "FR_all_depaFR_2023": {
+  "collection": "FR",
+  "query": "[DEPD=2023] ET [DEPA=FR]",
+  "count": 11789
+ },
+ "FR_all_2024": {
+  "collection": "FR",
+  "query": "[DEPD=2024]",
+  "count": 13137
+ },
+ "FR_all_depaFR_2024": {
+  "collection": "FR",
+  "query": "[DEPD=2024] ET [DEPA=FR]",
+  "count": 11616
+ },
+ "FR_all_2025": {
+  "collection": "FR",
+  "query": "[DEPD=2025]",
+  "count": 5175
+ },
+ "FR_all_depaFR_2025": {
+  "collection": "FR",
+  "query": "[DEPD=2025] ET [DEPA=FR]",
+  "count": 4319
+ },
+ "FR_kw_2022": {
+  "collection": "FR",
+  "query": "[(TIT OU ABFR)=(\"intelligence artificielle\" OU \"apprentissage automatique\" OU \"reseau* de neurones\" OU \"apprentissage profond\")] ET [DEPD=2022]",
+  "count": 132
+ },
+ "FR_kw_elided_2022": {
+  "collection": "FR",
+  "query": "[(TIT OU ABFR)=(\"d'intelligence artificielle\" OU \"d'apprentissage automatique\" OU \"reseau* de neurones\" OU \"d'apprentissage profond\")] ET [DEPD=2022]",
+  "count": 132
+ },
+ "FR_kw_not_wide_2022": {
+  "collection": "FR",
+  "query": "[(TIT OU ABFR)=(\"intelligence artificielle\" OU \"apprentissage automatique\" OU \"reseau* de neurones\" OU \"apprentissage profond\")] ET [DEPD=2022] SAUF [IPCR=(G06N OU G06V OU G10L15 OU G06F40 OU G16H50)]",
+  "count": 38
+ },
+ "FR_wide_2022": {
+  "collection": "FR",
+  "query": "[IPCR=(G06N OU G06V OU G10L15 OU G06F40 OU G16H50)] ET [DEPD=2022]",
+  "count": 419
+ },
+ "FR_G06N_all_years": {
+  "collection": "FR",
+  "query": "[IPCR=G06N]",
+  "count": 2022
+ }
+}
