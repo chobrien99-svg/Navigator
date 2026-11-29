@@ -108,32 +108,28 @@ Total counts were checked against INPI where possible: Renault had 568 published
 
 ## 4. Which start-ups and smaller companies appear, and are they in Navigator?
 
-383 companies outside the big groups and public research have at least two wide-set AI filings (FR+EP+WO). Of these, 130 are in Navigator. Source: `smaller_companies.csv`, column `in_navigator`; an AI filing count of at least 2 is required.
+383 companies outside the big groups and public research have at least two wide-set AI filings (FR+EP+WO). Of these, 138 are in Navigator. Source: `smaller_companies.csv`, column `in_navigator`; an AI filing count of at least 2 is required.
 
-**Most active** (filings, all collections):
+**Most active** (filings, all collections): MyScript 65 (27 since 2022), GrAI Matter Labs 48, Dental Monitoring 34, Mipsology 32, Pasqal 26 (24 since 2022), Isorg 25, ID4US 22, Diabeloop 19, Another Brain 18, Prophesee 15, Volta Medical (filing as Substrate HD) 15 and Quantum Surgical 12.
 
-| Company | Filings | Since 2022 | In Navigator |
-|---|---|---|---|
-| MyScript | 65 | 27 | no |
-| GrAI Matter Labs | 48 | | yes |
-| Dental Monitoring | 34 | | yes |
-| Mipsology | 32 | 0 | yes |
-| Pasqal | 26 | 24 | yes |
-| Isorg | 25 | | yes |
-| ID4US | 22 | | no |
-| Diabeloop | 19 | | yes |
-| Another Brain | 18 | | yes |
-| Prophesee | 15 | | yes |
-| Substrate HD | 15 | | no |
-| Quantum Surgical | 12 | | yes |
+**Most active since 2022:** MyScript 27, Pasqal 24, ID4US 22, Volta Medical 11, Unissey 10, Eclypia 10, then Isorg, GrAI Matter Labs and Diabeloop with 9 each.
 
-**Most active since 2022:** MyScript 27, Pasqal 24, ID4US 22, Substrate HD 11, Unissey 10, Eclypia 10, then Isorg, GrAI Matter Labs and Diabeloop with 9 each.
+**Navigator matches:** `navigator_matches.csv` lists the applicants found in Navigator, with SIREN and AI filing counts.
 
-**Navigator matches:** 217 applicants are in Navigator, together accounting for 737 French-applicant AI filings (`navigator_matches.csv`).
+**Navigator update, 29 November 2026** (`supabase/migrations/phase44`):
+- **Added:** MyScript, ID4US, Unissey, KerQuest and Zhor Tech, each with a SIREN checked against the registry.
+- **Linked to its legal entity:** the existing Oso record (OSO-AI) now carries ORIKIO, SIREN 844900639.
+- **Already in Navigator under a brand name:** Volta Medical (Substrate HD) and MyndBlue (Digital for Mental Health).
+- **Not added:**
+  - Datakalab (struck off 2025)
+  - Sispia (ceased 2022)
+  - Eclypia (in liquidation since January 2026)
+  - Avantix, Egg-Chick and Cynove (established companies, not start-ups)
+  - Lysia and Moduleus (no clear registry match)
 
-**Active AI patent filers missing from Navigator:** MyScript, ID4US, Substrate HD, Eclypia, Unissey, Datakalab, Avantix, Kerquest, Lysia, OSO AI and Sispia (`smaller_companies.csv`, `in_navigator` = no). These are candidates to add, after checking they are not there under another spelling.
-
-**Navigator data note:** Navigator appears to hold duplicate records for Another Brain / Anotherbrain and Dental Monitoring / DentalMonitoring. Only one of each pair has a SIREN.
+**Navigator data notes:**
+- Navigator appears to hold duplicate records for Another Brain / Anotherbrain and Dental Monitoring / DentalMonitoring. Only one of each pair has a SIREN.
+- Aptimiz, BrightHeart and Emobot are in Navigator without a SIREN.
 
 ## Checks that did not fully pass
 
