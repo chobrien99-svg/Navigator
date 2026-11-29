@@ -131,9 +131,11 @@ Total counts were checked against INPI where possible: Renault had 568 published
 - **Duplicates merged:** Another Brain into Anotherbrain, and Dental Monitoring into DentalMonitoring.
 - **SIRENs added:** Aptimiz, BrightHeart and Emobot.
 
-## INPI's ranking methodology (confirmed from the 2023 ranking report, April 2024)
+## INPI's ranking methodology (confirmed from the 2023 and 2024 ranking reports)
 
-Source: INPI, *Palmarès 2023 des déposants et titulaires de brevets auprès de l'INPI*, pages 2 and 8 (methodology annex).
+Sources:
+- INPI, *Palmarès 2023 des déposants et titulaires de brevets auprès de l'INPI* (April 2024), pages 2 and 8.
+- INPI, *Palmarès 2024* (March 2025), same methodology annex; 15,458 applications received in 2024.
 
 - **The method changed with the 2023 edition.** The ranking is now "établi par rapport au nombre de dépôts de demandes de brevet sur une année civile entière et non plus sur les publications des demandes accessibles au public 18 mois après le dépôt". Earlier editions ranked applications *published* in the year. INPI's stated reason is to show the volume of inventions protected during the year just ended. The report does not say the old method undercounted.
 - **How INPI's website dates the change.** The site says: "jusqu'en 2023, les classements des déposants à l'INPI ont été établis par rapport au nombre de demandes de brevet publiées sur une année civile entière … Depuis 2024, l'INPI adopte une nouvelle méthodologie puisque le palmarès est établi par rapport au nombre de dépôts de demandes de brevet sur une année civile entière". The site dates rankings by the year they were *released*; this note dates them by the year of the *data*. It is the same change:
@@ -149,7 +151,7 @@ Source: INPI, *Palmarès 2023 des déposants et titulaires de brevets auprès de
 - **Total applications at INPI in 2023:** 15,566.
 - **Later change, not verified:** the 2025 regional ranking reportedly adds applications published by the EPO. The 2025 national release still describes applications filed at INPI.
 
-**Check against INPI's 2023 counts** (`palmares_2023_check.csv`). 2023 is fully published, so this is the check the brief asked for.
+**Check against INPI's 2023 and 2024 counts** (`palmares_check_2023_2024.csv`). Both years are now past their publication date, so this is the check the brief asked for.
 - **All applications:** this dataset has 13,362 published FR applications filed in 2023, which is 86% of INPI's 15,566. The rest were never published (withdrawn before publication, kept secret, or provisional applications not converted).
 - **The 40 ranked organisations that can be matched:** 7,973 published applications against INPI's 8,842 (90%).
 - **Big AI filers line up closely:**
@@ -164,19 +166,39 @@ Source: INPI, *Palmarès 2023 des déposants et titulaires de brevets auprès de
 | Renault | 510 / 534 | 96% |
 | Thales | 208 / 262 | 79% |
 
-- **Low coverage:** TotalEnergies 54%, LVMH 49%, EDF 63% and Airbus 65%. INPI groups subsidiaries that this dataset's name rules miss, such as LVMH's maisons and EDF subsidiaries. For these groups, both the AI count and the total are understated, so their AI shares are less reliable.
-- **Above 100%:**
+- **2024 gives the same result.**
+  - All applications: 13,137 published against INPI's 15,458 (85%).
+  - The 44 matchable ranked organisations: 8,240 against 9,063 (91%).
 
-| Organisation | Coverage |
+| Organisation (2024) | Coverage |
 |---|---|
-| Bosch | 122% |
-| SKF | 142% |
-| L'Oréal | 105% |
-| IFPEN | 104% |
-| Grenoble Alpes | 106% |
-| Bordeaux INP | 114% |
+| Thales | 100% |
+| CEA | 99% |
+| Renault | 97% (568 / 587) |
+| Stellantis | 96% |
+| Orange | 94% |
+| Idemia | 94% |
+| Safran | 86% |
+| CNRS | 87% |
 
-  Bosch and SKF are unconsolidated in INPI's ranking, while this dataset merges all their entities.
+- **Groups far below INPI's count in either year:**
+
+| Group | 2023 | 2024 |
+|---|---|---|
+| Schaeffler | – | 10% (9 published, 90 filed) |
+| Ceva | – | 38% |
+| TotalEnergies | 54% | 43% |
+| LVMH | 49% | 44% |
+| Arkema | – | 59% |
+| EDF | 63% | 76% |
+| Airbus | 65% | 82% |
+
+  There are two likely causes:
+  1. Subsidiaries that INPI groups but this dataset's name rules miss (LVMH's maisons, EDF subsidiaries).
+  2. Groups that file in France to secure a priority date and then withdraw before publication. Withdrawn applications never appear in published data.
+
+  The second cause is an inference and has not been checked. Either way, these groups' published totals understate their filing, and their AI shares are less reliable. None of them is a large AI filer.
+- **Above 100%:** L'Oréal (105% in 2023, 120% in 2024), Ingenico (121%), ACC (132%) and SNCF (117%). This dataset's grouping or co-applicant counting is wider than INPI's for these.
 
 **What this means for this dataset:**
 1. **INPI's ranking counts are filings; this dataset has publications.** INPI's counts will always be higher, by about 10–15% for a fully published year.
