@@ -11,7 +11,7 @@ Source: INPI patents API, extracted 29 November 2026. Definitions, method and ch
 
 ## 1. How many AI patent applications with a French applicant were filed each year?
 
-In the French national collection (FR), AI filings with a French applicant rose about tenfold from 2016 to 2024 on the core definition (16 to 309), while total French filings stayed flat at about 11,400 to 13,400 a year (`by_year.csv`, columns `FR_core`, `FR_all_with_french_applicant`).
+In the French national collection (FR), AI filings with a French applicant rose nineteen-fold from 2016 to 2024 on the core definition (16 to 309; sixfold on the wide definition, 73 to 435), while total French filings stayed flat at about 11,400 to 13,400 a year (`by_year.csv`, columns `FR_core`, `FR_all_with_french_applicant`).
 
 - **FR, core set** (machine learning and related, quantum excluded): 16 (2016), 34, 107, 142, 175, 193 (2021), 178, 198 (2023), 309 (2024, mostly published), 132 (2025, partial). Source: `by_year.csv`, `FR_core`.
 - **FR, wide set** (core plus image, speech, language and medical-diagnosis codes): 73 (2016), 69, 158, 233, 239, 292, 374, 381 (2023), 435 (2024), 202 (2025, partial). Source: `by_year.csv`, `FR_wide`.
