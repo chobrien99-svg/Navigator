@@ -1,0 +1,9 @@
+company,round,amount_eur_millions,currency_original,amount_original,announced_date,hq_city,siren,legal_name,website,sectors,investors,founders
+Ulys,seed,3.44,USD,4000000,2026-11-25,New York,,,https://ulys.ai/,FinTech; Artificial Intelligence; Blockchain; Web3,"Streamlined Ventures; Tom Lee; BitMine; XBTO Ventures","Gaspard de Dreuzy; Hugo Renaudin; Dylan Bourgeois"
+Atypique,series_a,3.70,EUR,3700000,2026-11-23,Lyon,894732346,AGRIAGORA,https://atypique.eco/,FoodTech; AgriTech,"Banque des Territoires; Impactivist; 50 Partners Impact","Simon Charmette; Thibault Kibler"
+Pepina,seed,1.40,EUR,1400000,2026-11-20,Angers,910839539,MBB,https://pepina.fr/,PropTech,"Mint; miléun Capital; François Chollet; Dominique Herrou; Business Angels","Antoine Michel; Emmanuel Berson; Victor Bureau"
+Circul'egg,undisclosed,2.00,EUR,2000000,2026-11-24,Janzé,883118408,CIRCUL'EGG,https://circulegg.fr/,CleanTech; BioTech; AgriTech,"Asterion Ventures; MTF; Unikalo; Durieu","Yacine Kabeche; Justine Lecallier; Samuel Olivier"
+Melia,series_a,4.50,EUR,4500000,2026-11-26,Strasbourg,952579258,MELIA,https://www.melia.green/,CleanTech; ClimateTech,"Les Saules; 50 Partners; Bpifrance","Matthias Najjar; Lucas Lindecker; Aurélien Walter"
+Catalog,growth,0.99,USD,1156000,2026-11-23,Bordeaux,950871848,CATALOG,https://www.gocatalog.ai/,Artificial Intelligence; SaaS,"Undisclosed (3 investors per SEC Form D)","Julien Bellemare; Maxime Poitevineau-Millin"
+Nimesis Technology,pre_seed,0.55,EUR,550000,2026-11-20,Mécleuves,508776010,NIMESIS TECHNOLOGY,https://nimesis.com/,SpaceTech; DeepTech; Aerospace; DefenseTech; Hardware,"YEAST; Business Angels des Grandes Écoles (BADGE); Aerospace Angels; Alsace Business Angels; Défense Angels; Business Angels","Alain Hautcoeur"
+Scialytics,seed,,EUR,,2026-11-24,Strasbourg,989262084,SCIALYTICS,https://www.scialytics.io/,Artificial Intelligence; MedTech; HealthTech; DeepTech,"Cosmo N.V. (lead); Vento","Deepak Alapatt; Pietro Mascagni; Nicolas Padoy"
