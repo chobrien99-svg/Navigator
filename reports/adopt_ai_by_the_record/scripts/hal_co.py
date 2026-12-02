@@ -16,7 +16,7 @@ G={
 'TotalEnergies':r"totalenergies|^total\b|total s\.?a\b|total e&p",'Atos / Bull / Eviden':r"\batos\b|\beviden\b|^bull\b|bull sas",
 'Michelin':r"michelin",'Capgemini / Altran':r"capgemini|altran|sogeti",'SNCF':r"\bsncf\b",
 'RTE':r"r[ée]seau de transport d'[ée]lectricit[ée]|^rte\b",'BNP Paribas':r"\bbnp",'Société Générale':r"soci[ée]t[ée] g[ée]n[ée]rale",
-'Crédit Agricole':r"cr[ée]dit agricole",'AXA':r"^axa\b|\baxa (group|france|sa|research)",'BPCE / Natixis':r"\bbpce\b|natixis",
+'Crédit Agricole':r"cr[ée]dit agricole",'AXA':r"^axa\b(?!\s+re[a]?search fund)|\baxa (group|france|sa|climate)",'BPCE / Natixis':r"\bbpce\b|natixis",
 'STMicroelectronics':r"stmicro",'Schneider Electric':r"schneider elec","L'Oréal":r"l'?or[ée]al\b",'Sanofi':r"sanofi",'Servier':r"\bservier\b",
 'Saint-Gobain':r"saint-gobain",'Dassault (Aviation + Systèmes)':r"dassault",'Ubisoft':r"ubisoft",'Deezer':r"deezer",'Idemia':r"idemia|morpho\b|safran identity",
 'Amadeus':r"^amadeus",'Veolia':r"veolia",'Suez':r"^suez\b",'Engie':r"\bengie\b|gdf suez",'Air Liquide':r"air liquide",'Enedis':r"enedis",

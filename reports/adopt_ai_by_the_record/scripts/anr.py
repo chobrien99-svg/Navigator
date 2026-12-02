@@ -10,8 +10,13 @@ def fl(x):
     try: return float(x)
     except: return 0.0
 ai=load('projets-intelligence-artificielle.csv'); pp=load('plan-action-partenaires-finances.csv'); pj=load('plan-action-projets-finances.csv')
-fp=load('ods_france2030-partenaires.csv'); fj=load('ods_france2030-projets.csv'); lc=load('focus-10-ans-programme-labcom-2013-2022.csv')
-CO={'PME (petite et moyenne entreprise)','ETI (Entreprise de taille intermédiaire)','GE (Grande entreprise)','Divers privé'}
+fp=load('ods_france2030-partenaires.csv'); fj=load('ods_france2030-projets.csv')
+# A "company" partner is one whose managing institution the ANR classes as a small or medium (PME),
+# intermediate-sized (ETI) or large (GE) enterprise AND that has a positive award. Changed on 2 December 2026
+# after an outside review: the handoff also counted "Divers privé" (technical centres such as CETIM) and
+# partners with EUR 0 recorded, which made "a company receiving money" inaccurate.
+CO={'PME (petite et moyenne entreprise)','ETI (Entreprise de taille intermédiaire)','GE (Grande entreprise)'}
+def isco(r): return r['categorie_tutelle_gestionnaire'] in CO and fl(r['aide_allouee_partenaire'])>0
 aicodes={r['code_projet'] for r in ai}
 ppc={r['code_projet_anr'] for r in pp}; fpc={r['eotp_projet'] for r in fp}
 pa=[r for r in ai if r['source']=="Plan d'action"]; f2=[r for r in ai if r['source']!="Plan d'action"]
@@ -27,7 +32,7 @@ def stats(codes,label):
         rs=byproj.get(c)
         if not rs: continue
         y=int(float(rs[0]['edition'])); o=out[y]; o[0]+=1
-        co=[r for r in rs if r['categorie_tutelle_gestionnaire'] in CO]
+        co=[r for r in rs if isco(r)]
         if co: o[1]+=1
         o[2]+=sum(fl(r['aide_allouee_partenaire']) for r in rs); o[3]+=sum(fl(r['aide_allouee_partenaire']) for r in co); o[4]+=len(co)
     print(label); print('year projects with_company % aid_M€ company_aid_M€ %')
@@ -46,11 +51,11 @@ C=stats(ce23,'AAPG committee CE23')
 tc=collections.defaultdict(lambda:[set(),0.0,''])
 for r in pa:
     for p in byproj.get(r['code_projet'],[]):
-        if p['categorie_tutelle_gestionnaire'] in CO:
+        if isco(p):
             n=p['nom_tutelle_gestionnaire'].strip().upper(); t=tc[n]; t[0].add(r['code_projet']); t[1]+=fl(p['aide_allouee_partenaire']); t[2]=p['categorie_tutelle_gestionnaire'][:3]
 print('distinct companies in AI PA projects',len(tc), collections.Counter(v[2] for v in tc.values()))
 for n,v in sorted(tc.items(),key=lambda kv:(-len(kv[1][0]),-kv[1][1]))[:45]: print(len(v[0]),round(v[1]/1e3),'k€',v[2],n)
 # instruments among AI w/ companies
-print(collections.Counter(r['instrument_financement'] for r in pa if any(p['categorie_tutelle_gestionnaire'] in CO for p in byproj.get(r['code_projet'],[]))).most_common(8))
-print('own funds companies', collections.Counter((p['partenaire_sur_fonds_propres'],p['beneficiaireanr']) for r in pa for p in byproj.get(r['code_projet'],[]) if p['categorie_tutelle_gestionnaire'] in CO))
+print(collections.Counter(r['instrument_financement'] for r in pa if any(isco(p) for p in byproj.get(r['code_projet'],[]))).most_common(8))
+print('own funds companies', collections.Counter((p['partenaire_sur_fonds_propres'],p['beneficiaireanr']) for r in pa for p in byproj.get(r['code_projet'],[]) if isco(p)))
 json.dump({'all':A,'ai':B,'ce23':C},open(os.path.join(LAB, 'anr_company_share.json'),'w'))
