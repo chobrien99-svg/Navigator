@@ -7,27 +7,27 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Serif:ital,wght@0,400;0,500;1,400&display=swap">
 <style>
-/* Layout: long-read column in the France Navigator style; evidence panels (charts, tables) sit wider than the prose; sticky section nav */
+/* Colours: AMI Labs site 'Instrument' palette (ami.frenchtechjournal.com, app/instrument-theme.css), adjusted for text contrast. Layout: long-read column in the France Navigator style; evidence panels (charts, tables) sit wider than the prose; sticky section nav */
 :root{
-  --bg:#f4f5f7; --panel:#ffffff; --fg:#161b22; --muted:#56606c; --rule:#d8dce2; --soft:#eceff3;
-  --accent:#1d4f7a; --accent-soft:#e2ebf4; --warm:#a3472b; --warm-soft:#f6e6df;
-  --series:#257de0; --deemph:#aab3bd; --grid:#e3e7ec;
-  --ok:#24613f; --ok-bg:#e1efe6; --mid:#7e5410; --mid-bg:#f4e9d6; --low:#9b3b2e; --low-bg:#f6e3df;
+  --bg:#F4F4F1; --panel:#FFFFFF; --fg:#181A1B; --muted:#5E6469; --rule:#D3D2CC; --soft:#ECECE7;
+  --accent:#A3522A; --accent-soft:#F6E9E1; --warm:#B3443D; --warm-soft:#F6E3E1;
+  --series:#2E6BFF; --deemph:#B9BCBF; --grid:#E1E0DB;
+  --ok:#3F6B53; --ok-bg:#E3ECE6; --mid:#7E6110; --mid-bg:#F3ECD9; --low:#A8433F; --low-bg:#F6E3E1;
   --display:"IBM Plex Sans Condensed","Arial Narrow",system-ui,sans-serif;
   --serif:"IBM Plex Serif",Georgia,"Times New Roman",serif;
   --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
   --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#0f1318; --panel:#171c23; --fg:#e6eaef; --muted:#9aa5b1; --rule:#2a313b; --soft:#1e242c;
-  --accent:#8db8e3; --accent-soft:#1b2a3a; --warm:#e79a7d; --warm-soft:#3a2420;
-  --series:#338ced; --deemph:#55606c; --grid:#262d36;
-  --ok:#8fd3ad; --ok-bg:#1d3226; --mid:#e3b56a; --mid-bg:#33291a; --low:#ee9a8c; --low-bg:#3a221e; color-scheme:dark}}
+  --bg:#0B0E13; --panel:#141922; --fg:#E7ECF3; --muted:#93A0B4; --rule:#2A323E; --soft:#1A2029;
+  --accent:#E3915F; --accent-soft:#2C2019; --warm:#E98A82; --warm-soft:#33201F;
+  --series:#6EA0FF; --deemph:#4A5563; --grid:#212A37;
+  --ok:#8FC9A8; --ok-bg:#16271E; --mid:#E2B93B; --mid-bg:#2E2711; --low:#EE9A8C; --low-bg:#35201D; color-scheme:dark}}
 :root[data-theme="dark"]{
-  --bg:#0f1318; --panel:#171c23; --fg:#e6eaef; --muted:#9aa5b1; --rule:#2a313b; --soft:#1e242c;
-  --accent:#8db8e3; --accent-soft:#1b2a3a; --warm:#e79a7d; --warm-soft:#3a2420;
-  --series:#338ced; --deemph:#55606c; --grid:#262d36;
-  --ok:#8fd3ad; --ok-bg:#1d3226; --mid:#e3b56a; --mid-bg:#33291a; --low:#ee9a8c; --low-bg:#3a221e; color-scheme:dark}
+  --bg:#0B0E13; --panel:#141922; --fg:#E7ECF3; --muted:#93A0B4; --rule:#2A323E; --soft:#1A2029;
+  --accent:#E3915F; --accent-soft:#2C2019; --warm:#E98A82; --warm-soft:#33201F;
+  --series:#6EA0FF; --deemph:#4A5563; --grid:#212A37;
+  --ok:#8FC9A8; --ok-bg:#16271E; --mid:#E2B93B; --mid-bg:#2E2711; --low:#EE9A8C; --low-bg:#35201D; color-scheme:dark}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
