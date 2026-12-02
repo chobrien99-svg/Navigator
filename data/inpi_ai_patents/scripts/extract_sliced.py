@@ -34,7 +34,21 @@ def run(col, slug, base_query, years, size):
             data = json.loads(text)
             n, tot = len(data['results']), data['metadata']['count']
             if tot > n:
-                raise RuntimeError(f'slice {a}-{b} has {tot} > page {n}; split further')
+                # too many for one page: fetch it day by day instead
+                X.log(col, slug, a, b, tot, '> page; splitting by day')
+                for day in range(int(a[6:]), int(b[6:]) + 1):
+                    da = f'{a[:6]}{day:02d}'; fd = f'{d}/{da}d.json'
+                    if os.path.exists(fd):
+                        continue
+                    qd = f'[DEPD={da}]' + (f' ET {base_query}' if base_query else '')
+                    code, text = X.call('POST', '/services/apidiffusion/api/brevets/search',
+                                        {'collections': [col], 'query': qd, 'size': X.PAGE, 'position': 0})
+                    dd = json.loads(text) if code == 200 else {'metadata': {'count': 0, 'query': qd}, 'results': []}
+                    if dd['metadata']['count'] > len(dd['results']):
+                        raise RuntimeError(f'day {da} exceeds one page')
+                    json.dump(dd, open(fd, 'w'), ensure_ascii=False)
+                    X.log(col, slug, da, len(dd['results']))
+                continue
             json.dump(data, open(f, 'w'), ensure_ascii=False)
             X.log(col, slug, a, b, n)
 
