@@ -6,6 +6,7 @@ LAB = os.path.join(HERE, '..', 'data', 'lab')                            # outpu
 import json, sys, time, urllib.parse, urllib.request, os
 AI='domainAllCode_s:(info.info-ai OR info.info-lg OR info.info-cv OR info.info-cl OR info.info-ne OR stat.ml)'
 fl='docid,halId_s,producedDateY_i,docType_s,title_s,structName_s,structId_i,structType_s,structCountry_s,instStructName_s,anrProjectReference_s,anrProjectAcronym_s,europeanProjectAcronym_s,funding_s,domainAllCode_s,journalTitle_s,conferenceTitle_s'
+os.makedirs(os.path.join(WORK, 'hal'), exist_ok=True)  # work/ is git-ignored, so create it on a fresh checkout
 out=open(os.path.join(WORK, 'hal', 'ai_docs.jsonl'),'a')
 state=os.path.join(WORK, 'hal', 'cursor.txt')
 cur=open(state).read().strip() if os.path.exists(state) else '*'

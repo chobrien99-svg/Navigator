@@ -7,7 +7,7 @@ Data sources:
   D.su    scripts/procurement.py  <- data/procurement/*, data/navigator/navigator_counts.json
   D.lab   scripts/lab.py          <- data/lab/*.json
   D.prog, D.adopt, D.decp, D.he, D.pres   data/page_static.json (frozen: built outside this repo)
-  P       scripts/patents.py      <- ../../data/inpi_ai_patents/*.csv
+  P       scripts/patents.py      <- data/patents/*.csv (copied from ../../data/inpi_ai_patents/)
 """
 import argparse
 import difflib

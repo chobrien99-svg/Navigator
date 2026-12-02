@@ -17,7 +17,7 @@ writes `build/adopt_ai_by_the_record.html` (git-ignored) and compares it with a 
 | `template.html` | The page, with `{{DATA_D}}`, `{{DATA_P}}` and `{{su.*}}` / `{{nav.*}}` placeholders for figures computed by the build |
 | `scripts/build.py` | Fills the template |
 | `scripts/lab.py` | Section 5 data (`D.lab`) from `data/lab/` |
-| `scripts/patents.py` | Section 6 data (`P`) from `../../data/inpi_ai_patents/` |
+| `scripts/patents.py` | Section 6 data (`P`) from `data/patents/`, copies of the INPI pipeline outputs in `../../data/inpi_ai_patents/` (refresh with `scripts/sync_patents.sh`) |
 | `scripts/procurement.py` | Section 7 "double by 2027" block: the Navigator × DECP join (`join`) and the page figures (`page_numbers`) |
 | `sql/navigator_startups.sql` | Navigator export for the join, and the counts in `data/navigator/navigator_counts.json` |
 | `scripts/hal_dl.py`, `hal_co.py`, `anr.py` | Section 5 pipeline from the handoff, paths adapted; raw downloads go to `work/` (git-ignored) |
