@@ -1,0 +1,25 @@
+# The four "IA"-titled company agreements not read for the first draft
+
+Read in full on 2 December 2026 from the Word files supplied by Chris (copies of the texts filed on
+Légifrance / TéléAccords). File names are the filing number followed by the establishment's SIRET.
+The page's section 3 table covers thirteen other texts; these four bring the total read to seventeen.
+
+| Employer | Signed | Jobs | What staff and their representatives get | File |
+|---|---|---|---|---|
+| Groupe Bouvard | Dec 2025 (version 1) | Nothing | **Not a negotiated agreement.** A one-page "Vision IA" note from the group's management and HR director, with no union signatories. Sets up an internal AI committee that approves every AI tool; only Microsoft 365 Copilot and Teams transcription are approved; new tools are tested for 1 to 3 months after committee approval. | T00126062705, SIRET 302 456 991 00033 |
+| Albéa Tubes France | 3 Feb 2026 | No commitment. Job cuts are one of four triggers for a formal consultation | A "method agreement" with CFDT, CFE-CGC, CGT and UNSA. A "major project" needing works-council consultation is any AI introduction that cuts jobs, needs more than 35 hours' training per person, changes job grades, or sets up algorithmic management. A register of AI systems open to staff representatives; no career decision based solely on automated processing; annual AI review in the jobs-planning committee; risk assessments updated before deployment. Expert reviews are 80% paid by the company and 20% by the works council, the legal default. Open-ended. | T05126062750, SIRET 377 679 840 00100 |
+| Inetum (UES) | 23 Jul 2026, in force 1 Jul 2026 to 30 Jun 2028 | No commitment | An AI commission of 8 union members inside the central works council, meeting at least four times a year, with 12 extra hours per meeting and 2 days of training paid by the company. Two members join test phases (8 hours per project). Every AI project is classed low, moderate or high risk, and the commission is told about all of them, including those that need no formal consultation. Signed by CFE-CGC, CFTC, CFDT and Solidaires Informatique. | T09326060805, SIRET 385 365 713 00978 |
+| GSK (Laboratoire GlaxoSmithKline, Rueil-Malmaison site) | 10 Jul 2026, in force 1 Jul 2026 to 31 Aug 2027 | No commitment. Tools that change headcount are explicitly **excluded** and go through ordinary consultation | **Money for speed.** The company pays in full for a €110,000 expert envelope that the AI commission can use whether or not a tool is formally consulted on. In exchange, the consultation period with an expert is cut from two months to one, the expert's report can arrive 3 working days before the vote instead of 15 days, consultation is limited to two meetings, and the works council cannot ask for any other paid expert review on these tools. Adoption metrics cannot be used to assess staff performance in a tool's first year. Members are bound to confidentiality until pilots start; the three annexes (tool roadmap, document list, decision tree) are not published. Signed by CFDT, CFE-CGC, Syndicat Libre GSK and UNSA. | T09226062564, SIRET 642 041 362 00202 |
+
+## What changes on the page
+
+- "We read thirteen texts in full … Four more with 'IA' in the title have not been read" can become
+  seventeen texts, or sixteen agreements plus one management note (Bouvard).
+- The "Two job guarantees" card still holds: none of the four contains a job guarantee. GSK goes the
+  other way, keeping headcount-changing tools out of the agreement.
+- GSK is the clearest example yet of a trade: full funding of expert reviews in return for shorter
+  consultation deadlines and a single capped budget.
+- Checklist item "the four unread 'IA'-titled agreements" can be removed once the table is updated.
+
+To check: the signature dates and parties against the Légifrance records; whether Bouvard's note was
+filed as an agreement (the file number suggests it went through TéléAccords).
