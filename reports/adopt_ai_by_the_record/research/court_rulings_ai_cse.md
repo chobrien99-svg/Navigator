@@ -97,3 +97,35 @@ one report says management "reserved the possibility" of appealing, another that
 whether it would. Nothing more recent was found. Interim order only: a ruling on the merits remains
 possible. To confirm before publication: ask GISI / Infopro Digital and the works council's lawyer
 (Savine Bernard, Bernard & Videcoq) whether an appeal was lodged.
+
+## The other rulings, read in full (2 December 2026)
+
+Read through Pappers by a helper agent; the AFM outcome was confirmed separately (Pappers records the
+ruling as granting part of the employer's claims). #1, #10 and #15 are unrelated (copyright, two
+insolvencies) and were not re-read.
+
+| # | Court, date | Employer | AI's role | Outcome |
+|---|---|---|---|---|
+| 2 | TJ Paris, 6 Oct 2026, 26/53295 | MAF Assurances / MAF Conseil / Euromaf (UES) v the expert | Secondary: employer argued AI shortens the expert's work; court called it "very general" | Employer lost; 21 expert days kept; €3,000 costs |
+| 3 | TJ Paris, 6 Oct 2026, 25/53703 | Anonymised SA | Passing: a document on AI's impact on jobs was sent to the expert | Works council and expert lost; €1,500 each |
+| 5 | CA Rouen, 10 Sep 2026, 25/03868 | Anonymised accounting firm; individual case, no works-council dispute | **Core**: an assistant's burnout linked to overload from a malfunctioning AI accounting tool (Inqom) | Dismissal without real and serious cause; €45,000 damages |
+| 6 | TJ Nanterre, 24 Jun 2026, 26/00822 | Anonymised transport company | Secondary: one requested document was a description of an "AI platform for Customs" | Works council lost on all claims |
+| 7 | TJ Paris, 23 Jun 2026, 25/55418 | MAEC v Secafi | Passing: employer said AI simplifies expert work; not addressed | Expert budget cut by one day to €18,200 |
+| 12 | TJ Paris, 12 Mar 2026, 25/57576 | Cartier (Richemont) v Syndex | Secondary: court held no rule requires a works-council expert to disclose AI use; that is the expert's choice of method; time saved cannot be quantified | Daily rate kept, days cut to 49.5–57.5 |
+| 13 | TJ Paris, 10 Feb 2026, 25/57412 | AFM-Téléthon v its head-office works council | **Core**: Microsoft Copilot (Copilot Chat in Microsoft 365) | **Employer won**: the works council's expert review on "Copilot 365 (IA)" cancelled; a voluntary four-month trial is not a "major project"; "higher productivity cannot in itself be considered a source of risk"; works council pays €1,500 |
+| 16 | CA Rennes, 8 Jan 2026, 23/00884 | Agricultural-sensor maker; individual case | Passing: AI on the group's website | Economic dismissal without cause; €23,200 |
+| 17 | CA Paris, 10 Apr 2025, 24/13273 | Trotting association (SETF) v CSE Consultant | Passing: president's quote on AI | Documents to be handed over, €100/day/document |
+| 18 | TJ Saint-Denis de La Réunion, 19 Dec 2024, 24/00405 | Régie La Créole (water) v its works council | Secondary/decisive for one limb: an HR software "using AI" counts as a new technology, so the works council may appoint an expert without showing an effect on working conditions | Employer lost on all four expert reviews |
+
+**Tally for the page:** in six works-council rulings an AI tool is at the heart of the dispute
+(CS Group, the construction-inspection company, GISI and Groupe Moniteur on appeal, GISI job cuts,
+AFM-Téléthon). The works council won five; AFM-Téléthon is the exception. The courts card was corrected
+accordingly (it had said the judge sided with the works council in every case read).
+
+**Anonymisation slips** (do not name without an editorial decision): Tandem Expertise (#2) and Cartier
+(#12) are revealed only by company numbers left in the text; New Medria (#16) is named in the ruling;
+Cahors (#7) is inferred from the court cited.
+
+**Possible additions to the page:** Cartier v Syndex (experts need not disclose AI use) and La Créole
+(AI software triggers the right to an expert), and the Rouen case (a dismissal tied to overload from an
+AI tool) as a non-works-council example.
