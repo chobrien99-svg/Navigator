@@ -1,6 +1,5 @@
 // Print the NVIDIA in France long-read to a formatted, multi-page A4 PDF.
 // Usage: node make_pdf.js <input.html> <output.pdf>
-// Rebuild: node data/nvidia_france_2026/report/make_pdf.js data/nvidia_france_2026/report/nvidia-france.html data/nvidia_france_2026/report/nvidia-france.pdf
 const { chromium } = require('playwright');
 const path = require('path');
 
@@ -96,6 +95,33 @@ a { color: inherit !important; text-decoration-color: var(--rule) !important; }
     s.textContent = css;
     document.head.appendChild(s);
   }, PRINT_CSS);
+
+  // 5. fit every table on one page: lay the page out at A4 text width, then shrink each table
+  //    (zoom, in small steps) until it is no taller than one page, and keep it in one piece.
+  await page.emulateMedia({ media: 'print', colorScheme: 'light' });
+  await page.setViewportSize({ width: 673, height: 979 });   // 178 mm x 259 mm: the A4 text area
+  const fitted = await page.evaluate(() => {
+    const MAX = 940;   // px; one page of text area, less a little room
+    const report = [];
+    document.querySelectorAll('.tbl').forEach((t, i) => {
+      let z = 1;
+      t.style.zoom = 1;
+      const h0 = t.getBoundingClientRect().height;
+      const box = t.closest('details');
+      // aim for the whole box (heading, intro, table) on one page, shrinking to no less than 80%;
+      // if that is not enough, settle for the table alone on one page
+      const tall = () => (box ? box.getBoundingClientRect().height : t.getBoundingClientRect().height);
+      while (tall() > MAX && z > 0.8) { z = Math.round((z - 0.02) * 100) / 100; t.style.zoom = z; }
+      while (t.getBoundingClientRect().height > MAX && z > 0.62) { z = Math.round((z - 0.02) * 100) / 100; t.style.zoom = z; }
+      t.style.breakInside = 'avoid';
+      // keep the box heading and intro with the table when the whole box fits on a page
+      if (box && box.getBoundingClientRect().height <= MAX) box.style.breakInside = 'avoid';
+      const cap = t.closest('details')?.querySelector('summary')?.textContent.trim().slice(0, 50) || `table ${i + 1}`;
+      report.push(`${cap}: ${Math.round(h0)}px -> ${Math.round(t.getBoundingClientRect().height)}px at ${Math.round(z * 100)}%`);
+    });
+    return report;
+  });
+  console.log(fitted.join('\n'));
 
   const foot = `<div style="font-family:'IBM Plex Mono',monospace;font-size:7.5px;color:#777;width:100%;padding:0 16mm;display:flex;justify-content:space-between">
     <span>NVIDIA in France · French Tech Journal · France Navigator</span>
