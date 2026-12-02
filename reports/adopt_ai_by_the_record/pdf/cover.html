@@ -1,23 +1,112 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8">
-<!-- Placeholder cover, in the AMI site style. To be replaced by the designed cover. -->
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&family=Newsreader:opsz,wght@6..72,400&display=swap">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Adopt AI? The Gap Between Corporate France’s Words and Deeds</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&family=Space+Grotesk:wght@600;700&display=swap">
 <style>
-@page{size:A4;margin:0}
-html,body{margin:0;height:100%}
-body{width:210mm;height:297mm;box-sizing:border-box;padding:26mm 20mm 22mm;background:#0B0E13;color:#F5F8FC;
-  background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:12mm 12mm;
-  display:flex;flex-direction:column;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-.k{font-family:"IBM Plex Mono",monospace;font-size:11pt;letter-spacing:.2em;text-transform:uppercase;color:#6EA0FF}
-h1{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:58pt;line-height:.98;letter-spacing:-.02em;margin:14mm 0 8mm}
-.d{font-family:"Space Grotesk",sans-serif;font-weight:500;font-size:17pt;line-height:1.3;color:#93A0B4;max-width:150mm}
-.bar{height:3px;width:40mm;background:#C96D3B;margin-top:12mm}
-.f{margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end;font-family:"IBM Plex Mono",monospace;font-size:10pt;color:#93A0B4;letter-spacing:.06em}
-.f b{display:block;font-family:"Space Grotesk",sans-serif;font-size:16pt;color:#F5F8FC;letter-spacing:0;margin-bottom:2mm}
-</style></head><body>
-<div class="k">A French Tech Journal report</div>
-<h1>Adopt AI<br>by the Record</h1>
-<p class="d">What France's companies say about AI on stage, and what public records show they have done</p>
-<div class="bar"></div>
-<div class="f"><div><b>French Tech Journal</b>with data from France Navigator</div><div>December 2026 · Draft</div></div>
-</body></html>
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #0B0E13; }
+body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+.cover {
+  --ink: #0B0E13;
+  --text: #F5F8FC;
+  --muted: #93A0B4;
+  --blue: #2E6BFF;
+  --clay: #C96D3B;
+  --grey-bar: rgba(185,188,191,0.28);
+  --grey-cell: rgba(185,188,191,0.18);
+  width: 210mm;
+  height: 297mm;
+  padding: 19mm;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: var(--text);
+  font-family: 'IBM Plex Sans', system-ui, sans-serif;
+  background-color: var(--ink);
+  background-image:
+    linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+  background-size: 32px 32px;
+  background-position: -1px -1px;
+  page-break-after: avoid;
+}
+
+.head { display: flex; flex-direction: column; gap: 28px; }
+.rule { width: 56px; height: 4px; background: var(--clay); margin-bottom: 18px; }
+.kicker {
+  font-family: 'IBM Plex Mono', monospace; font-weight: 500; font-size: 13px;
+  letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted);
+}
+h1 {
+  margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700;
+  font-size: 112px; line-height: 0.96; letter-spacing: -0.02em;
+}
+h1 span {
+  display: block; margin-top: 20px; font-size: 44px; line-height: 1.08;
+  text-wrap: balance;
+}
+.sub {
+  margin: 0; max-width: 580px; font-size: 21px; line-height: 1.42;
+  color: var(--muted); text-wrap: pretty;
+}
+
+/* Stage (bars) above the baseline, record (ledger cells) below it. Abstract: no values. */
+.stage { height: 236px; display: flex; align-items: flex-end; justify-content: space-between; }
+.stage i { display: block; width: 38px; background: var(--grey-bar); }
+.stage i.fr { background: var(--blue); }
+.baseline { height: 2px; background: rgba(245,248,252,0.6); }
+.record { height: 134px; margin-top: 10px; display: flex; align-items: flex-start; justify-content: space-between; }
+.record i {
+  display: block; width: 38px;
+  background: repeating-linear-gradient(to bottom, var(--grey-cell) 0 14px, transparent 14px 20px);
+}
+.record i.fr {
+  background: repeating-linear-gradient(to bottom, var(--clay) 0 14px, transparent 14px 20px);
+}
+
+.foot { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; }
+.foot .pub { font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 17px; letter-spacing: -0.01em; }
+.foot .mono { font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.04em; color: var(--muted); }
+.foot .pub + .mono { margin-top: 6px; }
+</style>
+</head>
+<body>
+<div class="cover">
+
+  <div class="head">
+    <div>
+      <div class="rule" aria-hidden="true"></div>
+      <div class="kicker">A French Tech Journal report</div>
+    </div>
+    <h1>Adopt AI?<span>The Gap Between Corporate France’s Words and Deeds</span></h1>
+    <p class="sub">As business leaders gather at the Grand Palais in Paris, public records reveal how French companies are (or are not) putting AI to work.</p>
+  </div>
+
+  <div aria-hidden="true">
+    <div class="stage">
+      <i style="height:96px"></i><i style="height:150px"></i><i style="height:118px"></i><i style="height:182px"></i><i style="height:134px"></i><i class="fr" style="height:236px"></i><i style="height:160px"></i><i style="height:104px"></i><i style="height:196px"></i><i style="height:142px"></i><i style="height:88px"></i><i style="height:170px"></i><i style="height:124px"></i>
+    </div>
+    <div class="baseline"></div>
+    <div class="record">
+      <i style="height:54px"></i><i style="height:94px"></i><i style="height:34px"></i><i style="height:114px"></i><i style="height:74px"></i><i class="fr" style="height:54px"></i><i style="height:94px"></i><i style="height:54px"></i><i style="height:134px"></i><i style="height:74px"></i><i style="height:34px"></i><i style="height:114px"></i><i style="height:54px"></i>
+    </div>
+  </div>
+
+  <div class="foot">
+    <div>
+      <div class="pub">French Tech Journal</div>
+      <div class="mono">with data from France Navigator</div>
+    </div>
+    <div class="mono">December 2026</div>
+  </div>
+
+</div>
+</body>
+</html>
