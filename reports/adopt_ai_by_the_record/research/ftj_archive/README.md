@@ -114,3 +114,20 @@ agreements are published at their ceiling. A 91% share almost certainly counts e
 for example from invoice or spending data. **Consequence for the report:** the "double by 2027"
 block in section 7 counts DECP contracts, so it sees the larger contracts only and misses most
 start-up deals by number. Say so in that block's caveat.
+
+### €2bn: primary source read (2 December 2026)
+
+Mission French Tech, "'Je choisis French Tech' has surpassed the 2 billion mark and is expanding
+across Europe", news item published 18 June 2026 (English version of the 17 June French release;
+PDF supplied by Chris). Exact wording: "Major groups exceed €2 billion in commitments" and
+"Together with the 14 already on board, there are now 23 major French companies collectively
+committed to exceeding €2 billion in purchases from French start-ups and scale-ups." The nine new
+groups: Safran, Eutelsat, Atos, Bouygues Construction, Groupe Rocher, Fnac Darty, Crédit Agricole
+S.A., Groupama and Stellantis. No period is given and no realised purchases are reported. Also
+announced: a "Je choisis la French Tech" ambassador in each ministry, and "Choose European Tech" with
+buyers in Belgium, Germany, Bulgaria, Spain, Portugal, the Czech Republic, Romania and Serbia.
+
+Verdict: the report's section 7 wording is accurate. FTJ's 10 July 2026 story ("more than €2 billion
+in contracts have now been signed between startups and public and private organizations") overstates
+it: these are purchase commitments by 23 large companies, with no public bodies and no signed
+contracts reported. Consider a correction.
