@@ -7,7 +7,9 @@ const [,, buildHtml, pdfDir, out, pagesJson] = process.argv;
 const pages = pagesJson && fs.existsSync(pagesJson) ? JSON.parse(fs.readFileSync(pagesJson)) : {};
 (async () => {
   const b = await chromium.launch();
-  const p = await b.newPage({viewport: {width: 900, height: 1200}, colorScheme: 'light'});
+  // lay out at the printed width: 180 mm of A4 at 96 dpi, divided by the 0.86 print scale
+  const W = Math.round(180 * 96 / 25.4 / 0.86), H = Math.round(263 * 96 / 25.4 / 0.86);
+  const p = await b.newPage({viewport: {width: W, height: H}, colorScheme: 'light'});
   const errs = []; p.on('pageerror', e => errs.push(e.message));
   await p.goto('file://' + path.resolve(buildHtml), {waitUntil: 'networkidle'});
   await p.waitForTimeout(800);
@@ -38,13 +40,30 @@ const pages = pagesJson && fs.existsSync(pagesJson) ? JSON.parse(fs.readFileSync
     });
     const t = document.createElement('section'); t.className = 'pdf-toc pdf-page'; t.id = 'contents';
     t.innerHTML = '<div class="kicker">Adopt AI by the Record</div><h2>Contents</h2><ol>' + parts.map((x, i) =>
-      `<li><a href="#${x.id}"><span class="n">${x.n}</span><span class="t">${x.t}<span class="s">${x.s}</span></span><span class="dots"></span><span class="p">${pages[i] ?? '00'}</span></a></li>`).join('') + '</ol>';
+      `<li><a href="#${x.id}"><span class="row"><span class="n">${x.n}</span><span class="t">${x.t}</span><span class="dots"></span><span class="p">${pages[i] ?? '00'}</span></span><span class="s">${x.s}</span></a></li>`).join('') + '</ol>';
     wrap.insertBefore(t, ed);
     t.style.breakBefore = 'avoid';
     return parts;
   }, {edito, about, pages});
   await p.emulateMedia({media: 'print'});
   await p.waitForTimeout(500);
+  // Fit tables on one page where a slightly smaller type size allows it (12.5px down to 10.5px).
+  const fit = await p.evaluate((H) => {
+    const res = [];
+    document.querySelectorAll('.tbl').forEach(t => {
+      const tb = t.querySelector('table'), name = tb.id || t.closest('section').id;
+      const steps = [[12.5, 7], [12, 6], [11.5, 5], [11, 5], [10.5, 4]];
+      let ok = false;
+      for (const [fs, pad] of steps) {
+        tb.style.fontSize = fs + 'px';
+        tb.querySelectorAll('th,td').forEach(c => c.style.padding = pad + 'px 8px');
+        if (t.getBoundingClientRect().height <= H * 0.97) { ok = true; t.classList.add('fits'); const d = t.closest('details'); if (d && d.getBoundingClientRect().height <= H * 0.97) d.style.breakInside = 'avoid'; res.push([name, fs]); break; }
+      }
+      if (!ok) { tb.style.fontSize = '11px'; tb.querySelectorAll('th,td').forEach(c => c.style.padding = '5px 8px'); res.push([name, 'spans pages']); }
+    });
+    return res;
+  }, H);
+  console.log('tables', JSON.stringify(fit));
   await p.pdf({path: out, format: 'A4', printBackground: true, preferCSSPageSize: true, scale: 0.86,
     displayHeaderFooter: true, headerTemplate: '<span></span>',
     footerTemplate: `<div style="width:100%;font:8px 'IBM Plex Mono',monospace;color:#5E6469;padding:0 15mm;display:flex;justify-content:space-between"><span>Adopt AI by the Record · French Tech Journal · Draft</span><span class="pageNumber"></span></div>`});

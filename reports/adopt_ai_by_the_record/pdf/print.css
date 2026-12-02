@@ -27,16 +27,17 @@ details>summary::before{display:none!important}
 .hero .draft{background:var(--warm-soft)!important;border:0!important;border-left:4px solid var(--warm)!important;color:var(--fg)!important}
 .hero .draft b{color:var(--warm)!important}
 .hero::before{content:"Introduction";display:block;font-family:var(--display);font-weight:700;font-size:34px;letter-spacing:-.02em;margin-bottom:4px}
-/* contents */
+/* contents: number, title, leader dots and page number share one baseline; subtitle on its own line */
 .pdf-toc h2{margin-bottom:18px}
-.pdf-toc ol{list-style:none;margin:0;padding:0;display:grid;gap:0}
-.pdf-toc li{display:flex;align-items:baseline;gap:10px;padding:9px 0;border-bottom:1px solid var(--rule)}
+.pdf-toc ol{list-style:none;margin:0;padding:0}
+.pdf-toc li{padding:9px 0;border-bottom:1px solid var(--rule)}
+.pdf-toc a{color:inherit;text-decoration:none;display:block}
+.pdf-toc .row{display:flex;align-items:baseline}
 .pdf-toc .n{font-family:var(--mono);font-size:12px;color:var(--accent);width:2.2em;flex:none}
-.pdf-toc .t{font-family:var(--display);font-weight:600;font-size:17px}
-.pdf-toc .s{display:block;font-family:var(--sans);font-weight:400;font-size:13px;color:var(--muted);margin-top:2px}
-.pdf-toc .dots{flex:1;border-bottom:1px dotted var(--deemph);transform:translateY(-4px)}
-.pdf-toc .p{font-family:var(--mono);font-size:13px;flex:none}
-.pdf-toc a{color:inherit;text-decoration:none;display:contents}
+.pdf-toc .t{font-family:var(--display);font-weight:600;font-size:17px;flex:none}
+.pdf-toc .dots{flex:1;align-self:flex-end;height:0;border-bottom:1.5px dotted var(--deemph);margin:0 8px 6px}
+.pdf-toc .p{font-family:var(--mono);font-size:13px;flex:none;min-width:2ch;text-align:right}
+.pdf-toc .s{display:block;font-family:var(--sans);font-size:13px;color:var(--muted);margin:2px 0 0 2.2em}
 /* edito and about */
 .edito,.about{display:grid;gap:12px;max-width:none}
 .edito p,.edito li,.about p{font-family:var(--serif);font-size:16px;line-height:1.6}
@@ -57,3 +58,13 @@ mark.check{background:#FFE58A;color:inherit;padding:0 2px}
 .grid2>*{display:block;width:100%;break-inside:avoid}
 .grid2>*+*{margin-top:12px}
 .pdf-toc{display:block!important}
+
+/* keep borders inside the printable area: at the 0.86 print scale a border on the exact edge is clipped */
+.wrap{padding-right:3px!important}
+/* tables that fit on a page are kept whole; scripts/pdf_render.js shrinks the type of taller ones slightly */
+.tbl.fits{break-inside:avoid}
+thead{display:table-header-group}
+/* expandable panels print as a plain heading followed by their table, so no empty frame is left when the table moves to the next page */
+details{background:none!important;border:0!important}
+details>summary{display:block!important;padding:0 0 6px!important;font-family:var(--display);font-size:17px;font-weight:600;break-after:avoid}
+details .body{padding:0!important}
