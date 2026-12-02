@@ -1,4 +1,4 @@
-"""Section 6, "On file": build the page's P object from data/inpi_ai_patents.
+"""Section 6, "On file": build the page's P object from data/patents/ (copies of the INPI pipeline outputs).
 
 The page draws only years[].label/value/share, fr, all and p50 columns 0, 1, 3 and 4.
 The other fields (wide counts, EP/WO wide counts, su) are no longer displayed but are kept
@@ -8,7 +8,10 @@ import csv
 import os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-PAT = os.path.join(HERE, '..', '..', '..', 'data', 'inpi_ai_patents')
+# The three patent summaries the page needs are copied into the report folder so a fresh checkout can
+# rebuild it. They are produced by the INPI pipeline in data/inpi_ai_patents/ (repo root, working branch);
+# refresh them with scripts/sync_patents.sh after rerunning that pipeline.
+PAT = os.path.join(HERE, '..', 'data', 'patents')
 
 NICE = {"STELLANTIS": "Stellantis", "ORANGE": "Orange", "CEA": "CEA", "THALES": "Thales", "CNRS": "CNRS",
         "SAFRAN": "Safran", "RENAULT GROUP": "Renault Group", "L'OREAL": "L'Oréal", "IDEMIA": "Idemia",
