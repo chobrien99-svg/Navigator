@@ -70,3 +70,5 @@ details>summary{display:block!important;padding:0 0 6px!important;font-family:va
 details .body{padding:0!important}
 
 .print-new-page{break-before:page}
+
+.pdf-btn{display:none!important}
