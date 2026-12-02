@@ -2,6 +2,8 @@
 
 Source for the FTJ draft report published at https://claude.ai/artifact/BPioirQtFoipmHVjsumcU1.
 
+**Source of record.** This folder is the official source of the report. Make every change here (`template.html`, the data folders, the build scripts), rebuild, and publish the built file to the URL above. Do not edit the live page directly from another session: the next publish from this repo would overwrite it. Research notes behind the page are in `research/`.
+
 ```
 python scripts/build.py --check reference/live_1795982630-860d_inner.html
 ```
