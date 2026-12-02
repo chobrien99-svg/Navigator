@@ -27,3 +27,19 @@ filed as an agreement (the file number suggests it went through TéléAccords).
 ## France Télévisions date confirmed
 
 24 March 2026, signed by management with CFDT, CGT, FO and SNJ: a three-year method agreement on AI. Source: dialogue-social.fr, https://www.dialogue-social.fr/articles-par-themes/tous-les-articles/france-televisions-pose-un-cadre-de-dialogue-social-pour-le-deploiement-de-lintelligence-artificielle/ (confirmed by Chris, 2 December 2026). The "handwritten date" flag and checklist item were removed from the page.
+
+## MetLife France: the two clauses marked confidential (checked 2 December 2026)
+
+Checked by the earlier Claude session that holds the MetLife text (relayed by Chris). Both clauses are
+in the part on ending the dispute and end with "Le présent article est strictement confidentiel":
+
+- **Withdrawal of legal action:** the works council and its expert withdraw case no. 24/02709 before
+  the Nanterre court within 8 days of the council's opinion, by 11 July 2025. The commitment to
+  withdraw from the proceedings also appears in the agreement's non-confidential opening.
+- **Lawyers' fees:** MetLife reimburses part of the council's legal fees, capped at €4,000 including tax.
+
+The page's figures come from non-confidential clauses: €70,400 (MetLife will not contest the expert's
+bill up to that amount, before tax) and €7,000 (€5,000 advance on damages plus €2,000 costs, from the
+court ruling). The page uses no content exclusive to the confidential clauses; only the sentence noting
+that they exist remains for counsel. "Drops its second suit" was changed to "withdraws its remaining
+court action", because the opening mentions two proceedings and the confidential clause names one case.
