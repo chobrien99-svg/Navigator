@@ -87,3 +87,13 @@ publishes construction trade titles.
   company on the page without an editorial (and possibly legal) decision; confirm with the parties.
 
 Page updated 2 December 2026: the courts card split into "Courts are pausing AI rollouts" and "A court halts job cuts blamed on AI"; checklist and source note updated to the 18-result search.
+
+### Appeal status of the Créteil ruling of 15 September 2026 (checked 2 December 2026)
+
+No appeal found. Pappers Justice lists no later decision involving GISI (SIREN 442 233 417) after
+15 September 2026; an appeal lodged since then would not appear until the court of appeal rules.
+Press coverage (Stratégies, L'Informé, franceinfo, ActuIA, Force Ouvrière, CADE) reports the ruling;
+one report says management "reserved the possibility" of appealing, another that it did not say
+whether it would. Nothing more recent was found. Interim order only: a ruling on the merits remains
+possible. To confirm before publication: ask GISI / Infopro Digital and the works council's lawyer
+(Savine Bernard, Bernard & Videcoq) whether an appeal was lodged.
