@@ -85,3 +85,5 @@ publishes construction trade titles.
 - **Naming caution:** the published ruling replaces the company name with initials, but the
   pseudonymisation is incomplete and the text identifies the group in several places. Do not name the
   company on the page without an editorial (and possibly legal) decision; confirm with the parties.
+
+Page updated 2 December 2026: the courts card split into "Courts are pausing AI rollouts" and "A court halts job cuts blamed on AI"; checklist and source note updated to the 18-result search.
