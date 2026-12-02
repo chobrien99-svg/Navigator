@@ -34,3 +34,54 @@ Relevance is judged from metadata only; none of the texts below has been read.
 Summary: 3 not relevant (#1, #10, #15), 2 probably passing mentions (#5, #16), 1 already read (#14),
 4 likely relevant (#4, #8, #9, #11), 8 to check. Links: https://justice.pappers.fr/decision/<id>
 (ids in the Pappers search results; re-run the query above to get them).
+
+## The four likely rulings, read in full (2 December 2026)
+
+### Infopro Digital trade-press titles: GISI and Groupe Moniteur (#4, #8, #9)
+
+Two Infopro Digital subsidiaries. GISI publishes L'Usine Nouvelle, Industrie & Technologie, Emballages
+Magazine, LSA, Néorestauration and L'Argus de l'assurance (127 staff, 92 journalists); Groupe Moniteur
+publishes construction trade titles.
+
+- **Créteil interim judge, 15 July 2025** (first-instance orders, RG 25/00850 and 25/00851): both works
+  councils had sued on 3 June 2025. The judge ordered each company to suspend its AI tools until the
+  works council had been consulted, with a penalty of €1,000 a day for three months, €5,000 provisional
+  damages and €2,000 costs. The tools: "DIGI", an in-house writing assistant (transcription, summaries,
+  correction and rewriting, suggested headlines and subheads), and ChatGPT, whose use the company had
+  authorised through an IT charter.
+- **Paris court of appeal, 21 May 2026** (RG 25/13234 GISI, 25/13232 Groupe Moniteur; Pôle 1 ch. 2):
+  both orders upheld in full, plus €3,000 costs each. Key reasoning: DIGI "is not a mere variant of word
+  processing software" because it does editorial tasks "previously performed by employees alone"; it
+  does not matter that staff had already been using AI tools themselves, or that DIGI was optional; the
+  tools are "likely to significantly affect working conditions … of journalists and particularly
+  sub-editors"; and the AI question is "particularly sensitive and anxiety-inducing", which justified
+  the damages. The companies opened consultations on 1 October 2025 (GISI) and 25 September 2025
+  (Moniteur), more than two months after the first order.
+- **Créteil interim judge, 15 September 2026** (RG 26/00991, CSE GISI v GISI): after the consultation,
+  GISI proposed cutting **all 8 sub-editor posts** and creating 2 chief-editor posts, on the basis that
+  DIGI could take over about 70% of sub-editors' work. The judge **suspended the reorganisation and the
+  collective redundancy of the 8 sub-editors**, including redeployment, under a €8,000-a-day penalty for
+  three months, until the company runs real-world tests and complete "issue zero" dummy editions to check
+  the 70% estimate and re-assesses the workload on reporters, typographers and layout staff. Grounds: the
+  estimate came from management and a consultant "without any participation of the employees concerned,
+  nor real-life testing"; the works council's expert foresaw a "major intensification" of reporters'
+  work and found two chief-editor posts "strongly insufficient"; a bailiff's test on three articles,
+  run by the AI project lead, was not adversarial and showed the tool lengthening texts; the company's
+  risk assessment listed three AI-related risks but did not rate them. No damages awarded. The company
+  had told the works council that earlier staff working groups on AI failed because some participants
+  were called "collabos". Planned timetable before the ruling: redundancies from mid-October 2026.
+  **This is the only ruling found that suspends job cuts attributed to an AI tool.** Appeal status unknown.
+
+### A construction-inspection subsidiary (#11)
+
+- **Nanterre interim judge, 13 May 2026** (RG 26/00604): the works council of a construction testing,
+  inspection and certification subsidiary sued over an internal platform giving staff access to
+  generative-AI models (GPT and others), deployed since June 2024 with about 10,000 weekly users across
+  the group. The company argued it was optional and not a new technology. The judge held that "a
+  technology comprising or enabling the use of AI processes" is plainly a new technology, ordered the
+  company to open a consultation and to **suspend the platform** pending it, each under €500 a day for
+  up to 90 days, plus €2,000 costs. The claim over AI features in another tool (AVISO) failed for lack
+  of evidence; no damages.
+- **Naming caution:** the published ruling replaces the company name with initials, but the
+  pseudonymisation is incomplete and the text identifies the group in several places. Do not name the
+  company on the page without an editorial (and possibly legal) decision; confirm with the parties.
