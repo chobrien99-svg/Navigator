@@ -23,3 +23,7 @@ The page's section 3 table covers thirteen other texts; these four bring the tot
 
 To check: the signature dates and parties against the Légifrance records; whether Bouvard's note was
 filed as an agreement (the file number suggests it went through TéléAccords).
+
+## France Télévisions date confirmed
+
+24 March 2026, signed by management with CFDT, CGT, FO and SNJ: a three-year method agreement on AI. Source: dialogue-social.fr, https://www.dialogue-social.fr/articles-par-themes/tous-les-articles/france-televisions-pose-un-cadre-de-dialogue-social-pour-le-deploiement-de-lintelligence-artificielle/ (confirmed by Chris, 2 December 2026). The "handwritten date" flag and checklist item were removed from the page.
