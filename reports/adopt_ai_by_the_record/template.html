@@ -438,6 +438,22 @@ fill('t-pat50',P.p50.map(r=>`<tr><td>${esc(r[0])}</td><td class="num">${r[1]}</t
 const SU=[["GrAI Matter Labs",45,9,"Event-based, neuromorphic neural-network processing"],["Mipsology",32,0,"Accelerating neural-network computation"],["Pasqal",26,24,"Graph computation and quantum-processor configuration"],["Anotherbrain",9,0,"Anomaly detection"],["SoftAtHome",8,6,"Detecting infected machines and slowdowns from home gateways"],["Quantum Surgical",7,3,"Planning surgical trajectories, segmenting medical images"],["OSO-AI",7,6,"Analysing sound data to monitor and alert for people in care"],["Wandercraft",7,3,"Training neural networks"],["Dental Monitoring",6,0,"Analysing images of teeth"],["Extrality",6,1,"Physics simulation by deep learning"],["Adagos",5,0,"Building resource-efficient neural networks"],["Aryballe",5,2,"Odour detection for an electronic nose"],["Diabeloop",4,4,"Insulin-dose recommendations by deep reinforcement learning"]];
 fill('t-patsu',SU.map(r=>`<tr><td>${esc(r[0])}</td><td class="num">${r[1]}</td><td class="num">${r[2]}</td><td>${esc(r[3])}</td></tr>`).join(''));
 cols('c-su',D.su.years.map(r=>({label:r.label,value:r.value,tip:`<b>${r.label}</b><br>${nf(r.n)} of ${nf(r.all)} contracts · ${r.value}%<br>${r.firms} start-ups, ${r.buyers} buyers`})),{max:0.6,ticks:[0,0.2,0.4,0.6],aria:'Share of public contracts won by venture-backed start-ups by year'});
+
+// When embedded in an iframe (e.g. a Ghost post), tell the parent page how tall the report is,
+// so the iframe can grow to fit. Sends only the height; does nothing when opened directly.
+(function(){
+  if (window.parent === window) return;
+  var last = 0;
+  function send(){
+    var h = Math.ceil(document.documentElement.scrollHeight);
+    if (h !== last) { last = h; window.parent.postMessage({ftjReportHeight: h}, '*'); }
+  }
+  window.addEventListener('load', send);
+  window.addEventListener('resize', send);
+  if (window.ResizeObserver) new ResizeObserver(send).observe(document.body);
+  document.addEventListener('toggle', send, true);
+  setTimeout(send, 1500);
+})();
 </script>
 </body>
 </html>
