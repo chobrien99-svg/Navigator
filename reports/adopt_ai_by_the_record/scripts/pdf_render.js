@@ -22,6 +22,8 @@ const pages = pagesJson && fs.existsSync(pagesJson) ? JSON.parse(fs.readFileSync
     const wrap = document.querySelector('.wrap');
     const hero = document.querySelector('.hero'); hero.id = 'intro';
     const tmp = document.createElement('div');
+    const webEd = document.getElementById('edito'); if (webEd) webEd.remove();  // web version (collapsible) is replaced by the PDF page
+    const webLink = document.querySelector('nav.toc a[href="#edito"]'); if (webLink) webLink.remove();
     tmp.innerHTML = edito; const ed = tmp.firstElementChild; wrap.insertBefore(ed, hero);
     tmp.innerHTML = about; wrap.appendChild(tmp.firstElementChild);
     // parts listed in the contents, in page order

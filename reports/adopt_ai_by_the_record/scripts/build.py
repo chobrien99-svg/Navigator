@@ -33,6 +33,20 @@ def dumps_d(su, static, lab):
     return '{"su":' + json.dumps(su, ensure_ascii=False, separators=(',', ':')) + ',' + json.dumps(rest, ensure_ascii=False)[1:]
 
 
+def edito_web():
+    """The editorial from pdf/edito.html (same text as the PDF), with the body after the standfirst
+    wrapped so the web page can show the opening and a 'Continue reading' button."""
+    t = open(os.path.join(ROOT, 'pdf', 'edito.html')).read()
+    t = re.sub(r'<!--.*?-->', '', t, flags=re.S).strip()
+    t = t.replace('<section class="edito" id="edito">', '<section class="edito-web collapsed" id="edito">', 1)
+    i = t.index('</p>', t.index('class="standfirst"')) + len('</p>')
+    j = t.rindex('</section>')
+    body = t[i:j]
+    return (t[:i] + '\n  <div class="edito-text">' + body + '</div>\n'
+            '  <button type="button" class="edito-toggle" aria-expanded="false" aria-controls="edito">Continue reading the editorial</button>\n'
+            + t[j:])
+
+
 def build():
     su, su_text, nav_text = page_numbers()
     if su_text['top5_since2022'][:3] != ['Swile', 'Moongroup', 'Agorastore']:
@@ -42,6 +56,7 @@ def build():
     html = open(os.path.join(ROOT, 'template.html')).read()
     html = html.replace('{{DATA_D}}', dumps_d(su, static, lab_data()))
     html = html.replace('{{DATA_P}}', json.dumps(patents_data(), ensure_ascii=False))
+    html = html.replace('{{EDITO}}', edito_web())
     for k, v in su_text.items():
         html = html.replace('{{su.%s}}' % k, str(v))
     for k, v in nav_text.items():
