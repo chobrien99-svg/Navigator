@@ -124,7 +124,15 @@ def page_numbers(proc=PROC, nav=NAV, first=2019, last=2026):
     t25 = collections.defaultdict(set)
     for (s, _), u in top25.items():
         t25[s] |= u
+    # share of venture-backed contracts (all years) priced under €100,000, excluding flagged or missing amounts
+    amt = {}
+    for r in rows:
+        if r['venture_backed'] == '1':
+            amt.setdefault(r['uid'], r)
+    priced = [float(r['amount_eur']) for r in amt.values()
+              if not r['amount_flag'] and r['amount_eur'] and float(r['amount_eur']) > 0]
     text = {
+        'lt100k': round(100 * sum(a < 100000 for a in priced) / len(priced)),
         'vc_growth': round(100 * (by[2025]['vc_contracts'] / by[2022]['vc_contracts'] - 1)),
         'all_growth': round(100 * (by[2025]['all_contracts'] / by[2022]['all_contracts'] - 1)),
         'share2022': f"{years[2022 - first]['value']:.2f}", 'share2025': f"{years[2025 - first]['value']:.2f}",

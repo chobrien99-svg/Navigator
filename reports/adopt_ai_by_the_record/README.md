@@ -43,3 +43,4 @@ The join's DECP column names (`COL` in `procurement.py`) were checked against th
 
 - The live page is wrapped in an extra document skeleton (first and last lines). The build does not add it.
 - With current Navigator counts, "About 3,850 Navigator start-ups have no company number" becomes "About 3,900" (3,908 on 29 November 2026).
+- The "double by 2027" caveat card now says the DECP records leave out most small purchases (publication required from €40,000), gives the share of venture-backed start-up contracts under €100,000 (`su.lt100k`, computed by `procurement.py`), and contrasts it with the business mediator's 91%. The checklist asks for both to be checked against the originals.
