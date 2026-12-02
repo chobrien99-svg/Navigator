@@ -35,8 +35,8 @@ def dumps_d(su, static, lab):
 
 def build():
     su, su_text, nav_text = page_numbers()
-    if not {'Swile', 'Bimpli'} <= set(su_text['top5_since2022']):
-        print('WARNING: the page says Swile and Bimpli are among the five largest holders since 2022; '
+    if su_text['top5_since2022'][:3] != ['Swile', 'Moongroup', 'Agorastore']:
+        print('WARNING: the page names Swile, Mooncard (Moongroup) and Agorastore as the three largest holders since 2022; '
               'the data now gives', su_text['top5_since2022'], file=sys.stderr)
     static = json.load(open(os.path.join(ROOT, 'data', 'page_static.json')))
     html = open(os.path.join(ROOT, 'template.html')).read()

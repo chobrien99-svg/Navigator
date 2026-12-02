@@ -41,3 +41,19 @@ BuyCo → Solar Cloth System, Probeautic → Beauté et Parfums) and start-ups w
 (Talentsoft → Cegid, Cyclopharma → Curium, Plum → Octopus Energy, Truckfly → Michelin, TravelCar → Free2Move,
 Atelier Cologne → L'Oréal, Digitick → Vivendi Ticketing, Purepeople → Webedia, Vade Secure → Hornetsecurity,
 HalioDx → Veracyte, Comiteo → Bimpli).
+
+## Proper fix applied (2 December 2026)
+
+The 104 links were checked against the company register via Pappers (`verification/batch{1,2,3}.json`):
+48 correct (legal name differs from brand), 29 acquired, 11 buyer's or pre-existing company's SIREN,
+7 unrelated, 10 established businesses, 5 unclear (left unchanged).
+
+Navigator corrected by `supabase/migrations/phase46/01_fix_startup_siren_links.sql` (applied):
+19 SIRENs cleared, 2 own SIRENs added (CoWork.io, Arioneo), 31 start-ups set to `acquired`,
+10 organisations reclassified as `corporate`. Navigator now has 6,431 start-ups with a SIREN
+(4,387 venture-backed, 761 AI-tagged); the local export was patched and checked against these totals.
+
+The procurement join now drops a start-up's contracts from its acquisition year
+(`data/navigator/acquired_startups.csv`). New section 7 figures: venture-backed start-up contracts
+679 (2022) → 970 (2025), +43% against +18% for all contracts; share 0.27% → 0.33%; winners 232 → 246;
+ten largest holders 381 of 970 in 2025; three largest since 2022: Swile, Mooncard (Moongroup), Agorastore.

@@ -1,5 +1,6 @@
 {
- "startups_with_siren": 6451,
- "startups_without_siren": 3908,
- "source": "France Navigator (Supabase project oxqpmtttgicvxmesrjzy), count queries in sql/navigator_startups.sql, run 29 November 2026."
+ "startups_with_siren": 6431,
+ "startups_without_siren": 3921,
+ "source": "France Navigator (Supabase project oxqpmtttgicvxmesrjzy), count queries in sql/navigator_startups.sql, run 29 November 2026.",
+ "as_of": "2026-12-02, after phase46"
 }

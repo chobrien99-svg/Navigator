@@ -70,7 +70,12 @@ def join(decp, startups, out, start='2019-01-01'):
         FROM read_parquet('{decp}')
         WHERE "{c['current']}" AND "{c['date']}"::DATE >= DATE '{start}'""")
     con.execute(f"CREATE TABLE su AS SELECT * FROM read_csv_auto('{startups}', types={{'siren':'VARCHAR'}})")
-    con.execute("CREATE TABLE m AS SELECT d.*, s.vc, s.ai FROM decp d JOIN su s USING (siren)")
+    # Start-ups since bought by another group stop counting from the acquisition year
+    # (data/navigator/acquired_startups.csv, from the phase46 register check).
+    acq = os.path.join(NAV, 'acquired_startups.csv')
+    con.execute(f"CREATE TABLE acq AS SELECT * FROM read_csv_auto('{acq}', types={{'siren':'VARCHAR'}})")
+    con.execute("""CREATE TABLE m AS SELECT d.*, s.vc, s.ai FROM decp d JOIN su s USING (siren)
+        WHERE NOT EXISTS (SELECT 1 FROM acq a WHERE a.siren = d.siren AND d.yr >= a.acquisition_year)""")
     rows = con.execute(f"""
         SELECT a.yr, a.n_all,
           (SELECT count(DISTINCT uid) FROM m WHERE yr=a.yr),
