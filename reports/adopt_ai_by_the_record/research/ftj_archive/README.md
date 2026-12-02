@@ -163,3 +163,13 @@ the source note cites both observatory editions; the checklist no longer lists t
 FTJ's 13 February 2026 story repeats the report's summary wording ("Contracts under €100,000 …
 accounted for a remarkable 91% of all public deals with startups"); it is a survey share, worth a
 clarification.
+
+### DECP declaration thresholds (confirmed 2 December 2026)
+
+Ministry of the Economy, legal affairs directorate (DAJ), "Maintien des seuils de déclaration des
+données essentielles des marchés publics", 26 March 2026
+(https://www.economie.gouv.fr/daj/maintien-des-seuils-de-declaration-des-donnees-essentielles-des-marches-publics):
+"Les seuils de 25 000 euros HT (régime simplifié) et de 40 000 euros HT (régime normal) de déclaration
+des données essentielles des marchés publics sur data.gouv.fr sont maintenus." The raised threshold for
+exemption from advertising and competition does not change these. The page's caveat was corrected from
+"only have to publish contracts worth €40,000 or more" to the two thresholds; checklist item removed.
