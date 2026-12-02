@@ -68,3 +68,5 @@ thead{display:table-header-group}
 details{background:none!important;border:0!important}
 details>summary{display:block!important;padding:0 0 6px!important;font-family:var(--display);font-size:17px;font-weight:600;break-after:avoid}
 details .body{padding:0!important}
+
+.print-new-page{break-before:page}

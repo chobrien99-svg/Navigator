@@ -47,3 +47,12 @@ The join's DECP column names (`COL` in `procurement.py`) were checked against th
 - With current Navigator counts, "About 3,850 Navigator start-ups have no company number" becomes "About 3,900" (3,908 on 29 November 2026).
 - The "double by 2027" caveat card now says the DECP records leave out most small purchases (publication required from €40,000), gives the share of venture-backed start-up contracts under €100,000 (`su.lt100k`, computed by `procurement.py`), and contrasts it with the business mediator's 91%. The checklist asks for both to be checked against the originals.
 - Section 3 now includes four more texts read on 2 December 2026 (Groupe Bouvard, Albéa Tubes France, GSK Rueil-Malmaison, Inetum; summaries in `research/acco_ia_four_texts.md`): seventeen texts read, and the key fact reads "At least 16 are about AI" (live: "About 15").
+
+## Checks removed from the page (2 December 2026), still open
+At the editor's request the page's method section now gives the methodology only. These checks were listed there and remain open:
+- Section 4: whether each bank's appearances are equity stakes or loans (only the examples shown are confirmed).
+- Section 7: the five company links the register check could not settle (Brainbox, OWN/Sekoia, Web Rivage, Lateam AI, Simone et Nelson), and older companies still counted as start-ups.
+- Section 5: HAL company-name patterns for groups not named on the page.
+- Section 7: the claim that named AI vendors hold no public contracts rests on name matching.
+- Section 6: start-up descriptions are written from patent titles; Datakalab's sole shareholder is not identified; co-applicant nationality is inferred from names; counting Schlumberger's and InterDigital's French arms as French filers is an editorial choice.
+- Section 4 (Mistral card, editor's text): Navigator marks Index Ventures, not ASML, as lead of the Series C and records €1.82bn (likely a USD conversion); public reporting has ASML leading a €1.7bn round. Navigator lists Samsung Electronics as one of three Series D co-leads, and Rodolphe Saadé (not CMA CGM) in the seed round, so the card says "co-led" and names Saadé.

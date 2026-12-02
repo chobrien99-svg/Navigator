@@ -48,7 +48,7 @@ h1{font-family:var(--display);font-weight:700;font-size:clamp(38px,7vw,68px);lin
 nav.toc{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-block:1px solid var(--rule);margin-inline:-16px;padding:8px 16px;overflow-x:auto;white-space:nowrap}
 nav.toc a{font-family:var(--mono);font-size:12px;text-decoration:none;color:var(--muted);padding:4px 8px;border-radius:3px;display:inline-block}
 nav.toc a:hover{color:var(--fg);background:var(--soft)}
-.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule)}
 .fact{background:var(--panel);padding:14px 16px;display:grid;gap:4px;align-content:start}
 .fact b{font-family:var(--display);font-size:32px;line-height:1;font-variant-numeric:tabular-nums}
 .fact span{color:var(--muted);font-size:13px}
@@ -114,6 +114,7 @@ footer h3{font-size:16px;color:var(--fg)}
 nav.toc{background:rgba(11,14,19,.94)!important;border-block:1px solid var(--ink-line)!important;box-shadow:0 0 0 100vmax rgba(11,14,19,.94);clip-path:inset(0 -100vmax)}
 nav.toc a{color:var(--ink-muted)!important}
 nav.toc a:hover{color:var(--ink-fg)!important;background:rgba(255,255,255,.06)!important}
+@media (max-width:560px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -126,7 +127,7 @@ nav.toc a:hover{color:var(--ink-fg)!important;background:rgba(255,255,255,.06)!i
     <p>The Adopt AI summit opens at the Grand Palais on 3 December with 328 sessions on how large organisations should put AI to work. We checked the summit's themes against public records: the programme itself, Eurostat's business survey, France's database of company labour agreements, court rulings, procurement data, EU and national research funding, the national archive of research papers and the patent office's records, plus FTJ's own funding database.</p>
     <p>The records show a country where large companies have caught up with Germany, small ones have not, and the bargaining over what AI means for employees is happening almost entirely off stage. In the patent office, French AI filings have risen nineteen-fold since 2016, yet for most of the country's biggest patent filers AI is still a sideline.</p>
   </div>
-  <div class="draft"><b>Draft for review</b><p>Figures come from the sources named in each section and were computed on 28 and 29 November 2026. Nothing here has been through FTJ fact-checking. Items that need a human check before publication are listed in the method section.</p></div>
+  <div class="draft"><b>Draft for review</b><p>Figures come from the sources named in each section and were computed on 28 and 29 November 2026. Nothing here has been through FTJ fact-checking.</p></div>
 </header>
 
 <nav class="toc" aria-label="Sections">
@@ -138,10 +139,9 @@ nav.toc a:hover{color:var(--ink-fg)!important;background:rgba(255,255,255,.06)!i
     <div class="fact"><b>58%</b><span>of French companies with 250+ staff used AI in 2025. The 2030 target is 100%</span></div>
     <div class="fact"><b>17%</b><span>of those with 10 to 249 staff did. The target is 80%</span></div>
     <div class="fact"><b>772</b><span>company labour agreements mention AI. At least 16 are about AI</span></div>
-    <div class="fact"><b>0 of 328</b><span>summit session titles mention unions, social dialogue or works councils</span></div>
     <div class="fact"><b>309</b><span>machine-learning patent applications French organisations filed at INPI in 2024, up from 16 in 2016</span></div>
     <div class="fact"><b>2.7%</b><span>of French patent filing at INPI was AI in 2024. At Stellantis, the biggest AI filer, it was 3.7% in 2023 to 2025</span></div>
-    <div class="fact"><b>0</b><span>public contracts held in Mistral AI's own name since 2023, in the published records</span></div>
+    <div class="fact"><b>0.33%</b><span>of published public contracts went to venture-backed start-ups in 2025, up from 0.27% in 2022</span></div>
   </div>
 </section>
 
@@ -165,7 +165,7 @@ nav.toc a:hover{color:var(--ink-fg)!important;background:rgba(255,255,255,.06)!i
 <section id="gap">
   <div class="sec-head"><div class="kicker">2 · The adoption gap</div><h2>Large French firms have caught up. Small ones are far from the target</h2></div>
   <div class="intro">
-    <p>At last year's summit the government set adoption goals for 2030: every large company, 80% of small and mid-sized ones and half of very small firms using AI. Eurostat's 2025 business survey is the latest measure, and it was taken before the targets were announced. It is the starting line.</p>
+    <p>At last year's Adopt AI summit, in November 2025, President Emmanuel Macron set adoption goals for 2030: every large company, 80% of small and mid-sized ones and half of very small firms using AI. Eurostat's 2025 business survey is the latest measure, and it was taken before the targets were announced. It is the starting line.</p>
     <p>France's large companies sit at 58%, level with Germany and just above the EU average. Companies with 10 to 249 staff are at 17%, below the EU average and less than half Denmark's rate. Eurostat publishes no French figure for firms under 10 staff, so the third target has no baseline here.</p>
   </div>
   <div class="grid2">
@@ -254,12 +254,12 @@ nav.toc a:hover{color:var(--ink-fg)!important;background:rgba(255,255,255,.06)!i
       <tr><td>Club funds backed by several groups<small>not credited to any one group</small></td><td class="num">1 to 10 each</td><td>IRIS (Orange, Publicis and others), Cathay Innovation (ADP, Michelin, TotalEnergies, Valeo and others), Aster (Schneider Electric, Alstom, Solvay), Mutuelles Impact (about 40 mutual insurers)</td><td>Adaptive ML, Aqemia, Bioptimus</td></tr>
     </tbody></table></div>
   <div class="grid2">
-    <div class="card"><h3>Mistral's corporate backers are mostly foreign</h3><p>The corporate names recorded on Mistral AI's rounds are Nvidia, Samsung, ASML, Salesforce, Cisco, IBM, ServiceNow, Databricks and Snowflake. BNP Paribas is the French one.</p></div>
+    <div class="card"><h3>Foreign corporates led Mistral’s two biggest rounds</h3><p>Dutch chip-equipment maker ASML led Mistral AI’s €1.7 billion Series C in 2025. South Korea’s Samsung Electronics co-led its €3 billion Series D in 2026, alongside the Scaleup Europe Fund and PSG Equity. French groups also put money in: Rodolphe Saadé, the head of CMA CGM, invested in the seed round, and BNP Paribas, an investor in the Series A and B, returned through BNP Paribas CIB for the Series D.</p></div>
     <div class="card"><h3>What this table does not show</h3><p>It counts appearances in funding rounds, not amounts, and for banks an appearance can be a loan or banking services rather than a stake: BNP Paribas, for example, was a lender in Mistral AI's data-centre financing. The examples listed are confirmed equity investments. The table also covers companies tagged "AI" in the Navigator database, a tag that is applied loosely. Acquisitions and customer contracts are not recorded well enough to count. Funds that one company finances but a venture firm runs, such as Carrefour's Dastore with daphni and Capgemini's and Bouygues' funds with ISAI, are usually recorded under the venture firm's name, so those companies barely appear.</p></div>
   </div>
   <p class="note">Source: France Navigator database, 1,066 funding rounds since January 2023 in 825 companies tagged Artificial Intelligence or Voice AI, as of 2 December 2026. Investor names were merged by hand into parent groups, including funds a group finances but a venture firm runs, such as La Poste Ventures, Orano Venture Fund, MAIF's Ternel and Malakoff Humanis's MH Innov'. Club funds backed by several groups are shown separately. The CEA's Supernova funds are left out because the CEA is a public research body, and Dassault family investment vehicles are not counted as Dassault Aviation. Entries naming only "Crédit Mutuel", without the group entity, are not counted, nor is Nvidia's participation in Pigment's 2026 round, which the company described as planned. Motier Ventures, the Galeries Lafayette family's fund, is the most active backer with 35 companies and is left out as a family office. <span class="chip c-press">Navigator</span></p>
 
-  <h3>French companies in EU-funded AI research</h3>
+  <h3 class="print-new-page">French companies in EU-funded AI research</h3>
   <div class="intro"><p>Under Horizon Europe, the EU's 2021 to 2027 research programme, French companies take part in 483 projects centred on AI, worth €338 million to them. That is about 14% of all Horizon money awarded to French companies. Small and mid-sized companies receive more of it (€181 million) than large ones (€109 million).</p></div>
   <div class="tbl"><table id="t-he"><thead><tr><th>Company</th><th class="num">AI projects</th><th class="num">EU funding to the company</th></tr></thead><tbody></tbody></table></div>
   <p class="note">Source: French research ministry, Horizon Europe projects and participants, data as of September 2026. A project counts as AI-centred when AI, machine learning, deep learning or language or foundation models appear in its title or keywords, or at least three times in its abstract. Subsidiaries are grouped under their parent by name. CS Group, in this table, is the company a Nanterre judge ordered to pause two internal AI tools in January 2026. <span class="chip c-off">Official record</span></p>
@@ -369,19 +369,9 @@ nav.toc a:hover{color:var(--ink-fg)!important;background:rgba(255,255,255,.06)!i
 </section>
 
 <footer id="method">
-  <h3>How we did this, and what still needs checking</h3>
+  <h3>How we did this</h3>
   <p>Programme: all 11 pages of the summit's online programme, parsed into 328 sessions; speaker organisations merged by name. Adoption: Eurostat's dissemination service. Agreements: Légifrance search counts by signing year, three weekly ACCO files read in full (2,608 agreements), and seventeen agreement texts read in full. France Télévisions' agreement is a scan read by text recognition. Rulings: Pappers Justice keyword search. Corporate ties: France Navigator and the research ministry's Horizon Europe file. Research: 53,442 HAL records downloaded through its API, and the ANR's project and partner files. Patents: 7,343 AI applications from INPI's patents API, plus every French application filed 2023 to 2025 for the company totals; applicant names grouped into parent companies by hand-built rules. Procurement: the consolidated DECP file (3.4 million rows, 1.9 million current contracts). Start-up contracts: the DECP file of 29 November 2026, matched by company number to {{nav.with_siren}} start-ups in France Navigator, of which {{su.holders}} hold a contract awarded since 2019 and {{su.holders_vc}} of those have a seed or later round on record.</p>
-  <p><b>To check before publication:</b> whether each bank's appearances in the section 4 table are equity stakes or loans (only the examples listed have been checked); the five company links in the procurement match that the register check could not settle, and older companies still counted as start-ups; the HAL company name patterns for groups not named in section 5 (the named counts and the ANR figures were reproduced by an outside check on 2 December 2026); and the claim that named AI vendors hold no public contracts, which rests on name matching.</p>
-  <p><b>Patents section, to check before publication:</b></p>
-  <ul class="plain">
-    <li><b>Company grouping.</b> Applicant names were grouped into parent companies by hand-built rules. Subsidiaries were added on 2 December 2026: Coatex and Bostik (Arkema), Saft and Hutchinson (TotalEnergies), Vitesco (Schaeffler) and more LVMH maisons; L'Oréal files under its own name. Checked against INPI's 2023 and 2024 rankings, published counts reach 95% and 93% of INPI's overall, and 89% to 99% for Stellantis, the CEA, Thales and Orange in 2024. Coverage is still low for Schaeffler (68%), LVMH (50%) and Ceva (38%), so their AI shares are less reliable. Schaeffler's 6 core AI applications all come from Vitesco; LVMH and Ceva have none under any name searched.</li>
-    <li><b>French or foreign.</b> Whether each co-applicant is French is inferred from its name, for example a foreign legal-form suffix such as GmbH or Inc. The patent records give a country for each application, not for each co-applicant.</li>
-    <li><b>Foreign-owned French labs.</b> Whether to count Schlumberger's and InterDigital's French subsidiaries as French AI filers is an editorial decision. Both lead once European and international filings are included.</li>
-    <li><b>What counts as AI.</b> All figures use the machine-learning codes only. In a first sample, all 15 applications with those codes were about AI. A second sample of 50 applications carrying only the wider codes (image and speech recognition, language processing, medical diagnosis) found 8 clearly about AI, 11 that could not be judged from their summaries and 31 not about AI, so the wider codes were dropped. A second reader reviewed the cases the first could not decide. Verdicts rest on summaries only; the full patent texts were not read (file wide_only_sample_50.csv).</li>
-    <li><b>Start-up descriptions</b> are written from patent titles. Confirm them with the companies or their websites.</li>
-    <li><b>Company status.</b> Datakalab was dissolved without liquidation by its sole shareholder in November 2025 and removed from the register in January 2026 (BODACC notices of 27 November 2025 and 21 January 2026). The shareholder is not named in those notices; identify it before naming an acquirer.</li>
-    <li><b>Years and registers.</b> 2025 is incomplete and must not be read as a fall. French, European and international filings are not de-duplicated and must not be added together.</li>
-  </ul>
+  <p>Patents: applicant names were grouped into parent companies by hand-built rules, including subsidiaries such as Coatex and Bostik (Arkema), Saft and Hutchinson (TotalEnergies), Vitesco (Schaeffler) and LVMH's maisons. A group's AI applications include all its entities, French or foreign, as in INPI's ranking. Checked against INPI's 2023 and 2024 rankings, published counts reach 95% and 93% of INPI's totals; coverage is lower for Schaeffler, LVMH and Ceva. Whether a co-applicant is French is inferred from its name, because the records give a country per application, not per applicant. AI is defined by the machine-learning codes alone: a sample of 50 applications carrying only wider codes (image and speech recognition, language processing, medical diagnosis) found 8 clearly about AI, so those codes were dropped. 2025 filings are incomplete because applications are published 18 months after filing, and French, European and international filings overlap and are not added together.</p>
   <p>The French Tech Journal · frenchtechjournal.com</p>
 </footer>
 </div>

@@ -31,8 +31,8 @@ const pages = pagesJson && fs.existsSync(pagesJson) ? JSON.parse(fs.readFileSync
       const k = h.querySelector('.kicker').textContent.split('·');
       parts.push({id: h.parentElement.id, n: k[0].trim(), t: k.slice(1).join('·').trim(), s: h.querySelector('h2').textContent.trim()});
     });
-    parts.push({id: 'method', n: '', t: 'Method', s: 'How we did this, and what still needs checking'});
-    parts.push({id: 'about', n: '', t: 'About', s: 'French Tech Journal and France Navigator'});
+    parts.push({id: 'method', n: '', t: 'Method', s: 'How we did this'});
+    parts.push({id: 'about', n: '', t: 'About', s: 'The French Tech Journal'});
     parts.forEach((x, i) => {
       const m = document.createElement('span'); m.textContent = `@@toc-${i}@@`;
       m.style.cssText = 'position:absolute;top:0;right:0;font-size:2px;line-height:2px;color:#fff;white-space:nowrap';
