@@ -1,0 +1,26 @@
+rank,siren,decp_holder_name,navigator_startup,contracts_2019_2026,contracts_2025,navigator_venture_rounds,assessment
+1,404162323,Acorus,Acorus,580,104,2010 seed,Check: holder registered c. 1996; one 2010 seed round
+2,824012173,Swile,Swile,522,177,"2017–2021, seed to Series D",Start-up (scale-up); keep
+3,818620783,Moongroup,Mooncard,406,63,"2019–2023, Series A to C",Start-up (Moongroup is Mooncard's company); keep
+4,350093704,Videlio,CoWork.io,363,51,"2015, 2018 pre-seed","WRONG LINK: Videlio is an AV integrator, not CoWork.io; exclude"
+5,833672413,Bimpli,Comiteo,252,9,"2010, 2016 seed",Not a start-up: Bimpli belongs to BPCE (Comiteo was absorbed); exclude
+6,491011698,Libriciel,LIBRICIEL SCOP SA,248,54,2009 seed,"Check: cooperative (SCOP) software publisher, 2009 seed"
+7,821450749,La Maison Bleue,La Maison Bleue,181,40,"2007, 2012 pre-seed; 2016 growth",Not a start-up: national crèche chain; exclude
+8,432554996,Curium PET France,Laboratoires Cyclopharma SA,146,29,2012 pre-seed; 2017 growth,Acquired: Cyclopharma now Curium PET France; exclude
+9,491023073,Agorastore,Agorastore,116,31,2012 seed,"Check: founded c. 2006, one 2012 seed"
+10,838175982,Octopus Energy France - Business,Plum Energie,105,10,2016 seed,Acquired: Plum Energie now Octopus Energy France; exclude
+11,479750960,(blank: Socotec Smart Solutions - Ascaudit Groupe),ASCAUDIT GROUPE,104,52,2016 seed,Acquired/part of Socotec (Ascaudit); check
+12,803476761,Imadis Technologies & Services,Deeplink Medical,92,16,"2014–2023, pre-seed to Series A",Start-up (Imadis is Deeplink Medical's company); keep
+13,531663326,Finance Active,Finance Active,88,15,"2001, 2006 seed; 2016, 2019 growth","Not a start-up: founded c. 2000, PE-backed; exclude"
+14,814450151,Ekwateur,ekWateur,77,1,"2016–2022, seed to Series B",Start-up (scale-up); keep
+15,433428018,Advens,Advens,73,21,2016 seed; 2021 growth,"Check: cybersecurity firm founded c. 2000, PE-backed since 2021"
+16,808203467,Ecov,ECOV,71,17,"2015–2023, seed to Series A",Start-up; keep
+17,495191280,Amoes,AMOES,68,7,2007 seed,Check: one 2007 seed
+18,514237759,Aquatools,Aqua-tools,52,5,2010 seed,Check: one 2010 seed
+19,410407456,Beaute et Parfums,Probeautic institut,50,2,2015 pre-seed,WRONG LINK likely (Beauté et Parfums ≠ Probeautic); exclude
+20,401612080,Arcade Cycles,Arcade Cycle,47,5,2010 pre-seed,Not a start-up: bicycle maker founded c. 1995; exclude
+21,798298899,Moulinot Compost & Biogaz,Moulinot,47,9,2017 seed,Start-up; keep
+22,807708300,La Boite à Encas,Foodles,47,7,"2017–2021, seed to Series B",Start-up (La Boîte à Encas is Foodles's company); keep
+23,899832901,Alphaiota,Vizzia,47,26,"2023–2026, seed to Series B",Start-up (Alphaiota is Vizzia's company); keep
+24,410218010,Cegid,TalentSoft,45,4,"2011–2019, seed to Series D",Acquired: Talentsoft now part of Cegid; exclude
+25,791605504,Wemanity Paris,Wemanity,44,3,2016 seed,"Check: consultancy, one 2016 seed"
