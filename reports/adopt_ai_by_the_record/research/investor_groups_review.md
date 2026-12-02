@@ -98,3 +98,21 @@ Aster 1, Mutuelles Impact 1). Correction: Aster is 1, not 8; "Asterion Ventures"
 Motier Ventures now 35 (was 34). Base now 1,066 rounds in 825 companies. Carrefour (Dastore), Capgemini and
 SNCF have no AI start-ups recorded under their own or their funds' names; the "What this table does not show"
 card now says so. CEA/Supernova excluded as a public body. Checklist item removed.
+
+## External check of the table's examples (relayed by Chris, 2 December 2026)
+
+Equity confirmed: BNP Paribas Développement → Sekoia (2023), Inbolt (2024); Crédit Agricole → Genial, MountAIn
+(Crédit Agricole Alpes Développement); BPCE → BuyCo via Sud Mer Invest; Orange Ventures → Biolevate, Moments Lab,
+Ringover; ZEBOX → Nabla, Filigran, Jimini AI; Crédit Mutuel Innovation → HarfangLab, Glopal (lead); Nvidia → Mistral AI,
+AMI Labs, Gradium, Genesis AI; Samsung → Mistral AI (Samsung Electronics, Series D), H Company, AMI Labs; MACSF → Gleamer,
+Malakoff Humanis → Surge, MAIF Avenir → Edflex; Dassault Aviation → Harmattan AI; Veolia → Purecontrol.
+Not equity or unclear: BNP → Mistral AI (lender in the $830M data-centre financing; Navigator also lists BNP Paribas on the
+Dec 2023 Series A and Jun 2024 Series B, which may be equity: check) and Eden AI (instrument unspecified); Crédit Agricole →
+Miura Simulation (banking support); BPCE → Namkin (role unspecified), KLODIOS (equity from Normandie Business Angels and
+Normandie Participations); Nvidia → Pigment (participation "planned"); Airbus Ventures → Ellona (shareholder; not stated
+in the June 2026 round). CMA CGM Ventures was renamed ZEBOX Ventures on 6 June 2023; PULSE Energy Fund is separate.
+CNP Assurances belongs to La Banque Postale.
+
+Page changes: examples replaced with confirmed ones; Through column updated; Nvidia 6 → 5 (Pigment excluded);
+Crédit Mutuel Alliance Fédérale 8 → 6 (generic "Crédit Mutuel" entries, Miura Simulation and Renaissance Fusion, excluded);
+card now says bank appearances can be loans or banking services; checklist item added for an equity-only recount.
