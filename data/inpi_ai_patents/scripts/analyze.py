@@ -94,8 +94,14 @@ for y in (2023, 2024, 2025):
             ps = {parent_of(clean(n))[0] for n in F.get('DENM', [])}
             for p in ps:
                 tot[p][y] += 1
+# The AI count for a ranked group uses all of its entities, French or not, on the same basis as its
+# total (every FR application naming the group) and as INPI's ranking. Changed 2 December 2026: the
+# French-applicant-only count missed STMicroelectronics, Bosch, Continental and Schaeffler (Vitesco).
+group_apps_any = collections.defaultdict(set)
+for r in applicants:
+    group_apps_any[(r['collection'], r['application_number'])].add(r['parent'])
 ai = collections.defaultdict(lambda: collections.Counter())
-for (col, num), grp in group_apps.items():
+for (col, num), grp in group_apps_any.items():
     a = app_by[(col, num)]
     if col == 'FR' and a['filing_year'] in ('2023', '2024', '2025'):
         for p in grp:

@@ -31,49 +31,49 @@ HOPITAUX PARIS ASSIST PUBLIQUE,,AP-HP,AP-HP name variants,43
 ASSIST PUBLIQUE HOPITAUX PARIS APHP,,AP-HP,AP-HP name variants,7
 Assistance Publique - Hôpitaux de Paris,,AP-HP,AP-HP name variants,3
 ASSISTANCE PUBLIQUE HOPITAUX DE PARIS,,AP-HP,AP-HP name variants,2
-ASSIST PUBLIQUE HOPITAUX DE PARIS AP HP,,AP-HP,AP-HP name variants,2
 ASSIST PUBLIQUE HOPITAUX DE MARSEILLE AP HM,,AP-HP,AP-HP name variants,2
+ASSIST PUBLIQUE HOPITAUX DE PARIS AP HP,,AP-HP,AP-HP name variants,2
 APHP ASSIST PUBLIQUE HOPITAUX DE PARIS,,AP-HP,AP-HP name variants,2
 APHP (ASSISTANCE PUBLIQUE - HOPITAUX DE PARIS),,AP-HP,AP-HP name variants,1
-ASSIST PUBLIQUE-HÔPITAUX DE PARIS (APHP),,AP-HP,AP-HP name variants,1
-Assistance Publique Hôpitaux de Paris,,AP-HP,AP-HP name variants,1
 ASSISTANCE PUBLIQUE - HOPITAUX DE PARIS,,AP-HP,AP-HP name variants,1
 Assistance Publique - Hôpitaux de Marseille (AP-HM),,AP-HP,AP-HP name variants,1
-Assistance Publique - Hôpitaux de Marseille,,AP-HP,AP-HP name variants,1
 ASSIST PUBLIQUE-HOPITAUX DE PARIS,,AP-HP,AP-HP name variants,1
+Assistance Publique Hôpitaux de Paris,,AP-HP,AP-HP name variants,1
+ASSIST PUBLIQUE-HÔPITAUX DE PARIS (APHP),,AP-HP,AP-HP name variants,1
+Assistance Publique - Hôpitaux de Marseille,,AP-HP,AP-HP name variants,1
 ASSIST HOPITAUX DE PARIS AP HP,,AP-HP,AP-HP name variants,1
 ASSIST PUBLIQUE HOPITAUX DE MARSEILLE,,AP-HP,AP-HP name variants,1
 ARIANEGROUP SAS,,ARIANEGROUP,ArianeGroup,10
-ARKEMA FRANCE,,ARKEMA,Arkema entities,1
-BULL SAS,,ATOS / EVIDEN / BULL,"Atos, Eviden and Bull",136
+ARKEMA FRANCE,,ARKEMA,"Arkema entities, incl. subsidiaries Coatex and Bostik (added 2 Dec 2026)",1
+BULL SAS,,ATOS / EVIDEN / BULL,"Atos, Eviden and Bull",137
 ATOS FRANCE,,ATOS / EVIDEN / BULL,"Atos, Eviden and Bull",15
 ATOS INTEGRATION,,ATOS / EVIDEN / BULL,"Atos, Eviden and Bull",3
 ATOS CONSULTING,,ATOS / EVIDEN / BULL,"Atos, Eviden and Bull",1
 ATOS WORLDGRID,,ATOS / EVIDEN / BULL,"Atos, Eviden and Bull",1
 ROBERT BOSCH GMBH,,BOSCH,Bosch entities,17
 BOSCH GMBH ROBERT,,BOSCH,Bosch entities,1
-COMMISSARIAT ENERGIE ATOMIQUE,,CEA,CEA full and abbreviated names,185
+COMMISSARIAT ENERGIE ATOMIQUE,,CEA,CEA full and abbreviated names,186
 COMMISSARIAT A L'ENERGIE ATOMIQUE ET AUX ENERGIES ALTERNATIVES,,CEA,CEA full and abbreviated names,146
 Commissariat à l'énergie atomique et aux énergies alternatives,,CEA,CEA full and abbreviated names,87
 Commissariat à l'Energie Atomique et aux Energies Alternatives,,CEA,CEA full and abbreviated names,76
 COMMISSARIAT A L' ENERGIE ATOMIQUE ET AUX ENERGIES ALTERNATIVES,,CEA,CEA full and abbreviated names,18
 COMMISSARIAT A L’ENERGIE ATOMIQUE ET AUX ENERGIES ALTERNATIVES,,CEA,CEA full and abbreviated names,2
-Commissariat à l'Énergie Atomiqueet aux Énergies Alternatives,,CEA,CEA full and abbreviated names,1
 COMMISSARIAT L ENERGIE ATOMIQUE ET AUX ENERGIES ALTERNATIVES,,CEA,CEA full and abbreviated names,1
+Commissariat à l'Énergie Atomiqueet aux Énergies Alternatives,,CEA,CEA full and abbreviated names,1
 COMMISSARIAT A L ENERGIE ATOMIQUE ET AUX ENERGIES ALTERNATIVES,,CEA,CEA full and abbreviated names,1
 COMMISSARIAT A LENERGIE ATOMIQUE ET AUX ENERGIES ALTERNATIVES CEA,,CEA,CEA full and abbreviated names,1
 CEVA SANTE ANIMALE,,CEVA SANTE ANIMALE,Ceva,6
 CENTRE HOSPITALIER UNIV BORDEAUX,,CHU BORDEAUX,CHU Bordeaux (kept apart from the university),10
 CENTRE HOSPITALIER UNIVERSITAIRE DE BORDEAUX,,CHU BORDEAUX,CHU Bordeaux (kept apart from the university),5
-CENTRE NAT RECH SCIENT,,CNRS,CNRS full and abbreviated names,276
+CENTRE NAT RECH SCIENT,,CNRS,CNRS full and abbreviated names,278
 CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE,,CNRS,CNRS full and abbreviated names,117
-CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE (CNRS),,CNRS,CNRS full and abbreviated names,19
+CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE (CNRS),,CNRS,CNRS full and abbreviated names,20
 CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE - CNRS -,,CNRS,CNRS full and abbreviated names,5
 CENTRE NATIONALE DE LA RECHERCHE SCIENTIFIQUE,,CNRS,CNRS full and abbreviated names,1
 CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE - CNRS,,CNRS,CNRS full and abbreviated names,1
 CENTRE NATIONAL DE LA RECHERCHE SCIENT - CNRS -,,CNRS,CNRS full and abbreviated names,1
-CENTRE NATIONAL DE LA RECHERCHE SCIENT (CNRS),,CNRS,CNRS full and abbreviated names,1
 Centre National de la Recherche Scientifique CNRS,,CNRS,CNRS full and abbreviated names,1
+CENTRE NATIONAL DE LA RECHERCHE SCIENT (CNRS),,CNRS,CNRS full and abbreviated names,1
 CENTRE NAT DE LA RECH SCIENT - CNRS -,,CNRS,CNRS full and abbreviated names,1
 CENTRE NAT DE LA RECH SCIENT (CNRS),,CNRS,CNRS full and abbreviated names,1
 Continental Automotive GmbH,,CONTINENTAL,Continental entities (French and German),20
@@ -82,7 +82,7 @@ CONTINENTAL AUTOMOTIVE FRANCE,,CONTINENTAL,Continental entities (French and Germ
 CONTINENTAL AUTOMOTIVE TECHNOLOGIES GmbH,,CONTINENTAL,Continental entities (French and German),9
 CONTINENTAL AUTONOMOUS MOBILITY GERMANY GmbH,,CONTINENTAL,Continental entities (French and German),9
 CONTINENTAL AUTONOMOUS MOBILITY GERMANY,,CONTINENTAL,Continental entities (French and German),1
-DASSAULT SYSTEMES,,DASSAULT SYSTEMES,Dassault Systemes (kept apart from Dassault Aviation),75
+DASSAULT SYSTEMES,,DASSAULT SYSTEMES,Dassault Systemes (kept apart from Dassault Aviation),76
 Dassault Systèmes,,DASSAULT SYSTEMES,Dassault Systemes (kept apart from Dassault Aviation),3
 DECATHLON,,DECATHLON,Decathlon,2
 DECATHLON SA,,DECATHLON,Decathlon,1
@@ -92,7 +92,7 @@ ECOLE POLYTECHNIQUE FED LAUSANNE EPFL,,ECOLE POLYTECHNIQUE,Ecole polytechnique,2
 ELECTRICITE DE FRANCE,,EDF,EDF,30
 Electricité de France,,EDF,EDF,1
 ESSILOR INT,,ESSILORLUXOTTICA,Essilor entities,37
-Essilor International,,ESSILORLUXOTTICA,Essilor entities,4
+ESSILOR INTERNATIONAL,,ESSILORLUXOTTICA,Essilor entities,4
 ESSILOR INTERNATIONAL (COMPAGNIE GENERALE D'OPTIQUE),,ESSILORLUXOTTICA,Essilor entities,2
 FONDATION B-COM,,FONDATION B-COM,b<>com,18
 FOND B COM,,FONDATION B-COM,b<>com,17
@@ -110,9 +110,9 @@ GRAI MATTER LABS,,GRAI MATTER LABS,GrAI Matter Labs (incl. misspelling GRAL),2
 ROUSSY INST GUSTAVE,,GUSTAVE ROUSSY,Gustave Roussy,10
 INSTITUT GUSTAVE ROUSSY,,GUSTAVE ROUSSY,Gustave Roussy,1
 INST DE CANCEROLOGIE GUSTAVE ROUSSY,,GUSTAVE ROUSSY,Gustave Roussy,1
-IDEMIA IDENTITY & SECURITY FRANCE,,IDEMIA,Idemia entities,164
+IDEMIA IDENTITY & SECURITY FRANCE,,IDEMIA,Idemia entities,169
 IDEMIA PUBLIC SECURITY FRANCE,,IDEMIA,Idemia entities,37
-IDEMIA France,,IDEMIA,Idemia entities,12
+IDEMIA France,,IDEMIA,Idemia entities,13
 IDEMIA IDENTITY & SECURITY,,IDEMIA,Idemia entities,3
 IDEMIA IDENTITY SECURITY FRANCE,,IDEMIA,Idemia entities,3
 IDEMIA Road Safety France,,IDEMIA,Idemia entities,2
@@ -141,11 +141,11 @@ INSERM (Institut National de la Santé et de la Recherche Médicale),,INSERM,Ins
 INSERM - INSTITUT NATIONAL DE LA SANTE ET DE LA RECHERCHE MEDICALE -,,INSERM,Inserm full and abbreviated names,1
 INSERM,,INSERM,Inserm full and abbreviated names,1
 INSTITUT NATIONAL DE LA SANTE ET DE LA RECHERCHE MEDICALE-INSERM,,INSERM,Inserm full and abbreviated names,1
-INSERM (INSTITUT NATIONAL DE LA SANTÉ ET DE LA RECH MÉDICALE),,INSERM,Inserm full and abbreviated names,1
-INSTITUT NATIONAL DE LA SANTE ET DE LA RECHERCHE MEDICALE - INSERM,,INSERM,Inserm full and abbreviated names,1
+INSERM - INSTITUT NATIONAL DE LA SANTE ET DE LA RECHERCHE MEDICALE,,INSERM,Inserm full and abbreviated names,1
 Institut National de la Santé et de laRecherche Médicale (INSERM),,INSERM,Inserm full and abbreviated names,1
 INSERM (Institut National de la Santéet de la Recherche Médicale),,INSERM,Inserm full and abbreviated names,1
-INSERM - INSTITUT NATIONAL DE LA SANTE ET DE LA RECHERCHE MEDICALE,,INSERM,Inserm full and abbreviated names,1
+INSERM (INSTITUT NATIONAL DE LA SANTÉ ET DE LA RECH MÉDICALE),,INSERM,Inserm full and abbreviated names,1
+INSTITUT NATIONAL DE LA SANTE ET DE LA RECHERCHE MEDICALE - INSERM,,INSERM,Inserm full and abbreviated names,1
 INSTITUT NATIONAL DE LA SANTE ET DE LA RECH MEDICALE I N S E R M,,INSERM,Inserm full and abbreviated names,1
 INSTITUT NATIONAL DE LA SANTE DE LA RECH MEDICALE,,INSERM,Inserm full and abbreviated names,1
 INSERM - INST NAT DE LA SANTÉ ET DE LA RECH MÉDICALE -,,INSERM,Inserm full and abbreviated names,1
@@ -155,19 +155,19 @@ INSTITUT MINES TELECOM,,INSTITUT MINES-TELECOM,IMT,10
 INSTITUT MINES-TELECOM,,INSTITUT MINES-TELECOM,IMT,9
 INST MINES TELECOM IMT,,INSTITUT MINES-TELECOM,IMT,2
 Institut Mines-Télécom,,INSTITUT MINES-TELECOM,IMT,1
-INST POLYTECHNIQUE BORDEAUX,,INSTITUT POLYTECHNIQUE DE BORDEAUX,Bordeaux INP,6
+INST POLYTECHNIQUE BORDEAUX,,INSTITUT POLYTECHNIQUE DE BORDEAUX,Bordeaux INP,7
 INSTITUT POLYTECHNIQUE DE BORDEAUX,,INSTITUT POLYTECHNIQUE DE BORDEAUX,Bordeaux INP,4
 INTERDIGITAL CE PATENT HOLDINGS SAS,,INTERDIGITAL,InterDigital French entities (US-owned group),183
-InterDigital CE Patent Holdings,,INTERDIGITAL,InterDigital French entities (US-owned group),15
+INTERDIGITAL CE PATENT HOLDINGS,,INTERDIGITAL,InterDigital French entities (US-owned group),15
 INTERDIGITAL VC HOLDINGS FRANCE SAS,,INTERDIGITAL,InterDigital French entities (US-owned group),14
-"InterDigital CE Patent Holdings, SAS",,INTERDIGITAL,InterDigital French entities (US-owned group),3
+"InterDigital CE Patent Holdings, SAS",,INTERDIGITAL,InterDigital French entities (US-owned group),4
 INTERDIGITAL CE INTERMEDIATE SAS,,INTERDIGITAL,InterDigital French entities (US-owned group),2
 INTERDIGITAL MADISON PATENT HOLDINGS SAS,,INTERDIGITAL,InterDigital French entities (US-owned group),1
 "InterDigital CE Intermediate, SAS",,INTERDIGITAL,InterDigital French entities (US-owned group),1
 INTERDIGITAL CE PATENTS HOLDINGS,,INTERDIGITAL,InterDigital French entities (US-owned group),1
-OREAL,,L'OREAL,"L'Oreal, incl. INPI abbreviation OREAL",86
+OREAL,,L'OREAL,"L'Oreal, incl. INPI abbreviation OREAL",87
 L'OREAL,,L'OREAL,"L'Oreal, incl. INPI abbreviation OREAL",69
-LVMH RECHERCHE,,LVMH,LVMH and maisons,2
+LVMH RECHERCHE,,LVMH,LVMH and maisons (maisons list extended 2 Dec 2026),2
 COMPAGNIE GENERALE DES ETABLISSEMENTS MICHELIN,,MICHELIN,Michelin entities,17
 MICHELIN & CIE,,MICHELIN,Michelin entities,3
 ECOLE NAT SUPERIEURE DES MINES DE PARIS,,MINES PARIS - PSL,Mines Paris and Armines (Association pour la recherche et le developpement des methodes et processus industriels),17
@@ -179,16 +179,16 @@ Ecole Nationale Supérieure des Mines de Paris,,MINES PARIS - PSL,Mines Paris an
 Association pour la recherche et le développement des méthodes de processus industriels (ARMINES),,MINES PARIS - PSL,Mines Paris and Armines (Association pour la recherche et le developpement des methodes et processus industriels),2
 L'ASSOCIATION POUR LA RECHERCHE ET LE DEVELOPPEMENT DES METHODES ET PROCESSUS INDUSTRIELS,,MINES PARIS - PSL,Mines Paris and Armines (Association pour la recherche et le developpement des methodes et processus industriels),1
 Association pour la Recherche et le Développement des Méthodes et Processus Industriels-ARMINES,,MINES PARIS - PSL,Mines Paris and Armines (Association pour la recherche et le developpement des methodes et processus industriels),1
-ASSOCIATION POUR LA RECH ET LE DEVELOPPEMENT DE METHODES ET PROCESSUS INDUSTRIELS ARMINES,,MINES PARIS - PSL,Mines Paris and Armines (Association pour la recherche et le developpement des methodes et processus industriels),1
 ASSOCIATION POUR LA RECHERCHE ET LE DEVELOPPEMENT DES METHODES ET PROCESSUS INDUSTRIELS (ARMINES),,MINES PARIS - PSL,Mines Paris and Armines (Association pour la recherche et le developpement des methodes et processus industriels),1
+ASSOCIATION POUR LA RECH ET LE DEVELOPPEMENT DE METHODES ET PROCESSUS INDUSTRIELS ARMINES,,MINES PARIS - PSL,Mines Paris and Armines (Association pour la recherche et le developpement des methodes et processus industriels),1
 ASSOCIATION POUR LA RECH ET LE DEVELOPPPEMENT DE METHODES ET PROCESSUS INDUSTRIELS ARMINES,,MINES PARIS - PSL,Mines Paris and Armines (Association pour la recherche et le developpement des methodes et processus industriels),1
-"NISSAN MOTOR CO., LTD.",,NISSAN,Nissan (foreign),22
+"Nissan Motor Co., Ltd.",,NISSAN,Nissan (foreign),22
 NISSAN MOTOR,,NISSAN,Nissan (foreign),14
 NISSAN MOTOR CO. LTD,,NISSAN,Nissan (foreign),1
 NISSAN MOTOR CO. LIMITED,,NISSAN,Nissan (foreign),1
-NISSAN MOTOR MFG UK LIMITED,,NISSAN,Nissan (foreign),1
 "Nissan North America, Inc.",,NISSAN,Nissan (foreign),1
-ORANGE,,ORANGE,"Orange, ex-France Telecom",380
+NISSAN MOTOR MFG UK LIMITED,,NISSAN,Nissan (foreign),1
+ORANGE,,ORANGE,"Orange, ex-France Telecom",381
 ORANGE SA,,ORANGE,"Orange, ex-France Telecom",1
 PIERRE FABRE DERMO-COSMETIQUE,,PIERRE FABRE,Pierre Fabre entities,1
 AMPERE SAS,,RENAULT GROUP,Renault entities; Ampere is Renault Group EV unit,67
@@ -215,7 +215,7 @@ SAFRAN ADDITIVE MANUFACTURING CAMPUS,,SAFRAN,Safran subsidiaries; Morpho and Saf
 SAFRAN AEROSYSTEMS,,SAFRAN,Safran subsidiaries; Morpho and Safran Identity & Security filed while owned by Safran (sold to Idemia 2017),1
 SAGEMCOM BROADBAND SAS,,SAGEMCOM,Sagemcom entities,23
 SAGEMCOM ENERGY & TELECOM SAS,,SAGEMCOM,Sagemcom entities,3
-SAINT GOBAIN,,SAINT-GOBAIN,Saint-Gobain entities,18
+SAINT GOBAIN,,SAINT-GOBAIN,Saint-Gobain entities,19
 SAINT GOBAIN ABRASIVES INC,,SAINT-GOBAIN,Saint-Gobain entities,4
 SAINT GOBAIN ABRASIFS SA,,SAINT-GOBAIN,Saint-Gobain entities,4
 SAINT GOBAIN PLACO,,SAINT-GOBAIN,Saint-Gobain entities,3
@@ -223,13 +223,14 @@ SAINT GOBAIN SEKURIT FRANCE,,SAINT-GOBAIN,Saint-Gobain entities,2
 SAINT-GOBAIN CENTRE DE RECHERCHES ET D'ETUDES EUROPEEN,,SAINT-GOBAIN,Saint-Gobain entities,1
 Saint-Gobain Sekurit France,,SAINT-GOBAIN,Saint-Gobain entities,1
 SANOFI SA,,SANOFI,Sanofi entities,73
-Sanofi,,SANOFI,Sanofi entities,5
+SANOFI,,SANOFI,Sanofi entities,5
+VITESCO TECHNOLOGIES,,SCHAEFFLER,"Schaeffler entities, incl. Vitesco Technologies, merged into Schaeffler in October 2024 (added 2 Dec 2026)",8
 SERVICES PETROLIERS SCHLUMBERGER,,SCHLUMBERGER (SLB),Schlumberger/SLB entities; Services Petroliers Schlumberger is its French arm,448
 GEOQUEST SYSTEMS BV,,SCHLUMBERGER (SLB),Schlumberger/SLB entities; Services Petroliers Schlumberger is its French arm,329
 SCHLUMBERGER TECHNOLOGY CORP,,SCHLUMBERGER (SLB),Schlumberger/SLB entities; Services Petroliers Schlumberger is its French arm,300
 SCHLUMBERGER CA LTD,,SCHLUMBERGER (SLB),Schlumberger/SLB entities; Services Petroliers Schlumberger is its French arm,300
 SCHLUMBERGER TECHNOLOGY BV,,SCHLUMBERGER (SLB),Schlumberger/SLB entities; Services Petroliers Schlumberger is its French arm,116
-Services Pétroliers Schlumberger,,SCHLUMBERGER (SLB),Schlumberger/SLB entities; Services Petroliers Schlumberger is its French arm,50
+Services Pétroliers Schlumberger,,SCHLUMBERGER (SLB),Schlumberger/SLB entities; Services Petroliers Schlumberger is its French arm,51
 GEOQUEST SYSTEMS B.V.,,SCHLUMBERGER (SLB),Schlumberger/SLB entities; Services Petroliers Schlumberger is its French arm,1
 SCHLUMBERGER TECHNOLOGY B.V.,,SCHLUMBERGER (SLB),Schlumberger/SLB entities; Services Petroliers Schlumberger is its French arm,1
 SEB SA,,SEB,Groupe SEB,1
@@ -276,29 +277,30 @@ SUEZ,,SUEZ,Suez entities,1
 SUEZ RV FRANCE,,SUEZ,Suez entities,1
 THALES,,THALES,Thales subsidiaries; Gemalto acquired by Thales 2019 (now Thales DIS),207
 THALES SA,,THALES,Thales subsidiaries; Gemalto acquired by Thales 2019 (now Thales DIS),173
-THALES DIS France SAS,,THALES,Thales subsidiaries; Gemalto acquired by Thales 2019 (now Thales DIS),110
-THALES DIS FRANCE SA,,THALES,Thales subsidiaries; Gemalto acquired by Thales 2019 (now Thales DIS),12
+THALES DIS France SAS,,THALES,Thales subsidiaries; Gemalto acquired by Thales 2019 (now Thales DIS),111
+THALES DIS FRANCE SA,,THALES,Thales subsidiaries; Gemalto acquired by Thales 2019 (now Thales DIS),13
 GEMALTO SA,,THALES,Thales subsidiaries; Gemalto acquired by Thales 2019 (now Thales DIS),10
 THALES DIS CPL CANADA INC,,THALES,Thales subsidiaries; Gemalto acquired by Thales 2019 (now Thales DIS),3
 "Thales (China) Enterprises Management Co., Ltd",,THALES,Thales subsidiaries; Gemalto acquired by Thales 2019 (now Thales DIS),2
 "Thales Avionics, Inc",,THALES,Thales subsidiaries; Gemalto acquired by Thales 2019 (now Thales DIS),1
 THALES RAYTHEON SYSTEMS COMPANY SAS,,THALES,Thales subsidiaries; Gemalto acquired by Thales 2019 (now Thales DIS),1
 THALES TRANSPORT & SECURITY (HONG-KONG) LIMITED,,THALES,Thales subsidiaries; Gemalto acquired by Thales 2019 (now Thales DIS),1
-THALES SOLUTIONS ASIA PTE LTD,,THALES,Thales subsidiaries; Gemalto acquired by Thales 2019 (now Thales DIS),1
 THALES DIS CANADA INC,,THALES,Thales subsidiaries; Gemalto acquired by Thales 2019 (now Thales DIS),1
 THALES DIS CPL USA INC,,THALES,Thales subsidiaries; Gemalto acquired by Thales 2019 (now Thales DIS),1
+THALES SOLUTIONS ASIA PTE LTD,,THALES,Thales subsidiaries; Gemalto acquired by Thales 2019 (now Thales DIS),1
 THALES CHINA ENTERPRISES MAN CO LTD,,THALES,Thales subsidiaries; Gemalto acquired by Thales 2019 (now Thales DIS),1
-TotalEnergies OneTech,,TOTALENERGIES,"TotalEnergies, ex-Total",34
-TOTAL SE,,TOTALENERGIES,"TotalEnergies, ex-Total",3
-TOTALENERGIES SE,,TOTALENERGIES,"TotalEnergies, ex-Total",3
-TOTAL SA,,TOTALENERGIES,"TotalEnergies, ex-Total",2
-TOTALENERGIES ONE TECH,,TOTALENERGIES,"TotalEnergies, ex-Total",1
+TotalEnergies OneTech,,TOTALENERGIES,"TotalEnergies, ex-Total, incl. subsidiaries Saft and Hutchinson (added 2 Dec 2026)",34
+TOTAL SE,,TOTALENERGIES,"TotalEnergies, ex-Total, incl. subsidiaries Saft and Hutchinson (added 2 Dec 2026)",3
+TotalEnergies SE,,TOTALENERGIES,"TotalEnergies, ex-Total, incl. subsidiaries Saft and Hutchinson (added 2 Dec 2026)",3
+TOTAL SA,,TOTALENERGIES,"TotalEnergies, ex-Total, incl. subsidiaries Saft and Hutchinson (added 2 Dec 2026)",2
+HUTCHINSON,,TOTALENERGIES,"TotalEnergies, ex-Total, incl. subsidiaries Saft and Hutchinson (added 2 Dec 2026)",1
+TOTALENERGIES ONE TECH,,TOTALENERGIES,"TotalEnergies, ex-Total, incl. subsidiaries Saft and Hutchinson (added 2 Dec 2026)",1
 TOYOTA MOTOR CO LTD,,TOYOTA,Toyota (foreign),8
 TOYOTA JIDOSHA KABUSHIKI KAISHA,,TOYOTA,Toyota (foreign),3
 Toyota Material Handling Manufacturing Italy S.p.A.,,TOYOTA,Toyota (foreign),1
 UNIV CLAUDE BERNARD LYON,,UNIVERSITE CLAUDE BERNARD LYON 1,UCBL,12
 UNIVERSITE CLAUDE BERNARD LYON 1,,UNIVERSITE CLAUDE BERNARD LYON 1,UCBL,7
-UNIV BORDEAUX,,UNIVERSITE DE BORDEAUX,University of Bordeaux,14
+UNIV BORDEAUX,,UNIVERSITE DE BORDEAUX,University of Bordeaux,15
 UNIVERSITE DE BORDEAUX,,UNIVERSITE DE BORDEAUX,University of Bordeaux,7
 UNIVERSITÉ DE BORDEAUX,,UNIVERSITE DE BORDEAUX,University of Bordeaux,1
 UNIV LILLE,,UNIVERSITE DE LILLE,Univ Lille,12
@@ -335,7 +337,7 @@ UNIV TOULOUSE III – PAUL SABATIER,,UNIVERSITE TOULOUSE III,Univ Toulouse 3 Pau
 Université Toulouse III- Paul Sabatier,,UNIVERSITE TOULOUSE III,Univ Toulouse 3 Paul Sabatier,1
 Université Toulouse III – Paul Sabatier,,UNIVERSITE TOULOUSE III,Univ Toulouse 3 Paul Sabatier,1
 VALEO VISION,,VALEO,Valeo subsidiaries,76
-VALEO COMFORT & DRIVING ASSISTANCE,,VALEO,Valeo subsidiaries,35
+VALEO COMFORT & DRIVING ASSISTANCE,,VALEO,Valeo subsidiaries,37
 Valeo Comfort and Driving Assistance,,VALEO,Valeo subsidiaries,31
 VALEO SYSTEMES THERMIQUES,,VALEO,Valeo subsidiaries,16
 VALEO SCHALTER UND SENSOREN GMBH,,VALEO,Valeo subsidiaries,4

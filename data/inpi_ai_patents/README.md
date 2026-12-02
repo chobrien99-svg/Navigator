@@ -81,3 +81,10 @@ The search results do not include SIREN, and fetching it per record would cost o
 - **French/foreign for co-applicants is decided from names**, not registry data.
 - **Navigator matching is by exact normalised name.** Companies whose Navigator name differs (e.g. "DentalMonitoring") were found only where checked by hand. Small applicants marked "no" may still be in Navigator under another spelling.
 - **Grouping follows the applicant name at filing.** For example, Morpho and Safran Identity & Security filings stay with Safran, not Idemia.
+
+## Rerun of 2 December 2026
+- **Paging fault.** The paged API download of all FR applications for 2023–2025 (`raw/FR/all_{year}`) returned the right number of rows but repeated about 15% of records and dropped as many (2023: 13,362 rows, 11,135 unique). The AI sets were complete for FR (`wide_2016_2025`) but short by 31 records for EP and 7 for FR with a French applicant. `scripts/extract_sliced.py` re-downloaded these sets in date slices that each fit on one page (`raw/FR/all_sliced`, `raw/FR/wide_depaFR_sliced`, `raw/EP/wide_depaFR_sliced`); all now match INPI's counts with no duplicates. `parse.py`, `analyze.py` and `palmares_check.py` read the sliced sets.
+- **Subsidiaries** added to `groups.py`: Coatex and Bostik (Arkema), Saft and Hutchinson (TotalEnergies), Vitesco (Schaeffler), more LVMH maisons.
+- **Group AI counts** in `palmares_2025_ai.csv` now include all of a group's entities, French or foreign, on the same basis as its total and INPI's ranking. The French-applicant-only count had missed STMicroelectronics (17), Continental (6), Schaeffler/Vitesco (6) and Bosch (2). Groups with no core AI application 2023–2025: 16 of 50 (was 20). Top-50 AI share 2.9% against 2.2% for all INPI filings on the same basis.
+- **Ranking check** (`palmares_check_2023_2024.csv`): coverage 95% (2023) and 93% (2024), was 90% and 91% with the faulty download.
+- Unchanged: 2024 AI share 2.66% (309 of 11,616), the 2016–2025 trend within ±3 per year, and the top filers.

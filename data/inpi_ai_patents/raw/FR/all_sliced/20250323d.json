@@ -1,0 +1,1 @@
+{"metadata": {"query": "q=([DEPD=20250323])+ET+([COL=FR])&qt=inpi&hl=false&fl=score,ukey,document_key,PUBN,NAT,TIT,PUBD,PUBD_FOR_RANGE,DEPN,DEPD,DEPD_FOR_RANGE,IPCR,INVNM,INVNE,DENM,DENE&q.op=AND&start=0&rows=1000", "count": 0, "groupCount": 0, "position": 0, "size": 1000}, "results": [], "facets": []}

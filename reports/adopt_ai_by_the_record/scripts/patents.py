@@ -15,7 +15,7 @@ NICE = {"STELLANTIS": "Stellantis", "ORANGE": "Orange", "CEA": "CEA", "THALES": 
         "VALEO": "Valeo", "SCHLUMBERGER (SLB)": "Schlumberger (SLB)", "INTERDIGITAL": "InterDigital (French arms)"}
 P50 = [('ORANGE', 'Orange'), ('IDEMIA', 'Idemia'), ('UNIVERSITE PARIS-SACLAY', 'Université Paris-Saclay'),
        ('THALES', 'Thales'), ('SNCF', 'SNCF'), ('EDF', 'EDF'), ('CNRS', 'CNRS'), ('CEA', 'CEA'),
-       ('STELLANTIS', 'Stellantis'), ('RENAULT GROUP', 'Renault Group'), ("L'OREAL", "L'Oréal"), ('SAFRAN', 'Safran')]
+       ('STELLANTIS', 'Stellantis'), ('RENAULT GROUP', 'Renault Group'), ("L'OREAL", "L'Oréal"), ('SAFRAN', 'Safran'), ('STMICROELECTRONICS', 'STMicroelectronics')]
 # Legacy start-up rows (wide definition). Not displayed: the page's SU table is defined in template.html.
 LEGACY_SU = [["MyScript", 65, 27, "Handwriting and digital-ink recognition"], ["GrAI Matter Labs", 48, 9, "Event-based, neuromorphic neural-network processing"], ["Dental Monitoring", 34, 6, "Analysis of dental images, models of the dental arch"], ["Mipsology", 32, 0, "Accelerating neural-network computation"], ["Pasqal", 26, 24, "Graph computation and quantum-processor configuration"], ["Isorg", 25, 9, "Image sensors and fingerprint capture"], ["ID4US", 22, 22, "Ultrasound biometric capture devices"], ["Diabeloop", 19, 9, "Insulin-dose recommendations, deep reinforcement learning"], ["Anotherbrain", 18, 6, "Anomaly detection and feature extraction"], ["Prophesee", 15, 5, "Event-based vision sensors"], ["Volta Medical", 15, 11, "Detecting heart-rhythm disorders from cardiac signals"]]
 
@@ -34,4 +34,5 @@ def patents_data(pat_dir=PAT):
     p = {r['parent_group']: r for r in csv.DictReader(open(os.path.join(pat_dir, 'palmares_2025_ai.csv')))}
     p50 = [[n, int(p[k]['ai_core_2023_2025']), int(p[k]['ai_wide_2023_2025']), int(p[k]['fr_published_2023_2025']),
             float(p[k]['ai_core_share_pct']), float(p[k]['ai_wide_share_pct'])] for k, n in P50]
+    p50.sort(key=lambda r: -r[4])  # highest AI share first
     return {"years": years, "fr": top('FR'), "all": top('FR+EP+WO filings'), "p50": p50, "su": LEGACY_SU}
