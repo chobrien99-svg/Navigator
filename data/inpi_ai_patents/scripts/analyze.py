@@ -82,9 +82,14 @@ wcsv('top_applicants.csv', tops)
 
 # ---- palmares_2025_ai.csv: totals from every FR application filed 2023-2025, same grouping rules
 tot = collections.defaultdict(lambda: collections.Counter())
+seen_all = set()
 for y in (2023, 2024, 2025):
-    for f in sorted(glob.glob(f'{OUT}/raw/FR/all_{y}/*.json')):
+    # date-sliced re-download of 2 Dec 2026; the paged all_{y} download repeated ~15% of records
+    for f in sorted(glob.glob(f'{OUT}/raw/FR/all_sliced/{y}*.json')):
         for r in json.load(open(f))['results']:
+            if r['documentId'] in seen_all:
+                continue
+            seen_all.add(r['documentId'])
             F = fields(r)
             ps = {parent_of(clean(n))[0] for n in F.get('DENM', [])}
             for p in ps:

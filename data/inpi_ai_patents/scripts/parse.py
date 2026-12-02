@@ -43,10 +43,12 @@ def load(col, slug):
 
 
 def main():
-    depa_fr = {r['documentId'] for r in load('FR', 'wide_2016_2025_depaFR')}
+    # The paged downloads of 29 Nov repeated some records and dropped others; the year-sliced
+    # re-downloads of 2 Dec 2026 (scripts/extract_sliced.py) fit in one page each and replace them.
+    depa_fr = {r['documentId'] for r in load('FR', 'wide_depaFR_sliced')}
     apps, appl = [], []
     for col in ('FR', 'EP', 'WO'):
-        slug = 'wide_2016_2025' if col == 'FR' else 'wide_2016_2025_depaFR'
+        slug = {'FR': 'wide_2016_2025', 'EP': 'wide_depaFR_sliced', 'WO': 'wide_2016_2025_depaFR'}[col]
         seen = set()
         for r in load(col, slug):
             F = fields(r)
