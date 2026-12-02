@@ -131,3 +131,35 @@ Verdict: the report's section 7 wording is accurate. FTJ's 10 July 2026 story ("
 in contracts have now been signed between startups and public and private organizations") overstates
 it: these are purchase commitments by 23 large companies, with no public bodies and no signed
 contracts reported. Consider a correction.
+
+### The Médiateur's report: read (2 December 2026)
+
+*Rapport de l'Observatoire des relations entre start-ups et grands comptes 2025*, Médiateur des
+entreprises (PDF supplied by Chris, 80 pages).
+
+- **Method (p. 14).** "En l'absence de données officielles", a list of start-up SIRENs from Bpifrance,
+  Mission French Tech, France Digitale, Numeum, France DeepTech, France FinTech… (about 20,000
+  start-ups, p. 70) was matched against the supplier files of public and private buyers who
+  volunteered. Public data came from the Observatoire économique de la commande publique (OECP);
+  private data from 39 large groups. The start-up list was filtered more strictly than in the first
+  edition, so private figures are comparable only as a trend.
+- **Public purchases (p. 16).** €1,745,855,736 in 2022 → €2,328,799,190 in 2023 (+33.4%), 1% → 1.43%
+  of public purchases; €1,477,100,489 in 2021. OECP supplied 2023 data only, so there is no 2024
+  public total. Ministries (DAE): €332.6m (2023) → €498.2m (2024), 1.38% → 2.01%, 1,300 start-ups
+  under contract in 2024. UGAP: €179m → €241m. RESAH: €388,462 → €432,813.
+- **Private purchases (p. 17).** 39 large groups: €2.33bn (2023) → €2.41bn (2024), +3.6%,
+  1.92% → 1.99% of their purchases.
+- **The 91% (p. 6 and p. 25).** The summary says "91 % des contrats passés par le public sont d'un
+  montant inférieur à 100 000 €". The source is the survey of public buyers, question "Dans quelle
+  tranche se situe le montant de vos contrats attribués à des start-ups ?": 56% €0–5,000, 9%
+  €5,001–10,000, 6% €10,001–25,000, 3% €25,001–50,000, 17% €50,001–100,000 (total 91%), then 3%, 1%
+  and 5% above €100,000. So it is a share of **survey respondents** (public bodies), not a count of
+  contracts; the number of respondents is not given. Private groups answered the opposite: 75% buy
+  more than €300,000 a year from start-ups.
+
+Changes made to the page on 2 December 2026: the section 7 baseline now cites €1.75bn (2022) and
+€2.33bn (2023, 1.43%); the caveat describes the 91% as a survey result (and the 56% under €5,000);
+the source note cites both observatory editions; the checklist no longer lists the 91%.
+FTJ's 13 February 2026 story repeats the report's summary wording ("Contracts under €100,000 …
+accounted for a remarkable 91% of all public deals with startups"); it is a survey share, worth a
+clarification.
