@@ -120,6 +120,17 @@ nav.toc a:hover{color:var(--ink-fg)!important;background:rgba(255,255,255,.06)!i
 .pdf-btn{justify-self:start;display:inline-flex;align-items:center;gap:6px;font-family:var(--display);font-weight:600;font-size:15px;text-decoration:none;padding:10px 16px;border-radius:4px;background:#2E6BFF;color:#fff}
 .pdf-btn:hover{background:#255ce0}
 .pdf-btn:focus-visible{outline:2px solid #6EA0FF;outline-offset:2px}
+/* Editorial (web): opening shown, rest expands */
+.edito-web{display:grid;gap:12px;background:var(--panel);border:1px solid var(--rule);border-top:3px solid var(--accent);padding:28px clamp(18px,4vw,44px);scroll-margin-top:56px}
+.edito-web .kicker{color:var(--accent)}
+.edito-web .byline{font-family:var(--mono);font-size:12px;color:var(--muted);letter-spacing:.04em}
+.edito-web .standfirst{font-family:var(--display);font-weight:500;font-size:clamp(19px,2.4vw,23px);line-height:1.3;max-width:40ch}
+.edito-text{display:grid;gap:14px;font-family:var(--serif);font-size:17.5px;line-height:1.7;max-width:66ch}
+.edito-text ul{margin:0;padding-left:1.2rem;display:grid;gap:8px}
+.edito-text>p:first-child::first-letter{font-family:var(--display);font-weight:700;float:left;font-size:3.3em;line-height:.85;padding:4px 8px 0 0;color:var(--accent)}
+.edito-web.collapsed .edito-text{max-height:15em;overflow:hidden;-webkit-mask-image:linear-gradient(#000 55%,transparent);mask-image:linear-gradient(#000 55%,transparent)}
+.edito-toggle{justify-self:start;font:600 14px var(--display);color:var(--accent);background:none;border:1px solid var(--accent);border-radius:4px;padding:8px 14px;cursor:pointer}
+.edito-toggle:hover{background:var(--accent-soft)}
 </style>
 </head>
 <body>
@@ -137,7 +148,7 @@ nav.toc a:hover{color:var(--ink-fg)!important;background:rgba(255,255,255,.06)!i
 </header>
 
 <nav class="toc" aria-label="Sections">
-  <a href="#stage">On stage</a><a href="#gap">Adoption gap</a><a href="#bargaining">Bargaining table</a><a href="#ties">Corporate ties</a><a href="#lab">In the lab</a><a href="#patents">Patents</a><a href="#state">State as buyer</a><a href="#y2027">2027</a><a href="#method">Method</a>
+  <a href="#edito">Editorial</a><a href="#stage">On stage</a><a href="#gap">Adoption gap</a><a href="#bargaining">Bargaining table</a><a href="#ties">Corporate ties</a><a href="#lab">In the lab</a><a href="#patents">Patents</a><a href="#state">State as buyer</a><a href="#y2027">2027</a><a href="#method">Method</a>
 </nav>
 
 <section id="keyfacts">
@@ -150,6 +161,8 @@ nav.toc a:hover{color:var(--ink-fg)!important;background:rgba(255,255,255,.06)!i
     <div class="fact"><b>0.33%</b><span>of published public contracts went to venture-backed start-ups in 2025, up from 0.27% in 2022</span></div>
   </div>
 </section>
+
+{{EDITO}}
 
 <section id="stage">
   <div class="sec-head"><div class="kicker">1 · On stage</div><h2>What the industry is talking about at Adopt AI</h2></div>
@@ -457,6 +470,29 @@ cols('c-su',D.su.years.map(r=>({label:r.label,value:r.value,tip:`<b>${r.label}</
   if (window.ResizeObserver) new ResizeObserver(send).observe(document.body);
   document.addEventListener('toggle', send, true);
   setTimeout(send, 1500);
+})();
+
+// Editorial: expand / collapse
+(function(){
+  var ed=document.getElementById('edito'), b=ed&&ed.querySelector('.edito-toggle'); if(!b) return;
+  b.addEventListener('click',function(){
+    var open=ed.classList.toggle('collapsed')===false;
+    b.setAttribute('aria-expanded',open); b.textContent=open?'Show less':'Continue reading the editorial';
+    if(!open) ed.scrollIntoView({block:'start'});
+  });
+  // a link to #edito opens it
+  document.querySelectorAll('a[href="#edito"]').forEach(function(a){a.addEventListener('click',function(){ if(ed.classList.contains('collapsed')) b.click(); });});
+})();
+// When embedded at full height in an iframe (e.g. a Ghost post), the iframe cannot scroll itself:
+// in-page links ask the parent page to scroll to the target instead.
+(function(){
+  if (window.parent === window) return;
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a[href^="#"]'); if (!a) return;
+    var t = document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1))); if (!t) return;
+    e.preventDefault();
+    setTimeout(function(){ window.parent.postMessage({ftjScrollTo: Math.round(t.getBoundingClientRect().top + window.scrollY)}, '*'); }, 30);
+  });
 })();
 </script>
 </body>

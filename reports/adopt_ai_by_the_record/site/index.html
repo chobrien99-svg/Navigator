@@ -120,6 +120,17 @@ nav.toc a:hover{color:var(--ink-fg)!important;background:rgba(255,255,255,.06)!i
 .pdf-btn{justify-self:start;display:inline-flex;align-items:center;gap:6px;font-family:var(--display);font-weight:600;font-size:15px;text-decoration:none;padding:10px 16px;border-radius:4px;background:#2E6BFF;color:#fff}
 .pdf-btn:hover{background:#255ce0}
 .pdf-btn:focus-visible{outline:2px solid #6EA0FF;outline-offset:2px}
+/* Editorial (web): opening shown, rest expands */
+.edito-web{display:grid;gap:12px;background:var(--panel);border:1px solid var(--rule);border-top:3px solid var(--accent);padding:28px clamp(18px,4vw,44px);scroll-margin-top:56px}
+.edito-web .kicker{color:var(--accent)}
+.edito-web .byline{font-family:var(--mono);font-size:12px;color:var(--muted);letter-spacing:.04em}
+.edito-web .standfirst{font-family:var(--display);font-weight:500;font-size:clamp(19px,2.4vw,23px);line-height:1.3;max-width:40ch}
+.edito-text{display:grid;gap:14px;font-family:var(--serif);font-size:17.5px;line-height:1.7;max-width:66ch}
+.edito-text ul{margin:0;padding-left:1.2rem;display:grid;gap:8px}
+.edito-text>p:first-child::first-letter{font-family:var(--display);font-weight:700;float:left;font-size:3.3em;line-height:.85;padding:4px 8px 0 0;color:var(--accent)}
+.edito-web.collapsed .edito-text{max-height:15em;overflow:hidden;-webkit-mask-image:linear-gradient(#000 55%,transparent);mask-image:linear-gradient(#000 55%,transparent)}
+.edito-toggle{justify-self:start;font:600 14px var(--display);color:var(--accent);background:none;border:1px solid var(--accent);border-radius:4px;padding:8px 14px;cursor:pointer}
+.edito-toggle:hover{background:var(--accent-soft)}
 </style>
 </head>
 <body>
@@ -137,7 +148,7 @@ nav.toc a:hover{color:var(--ink-fg)!important;background:rgba(255,255,255,.06)!i
 </header>
 
 <nav class="toc" aria-label="Sections">
-  <a href="#stage">On stage</a><a href="#gap">Adoption gap</a><a href="#bargaining">Bargaining table</a><a href="#ties">Corporate ties</a><a href="#lab">In the lab</a><a href="#patents">Patents</a><a href="#state">State as buyer</a><a href="#y2027">2027</a><a href="#method">Method</a>
+  <a href="#edito">Editorial</a><a href="#stage">On stage</a><a href="#gap">Adoption gap</a><a href="#bargaining">Bargaining table</a><a href="#ties">Corporate ties</a><a href="#lab">In the lab</a><a href="#patents">Patents</a><a href="#state">State as buyer</a><a href="#y2027">2027</a><a href="#method">Method</a>
 </nav>
 
 <section id="keyfacts">
@@ -149,6 +160,36 @@ nav.toc a:hover{color:var(--ink-fg)!important;background:rgba(255,255,255,.06)!i
     <div class="fact"><b>2.7%</b><span>of French patent filing at INPI was AI in 2024. At Stellantis, the biggest AI filer, it was 3.7% in 2023 to 2025</span></div>
     <div class="fact"><b>0.33%</b><span>of published public contracts went to venture-backed start-ups in 2025, up from 0.27% in 2022</span></div>
   </div>
+</section>
+
+<section class="edito-web collapsed" id="edito">
+  <div class="kicker">Editorial</div>
+  <h2>The corporate question</h2>
+  <p class="byline">By Chris O'Brien, Founder and Editor, French Tech Journal</p>
+  <p class="standfirst">France’s corporates say they love startups. But their inaction speaks louder than words.</p>
+  <div class="edito-text">
+  <p>For more than a decade, the nation has undertaken a wide range of schemes to catalyze a startup ecosystem that was once a second-tier hub in Europe. Boatloads of cash came from the government and the state innovation bank Bpifrance. Multiple cycles of ambitious government programs targeted a wide range of sectors, including artificial intelligence, to expand research, training, and infrastructure.</p>
+  <p>Throughout these efforts, bringing corporates into the game has been a persistent pillar of any strategy. Three rounds of the Tibi initiative have steered insurers' and institutions' money into late-stage funds. In June 2023, the government launched "Je choisis la French Tech" to double public and private purchases from start-ups by 2027. A survey of 410 large companies, cited when the programme was launched, found that only 6% had bought anything from one. Since late 2025, the government has also pressed large groups to acquire start-ups.</p>
+  <p>On paper, the numbers and progress appear promising. Twenty-three large groups have committed to more than €2 billion in purchases from start-ups. The government's own observatory, which measures spending, found that 39 large groups bought €2.41 billion from start-ups in 2024. That was 3.6% more than the year before and about 2% of their total spending. According to Eurostat, 58% of large French corporations report using AI in some fashion in 2025, matching Germany. Smaller firms are at 17%.</p>
+  <p>Yet, frustration remains. Founders, investors, and ministers complain that French corporates are slow to buy new technology and cautious about building it. Too often they treat start-ups as experiments when they could be suppliers. With AI, the complaint has grown louder because more is at stake and there is less time.</p>
+  <p>“We're failing miserably, right?” said Pascal Cagni, Chairman of the Board of Business France and founder of C4 Ventures. It’s harder to find bigger cheerleaders for France’s innovation and startup community. Yet even Cagni is extraordinarily blunt in his diagnosis. “We've got a bunch of leaders, political guys, who don't understand that the AI frontier is Europe's last chance to get back and stay in the race. I think we're getting there, but we need to accelerate. If Europe doesn't, we screw up for the next 10, 20, 30 years. So we have no other choice.”</p>
+  <p>Anne Bouverot, co-chair of France’s AI and Digital Council and the country’s special envoy for artificial intelligence, argues that European businesses and governments need to adopt AI faster. At stake, she says, is Europe’s ability to pay for the protections it offers workers and retirees.</p>
+  <p>“If we want to sustain our system in Europe, which is a system that is very protective of workers, of people who retire, etc., we need to have the money to do that,” she said. “We need to get the productivity gains thanks to AI that will enable us to do that.”</p>
+  <p>When Paul-François Fournier began his career at France Télécom, now Orange, in 1994, France’s largest companies set the pace of industrial research. “The large groups were always very powerful and at the center,” he told us this spring. After more than a decade leading innovation at Bpifrance, he sees a different picture. Between 2013 and 2021, he said, French startups nearly doubled their R&amp;D spending, accounting for almost all the growth, while large groups' spending stayed roughly flat.</p>
+  <p>That shift is the starting point for Fournier’s book, <b><i>Innovation2 – The New Innovation Factory Between Startups and Large Companies.</i></b> He argues that France’s largest companies could play a bigger role in startup research with money they already spend. The country’s 100 largest companies have combined R&amp;D budgets of €20 billion to €25 billion, he said. Directing €5 billion of that spending toward startups would be “a game changer.”</p>
+  <p>Bouverot’s call for faster AI adoption raises a broader question. Where is AI already showing up in France’s economy? A few signals that indicate the current state of play between startups, established companies, and public institutions:</p>
+  <ul>
+    <li>The share of French public AI research records listing a company affiliation peaked at 10.6% in 2022 and fell to 8.1% in 2025.</li>
+    <li>In the patent office, AI accounted for 2.7% of French patent filings in 2024.</li>
+    <li>In purchasing, venture-backed start-ups won 0.27% of published public contracts in 2022 and 0.33% in 2025.</li>
+    <li>When it comes to financing and investment, banks and insurers recur among AI start-up backers, and most industrial groups show up once or twice.</li>
+    <li>Meanwhile, AI is becoming a greater source of tension at the labor bargaining table. The number of collective agreements between companies and their employees that reference “artificial intelligence” doubled in 2024, and then doubled again in 2025.</li>
+  </ul>
+  <p>Corporations’ cautious approach has always cost the French economy. AI has raised those stakes. This week those companies gather at the Grand Palais for Adopt AI, with 328 sessions on how large organizations should put AI to work.</p>
+  <p>The raw material is abundant. France has the researchers and some of Europe's best-funded AI start-ups. Turning that into jobs and a home market depends on the country's banks, insurers, manufacturers, retailers, and utilities.</p>
+  <p>France’s corporations have spent the past decade saying they love start-ups. The AI era is the moment to prove it.</p>
+</div>
+  <button type="button" class="edito-toggle" aria-expanded="false" aria-controls="edito">Continue reading the editorial</button>
 </section>
 
 <section id="stage">
@@ -457,6 +498,29 @@ cols('c-su',D.su.years.map(r=>({label:r.label,value:r.value,tip:`<b>${r.label}</
   if (window.ResizeObserver) new ResizeObserver(send).observe(document.body);
   document.addEventListener('toggle', send, true);
   setTimeout(send, 1500);
+})();
+
+// Editorial: expand / collapse
+(function(){
+  var ed=document.getElementById('edito'), b=ed&&ed.querySelector('.edito-toggle'); if(!b) return;
+  b.addEventListener('click',function(){
+    var open=ed.classList.toggle('collapsed')===false;
+    b.setAttribute('aria-expanded',open); b.textContent=open?'Show less':'Continue reading the editorial';
+    if(!open) ed.scrollIntoView({block:'start'});
+  });
+  // a link to #edito opens it
+  document.querySelectorAll('a[href="#edito"]').forEach(function(a){a.addEventListener('click',function(){ if(ed.classList.contains('collapsed')) b.click(); });});
+})();
+// When embedded at full height in an iframe (e.g. a Ghost post), the iframe cannot scroll itself:
+// in-page links ask the parent page to scroll to the target instead.
+(function(){
+  if (window.parent === window) return;
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a[href^="#"]'); if (!a) return;
+    var t = document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1))); if (!t) return;
+    e.preventDefault();
+    setTimeout(function(){ window.parent.postMessage({ftjScrollTo: Math.round(t.getBoundingClientRect().top + window.scrollY)}, '*'); }, 30);
+  });
 })();
 </script>
 </body>
