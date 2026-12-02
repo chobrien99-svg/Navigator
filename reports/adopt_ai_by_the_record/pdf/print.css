@@ -8,7 +8,7 @@ nav.toc{display:none!important}
 /* every section starts on a new page; keep blocks whole where possible */
 .wrap>section,.wrap>footer,.wrap>.pdf-page{break-before:page}
 .wrap>section#keyfacts{break-before:avoid}
-.card,.panel,.fact,figure,tr,.draft,details>summary{break-inside:avoid}
+.card,.panel,.fact,figure,tr,.datanote,details>summary{break-inside:avoid}
 h2,h3,.sec-head{break-after:avoid}
 .intro,.lede{orphans:3;widows:3}
 /* tables fit the page instead of scrolling */
@@ -24,8 +24,8 @@ details>summary::before{display:none!important}
 .hero .kicker{color:var(--accent)!important}
 .hero .dek{color:var(--muted)!important}
 .hero .lede{color:var(--fg)!important}
-.hero .draft{background:var(--warm-soft)!important;border:0!important;border-left:4px solid var(--warm)!important;color:var(--fg)!important}
-.hero .draft b{color:var(--warm)!important}
+.hero .datanote{background:var(--accent-soft)!important;border:0!important;border-left:4px solid var(--accent)!important;color:var(--fg)!important}
+.hero .datanote b{color:var(--accent)!important}
 .hero::before{content:"Introduction";display:block;font-family:var(--display);font-weight:700;font-size:34px;letter-spacing:-.02em;margin-bottom:4px}
 /* contents: number, title, leader dots and page number share one baseline; subtitle on its own line */
 .pdf-toc h2{margin-bottom:18px}

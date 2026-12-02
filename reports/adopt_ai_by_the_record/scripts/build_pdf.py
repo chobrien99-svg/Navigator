@@ -45,6 +45,6 @@ await p.pdf({{path:'{cover}',printBackground:true,preferCSSPageSize:true}});awai
 w = PdfWriter()
 for f in (cover, body):
     for pg in PdfReader(f).pages: w.add_page(pg)
-w.add_metadata({'/Title': 'Adopt AI by the Record', '/Author': 'French Tech Journal'})
+w.add_metadata({'/Title': 'Adopt AI? The Gap Between Corporate France’s Words and Deeds', '/Author': 'French Tech Journal'})
 w.write(out)
 print('wrote', out, len(PdfReader(out).pages), 'pages; contents pages:', p2)

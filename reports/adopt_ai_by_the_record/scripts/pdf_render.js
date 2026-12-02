@@ -39,7 +39,7 @@ const pages = pagesJson && fs.existsSync(pagesJson) ? JSON.parse(fs.readFileSync
       document.getElementById(x.id).prepend(m);
     });
     const t = document.createElement('section'); t.className = 'pdf-toc pdf-page'; t.id = 'contents';
-    t.innerHTML = '<div class="kicker">Adopt AI by the Record</div><h2>Contents</h2><ol>' + parts.map((x, i) =>
+    t.innerHTML = '<div class="kicker">Adopt AI? The Gap Between Corporate France’s Words and Deeds</div><h2>Contents</h2><ol>' + parts.map((x, i) =>
       `<li><a href="#${x.id}"><span class="row"><span class="n">${x.n}</span><span class="t">${x.t}</span><span class="dots"></span><span class="p">${pages[i] ?? '00'}</span></span><span class="s">${x.s}</span></a></li>`).join('') + '</ol>';
     wrap.insertBefore(t, ed);
     t.style.breakBefore = 'avoid';
@@ -66,7 +66,7 @@ const pages = pagesJson && fs.existsSync(pagesJson) ? JSON.parse(fs.readFileSync
   console.log('tables', JSON.stringify(fit));
   await p.pdf({path: out, format: 'A4', printBackground: true, preferCSSPageSize: true, scale: 0.86,
     displayHeaderFooter: true, headerTemplate: '<span></span>',
-    footerTemplate: `<div style="width:100%;font:8px 'IBM Plex Mono',monospace;color:#5E6469;padding:0 15mm;display:flex;justify-content:space-between"><span>Adopt AI by the Record · French Tech Journal · Draft</span><span class="pageNumber"></span></div>`});
+    footerTemplate: `<div style="width:100%;font:8px 'IBM Plex Mono',monospace;color:#5E6469;padding:0 15mm;display:flex;justify-content:space-between"><span>Adopt AI? · French Tech Journal · December 2026</span><span class="pageNumber"></span></div>`});
   fs.writeFileSync(out + '.toc.json', JSON.stringify(toc));
   console.log('rendered', out, 'parts', toc.length, 'errors', errs.length);
   await b.close();
