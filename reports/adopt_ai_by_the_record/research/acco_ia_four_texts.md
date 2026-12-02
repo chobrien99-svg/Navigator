@@ -58,3 +58,5 @@ The title search returns 13 results; 4 are about AI (the rest are false matches:
 Bouvard's document says "Décembre 2025 – Version 1"; the page now uses the Légifrance signature date
 (9 Feb 2026) and notes "drafted Dec 2025". Signatories in the texts match Légifrance for Inetum and GSK
 (GSK's fourth union is the Syndicat Libre GSK). The checklist item on these four was removed.
+
+Decision (Chris, 2 December 2026): keep the sentence noting the two confidential clauses; removed from the checklist.
