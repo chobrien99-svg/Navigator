@@ -86,3 +86,15 @@ It is a separate group from Crédit Mutuel Alliance Fédérale and was apparentl
 4. Category B and C: add under their corporate sponsor (La Poste 2, Orano 2, EDF 2, MAIF 4, Malakoff Humanis 3)?
 5. Category D: report separately as "club funds backed by several corporates", not under any one group?
 6. Dastore and ISAI's corporate funds are invisible in the data: say so in "What this table does not show".
+
+## Decisions (Chris, 2 December 2026): yes to all six, applied to the page
+
+Final rows: BNP Paribas 25; Crédit Agricole 18 (incl. Amundi, Indosuez); Groupe BPCE 10 (incl. BRED);
+Crédit Mutuel Alliance Fédérale 8 (incl. CIC); Orange 6; CMA CGM 6; Nvidia 6; Samsung 5; Crédit Mutuel Arkéa 4
+(new row); insurers and mutuals 4 or fewer each (MAIF/Ternel 4, AG2R 3, MACSF 3, Malakoff Humanis incl. MH Innov' 3,
+CNP 2, Generali 2, Groupama 1); industrial and other groups 1 or 2 each (now incl. Publicis 1, La Poste Ventures 2,
+Orano 2, EDF 2; Dassault family vehicles dropped); club funds as a separate row (IRIS 10, Cathay Innovation 7,
+Aster 1, Mutuelles Impact 1). Correction: Aster is 1, not 8; "Asterion Ventures" is a different firm.
+Motier Ventures now 35 (was 34). Base now 1,066 rounds in 825 companies. Carrefour (Dastore), Capgemini and
+SNCF have no AI start-ups recorded under their own or their funds' names; the "What this table does not show"
+card now says so. CEA/Supernova excluded as a public body. Checklist item removed.
