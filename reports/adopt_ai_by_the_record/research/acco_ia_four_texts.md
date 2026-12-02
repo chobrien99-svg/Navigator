@@ -43,3 +43,18 @@ bill up to that amount, before tax) and €7,000 (€5,000 advance on damages pl
 court ruling). The page uses no content exclusive to the confidential clauses; only the sentence noting
 that they exist remains for counsel. "Drops its second suit" was changed to "withdraws its remaining
 court action", because the opening mentions two proceedings and the confidential clause names one case.
+
+## Légifrance records (search for "IA" in titles, 2 December 2026, relayed from the earlier session)
+
+The title search returns 13 results; 4 are about AI (the rest are false matches: SMI-IA, A2IA, "la" scanned as "Ia").
+
+| Employer on Légifrance | Signed | Published | Légifrance ID |
+|---|---|---|---|
+| Inetum | 23 Jul 2026 | — | ACCOTEXT000054653483 |
+| Laboratoire GlaxoSmithKline (marked as an extract) | 10 Jul 2026 | — | ACCOTEXT000054653303 |
+| Bouvard Alina Industrie ("Vision IA Groupe") | **9 Feb 2026** | — | ACCOTEXT000053642946 |
+| Albéa Tubes France (SIRET 377 679 840 00100, APE 2222Z, IDCC 292, ref. T05126062750) | 3 Feb 2026 | 10 Mar 2026 | probably ACCOTEXT000053643283 (page did not load; title "staff representation when AI is introduced" matches Albéa's) |
+
+Bouvard's document says "Décembre 2025 – Version 1"; the page now uses the Légifrance signature date
+(9 Feb 2026) and notes "drafted Dec 2025". Signatories in the texts match Légifrance for Inetum and GSK
+(GSK's fourth union is the Syndicat Libre GSK). The checklist item on these four was removed.
