@@ -1,0 +1,59 @@
+/* Print layout for the PDF edition. Applied on top of the web page's own styles by scripts/pdf_render.js. */
+@page{size:A4;margin:16mm 15mm 18mm}
+html{scroll-behavior:auto!important}
+body{background:#fff!important;font-size:14px}
+.wrap{max-width:none!important;padding:0!important;gap:22px!important}
+nav.toc{display:none!important}
+.tip{display:none!important}
+/* every section starts on a new page; keep blocks whole where possible */
+.wrap>section,.wrap>footer,.wrap>.pdf-page{break-before:page}
+.wrap>section#keyfacts{break-before:avoid}
+.card,.panel,.fact,figure,tr,.draft,details>summary{break-inside:avoid}
+h2,h3,.sec-head{break-after:avoid}
+.intro,.lede{orphans:3;widows:3}
+/* tables fit the page instead of scrolling */
+.tbl{overflow:visible!important}
+table{min-width:0!important;font-size:12.5px}
+th,td{padding:7px 9px}
+/* expandable panels are printed open, without the +/- control */
+details>summary{cursor:default}
+details>summary::before{display:none!important}
+/* introduction: the web title band becomes a light opening page */
+.hero{background:none!important;box-shadow:none!important;clip-path:none!important;color:var(--fg)!important;padding:0!important;margin:0!important;break-before:page}
+.hero h1{display:none}
+.hero .kicker{color:var(--accent)!important}
+.hero .dek{color:var(--muted)!important}
+.hero .lede{color:var(--fg)!important}
+.hero .draft{background:var(--warm-soft)!important;border:0!important;border-left:4px solid var(--warm)!important;color:var(--fg)!important}
+.hero .draft b{color:var(--warm)!important}
+.hero::before{content:"Introduction";display:block;font-family:var(--display);font-weight:700;font-size:34px;letter-spacing:-.02em;margin-bottom:4px}
+/* contents */
+.pdf-toc h2{margin-bottom:18px}
+.pdf-toc ol{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.pdf-toc li{display:flex;align-items:baseline;gap:10px;padding:9px 0;border-bottom:1px solid var(--rule)}
+.pdf-toc .n{font-family:var(--mono);font-size:12px;color:var(--accent);width:2.2em;flex:none}
+.pdf-toc .t{font-family:var(--display);font-weight:600;font-size:17px}
+.pdf-toc .s{display:block;font-family:var(--sans);font-weight:400;font-size:13px;color:var(--muted);margin-top:2px}
+.pdf-toc .dots{flex:1;border-bottom:1px dotted var(--deemph);transform:translateY(-4px)}
+.pdf-toc .p{font-family:var(--mono);font-size:13px;flex:none}
+.pdf-toc a{color:inherit;text-decoration:none;display:contents}
+/* edito and about */
+.edito,.about{display:grid;gap:12px;max-width:none}
+.edito p,.edito li,.about p{font-family:var(--serif);font-size:16px;line-height:1.6}
+.edito .byline{font-family:var(--sans)!important;font-size:13px!important;color:var(--muted)}
+.edito .standfirst{font-family:var(--display)!important;font-weight:500;font-size:21px!important;line-height:1.3!important;color:var(--fg)}
+.edito ul{margin:0;padding-left:1.2rem;display:grid;gap:6px}
+.edito .kicker,.about .kicker{color:var(--accent)}
+.about h3{margin-top:8px}
+.about .contact{font-family:var(--mono)!important;font-size:13px!important;color:var(--muted)}
+mark.check{background:#FFE58A;color:inherit;padding:0 2px}
+.wrap>section,.wrap>footer,.hero,.edito,.about{position:relative}
+/* Chrome fragments CSS grid badly across pages (content overlaps), so in print the page-level
+   grids become plain blocks; cards inside a .grid2 sit two to a row only via inline-block. */
+.wrap,.wrap>section,.wrap>footer,.hero,.intro,.lede,.edito,.about,details .body{display:block!important}
+.wrap>*+*{margin-top:22px}
+.wrap>section>*+*,.wrap>footer>*+*,.hero>*+*,.intro>*+*,.lede>*+*,.edito>*+*,.about>*+*,details .body>*+*{margin-top:12px}
+.grid2{display:block!important}
+.grid2>*{display:block;width:100%;break-inside:avoid}
+.grid2>*+*{margin-top:12px}
+.pdf-toc{display:block!important}
