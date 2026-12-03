@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enchanted Tools by the Record</title>
+<meta name="description" content="Funding, public money, research, patents and public buyers behind Enchanted Tools, the Mirokaï robot maker placed in judicial liquidation on 1 December 2026.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Enchanted Tools by the Record">
+<meta property="og:description" content="About €25M raised, €4.8M of declared state aid, 20 French patent applications, and a liquidation. What the filings show about the Mirokaï robot maker.">
+<meta property="og:site_name" content="French Tech Journal · France Navigator">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">
+<style>
+/* Layout: long-read column in the France Navigator "by the Record" house style (same tokens as Adopt AI by the Record): dark title band, sticky section nav, evidence panels. */
+:root{
+  --bg:#F4F4F1; --panel:#FFFFFF; --fg:#181A1B; --muted:#5E6469; --rule:#D3D2CC; --soft:#ECECE7;
+  --accent:#A3522A; --accent-soft:#F6E9E1; --warm:#B3443D; --warm-soft:#F6E3E1;
+  --series:#2E6BFF; --deemph:#B9BCBF; --grid:#E1E0DB; --pub:#3F6B53;
+  --ok:#3F6B53; --ok-bg:#E3ECE6; --mid:#7E6110; --mid-bg:#F3ECD9; --low:#A8433F; --low-bg:#F6E3E1;
+  --display:"Space Grotesk",system-ui,sans-serif;
+  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+  --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  --ink:#0B0E13; --ink-panel:#141922; --ink-line:rgba(255,255,255,.09); --ink-fg:#F5F8FC; --ink-muted:#93A0B4; --ink-accent:#6EA0FF;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0B0E13; --panel:#141922; --fg:#E7ECF3; --muted:#93A0B4; --rule:#2A323E; --soft:#1A2029;
+  --accent:#E3915F; --accent-soft:#2C2019; --warm:#E98A82; --warm-soft:#33201F;
+  --series:#6EA0FF; --deemph:#4A5563; --grid:#212A37; --pub:#8FC9A8;
+  --ok:#8FC9A8; --ok-bg:#16271E; --mid:#E2B93B; --mid-bg:#2E2711; --low:#EE9A8C; --low-bg:#35201D; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0B0E13; --panel:#141922; --fg:#E7ECF3; --muted:#93A0B4; --rule:#2A323E; --soft:#1A2029;
+  --accent:#E3915F; --accent-soft:#2C2019; --warm:#E98A82; --warm-soft:#33201F;
+  --series:#6EA0FF; --deemph:#4A5563; --grid:#212A37; --pub:#8FC9A8;
+  --ok:#8FC9A8; --ok-bg:#16271E; --mid:#E2B93B; --mid-bg:#2E2711; --low:#EE9A8C; --low-bg:#35201D; color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--sans);font-size:15px;line-height:1.55}
+.wrap{max-width:1060px;margin:0 auto;padding-block:0 72px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:56px}
+a{color:var(--accent);text-underline-offset:2px;overflow-wrap:anywhere}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+p{margin:0}
+.kicker{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.hero{display:grid;gap:18px;padding-top:44px;padding-bottom:40px;position:relative;color:var(--ink-fg);background:var(--ink);box-shadow:0 0 0 100vmax var(--ink);clip-path:inset(0 -100vmax);
+  background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:46px 46px;margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 44px)}
+.hero .kicker{color:var(--ink-accent);letter-spacing:.16em}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(38px,7vw,68px);line-height:1;margin:0;letter-spacing:-.02em;text-wrap:balance}
+.dek{font-family:var(--display);font-weight:500;font-size:clamp(19px,2.8vw,24px);line-height:1.3;max-width:52ch;color:var(--ink-muted);text-wrap:balance}
+.lede{display:grid;gap:14px;font-family:var(--serif);font-size:18.5px;line-height:1.65;max-width:66ch;color:#D6DCE5}
+.datanote{background:var(--ink-panel);border:1px solid var(--ink-line);border-left:4px solid #C96D3B;color:#C7CFDA;padding:12px 16px;display:grid;gap:4px;max-width:76ch;font-size:14px}
+.datanote b{font-family:var(--display);font-size:14px;letter-spacing:.04em;text-transform:uppercase;color:#E3915F}
+.wrap>.hero{margin-bottom:-56px}
+nav.toc{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:rgba(11,14,19,.94);box-shadow:0 0 0 100vmax rgba(11,14,19,.94);clip-path:inset(0 -100vmax);border-block:1px solid var(--ink-line);padding:8px 0;overflow-x:auto;white-space:nowrap}
+nav.toc a{font-family:var(--mono);font-size:12px;text-decoration:none;color:var(--ink-muted);padding:4px 8px;border-radius:3px;display:inline-block}
+nav.toc a:hover{color:var(--ink-fg);background:rgba(255,255,255,.06)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--ink)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule)}
+.fact{background:var(--panel);padding:14px 16px;display:grid;gap:4px;align-content:start}
+.fact b{font-family:var(--display);font-size:30px;line-height:1;font-variant-numeric:tabular-nums}
+.fact span{color:var(--muted);font-size:13px}
+.fact.pub b{color:var(--pub)} .fact.red b{color:var(--warm)}
+@media (max-width:620px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+section{display:grid;gap:18px;scroll-margin-top:56px}
+section>*{min-width:0;max-width:100%}
+.sec-head{display:grid;gap:8px;border-top:3px solid var(--fg);padding-top:14px}
+.sec-head .kicker{color:var(--accent)}
+h2{font-family:var(--display);font-weight:700;letter-spacing:-.02em;font-size:clamp(26px,4.2vw,38px);line-height:1.05;margin:0;text-wrap:balance}
+h3{font-family:var(--display);font-weight:600;font-size:19px;line-height:1.2;margin:0;text-wrap:balance}
+.intro{font-family:var(--serif);font-size:17.5px;line-height:1.65;max-width:66ch;display:grid;gap:12px}
+.note{font-size:13.5px;color:var(--muted);max-width:76ch}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.grid2>*{min-width:0}
+.card{background:var(--panel);border:1px solid var(--rule);padding:16px 18px;display:grid;gap:8px;align-content:start;min-width:0}
+.card.feature{border-top:3px solid var(--accent)}
+.card.warn{border-top:3px solid var(--warm)}
+.card p{font-size:14.5px}
+.panel{background:var(--panel);border:1px solid var(--rule);padding:18px;display:grid;gap:12px;min-width:0}
+.panel .sub{font-size:13.5px;color:var(--muted)}
+.chart svg{display:block;width:100%;height:auto}
+.chart text{font-family:var(--sans);font-size:12px;fill:var(--fg)}
+.chart text.ax{font-family:var(--mono);font-size:11px;fill:var(--muted)}
+.chart text.val{font-family:var(--mono);font-size:11px;fill:var(--fg)}
+.chart .grid{stroke:var(--grid);stroke-width:1}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12.5px;color:var(--muted)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.chip{display:inline-block;font-family:var(--mono);font-size:11px;letter-spacing:.03em;padding:2px 7px;border-radius:3px;white-space:nowrap;font-weight:500}
+.c-off{color:var(--ok);background:var(--ok-bg)} .c-press{color:var(--mid);background:var(--mid-bg)} .c-low{color:var(--low);background:var(--low-bg)}
+.tbl{overflow-x:auto;border:1px solid var(--rule);background:var(--panel);max-width:100%}
+table{border-collapse:collapse;width:100%;min-width:680px;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:9px 12px;border-bottom:1px solid var(--rule)}
+th{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:500;background:var(--soft)}
+tr:last-child td{border-bottom:0}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td small{color:var(--muted);display:block;margin-top:2px}
+td.date{font-family:var(--mono);font-size:12.5px;white-space:nowrap;color:var(--muted)}
+tr.total td{font-weight:600;background:var(--soft)}
+details{background:var(--panel);border:1px solid var(--rule);min-width:0}
+details>summary{cursor:pointer;list-style:none;padding:12px 16px;font-weight:600;font-size:14.5px;display:flex;gap:10px;align-items:center}
+details>summary::-webkit-details-marker{display:none}
+details>summary::before{content:"+";font-family:var(--mono);width:18px;height:18px;display:inline-grid;place-items:center;border:1px solid var(--rule);border-radius:3px;color:var(--accent);flex:none}
+details[open]>summary::before{content:"−"}
+details .body{padding:0 16px 16px;display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
+ul.plain{margin:0;padding-left:1.1rem;display:grid;gap:8px;max-width:76ch}
+ol.tl{list-style:none;margin:0;padding:0;display:grid;gap:0;border-left:2px solid var(--rule);max-width:80ch}
+ol.tl li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px;padding:8px 0 8px 14px;position:relative}
+ol.tl li::before{content:"";position:absolute;left:-6px;top:15px;width:10px;height:10px;border-radius:50%;background:var(--panel);border:2px solid var(--accent)}
+ol.tl li.bad::before{border-color:var(--warm);background:var(--warm)}
+ol.tl time{font-family:var(--mono);font-size:12px;color:var(--muted);padding-top:2px}
+@media (max-width:520px){ol.tl li{grid-template-columns:1fr;gap:2px}}
+footer{border-top:1px solid var(--rule);padding-top:18px;font-size:13px;color:var(--muted);display:grid;gap:10px}
+footer h3{font-size:16px;color:var(--fg)}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+<header class="hero">
+  <p class="kicker">France Navigator · Company dossier · 3 December 2026</p>
+  <h1>Enchanted Tools by the Record</h1>
+  <p class="dek">Funding, public money, research, patents and public buyers behind the Mirokaï robot maker, now in judicial liquidation.</p>
+  <div class="lede">
+    <p>On 1 December 2026 the Paris economic-activities court put Enchanted Tools into judicial liquidation, with trading allowed to continue until 15 December. Founded in 2021 by Jérôme Monceaux, co-creator of the NAO and Pepper robots at Aldebaran, the company raised about €25 million from private investors. It also drew at least €4.8 million of declared state aid. It joined two France 2030 consortia and the French Tech 2030 programme twice, and filed 20 French patent applications.</p>
+    <p>The filed accounts show what the press releases did not. After the €15 million seed in 2022, about €10 million more equity arrived quietly in 2023. A €50 million round described as under way at VivaTech 2023 was never announced. The 2024 loss reached €10.1 million and debt rose to nearly €10 million.</p>
+  </div>
+  <div class="datanote"><b>How to read this page</b>Each fact carries a status. <span class="chip c-off">Official</span> comes from a register, filed accounts or a government dataset. <span class="chip c-press">Press</span> comes from news coverage or the company itself. <span class="chip c-low">Unverified</span> marks single-source or conflicting claims. The limits of the record are set out in the last section.</div>
+</header>
+
+<nav class="toc" aria-label="Sections">
+  <a href="#keyfacts">Key facts</a><a href="#insolvency">Insolvency</a><a href="#funding">Funding</a><a href="#public">Public support</a><a href="#research">Research</a><a href="#ip">Patents &amp; IP</a><a href="#procurement">Public buyers</a><a href="#timeline">Timeline</a><a href="#limits">Limits</a>
+</nav>
+
+<section id="keyfacts">
+  <div class="sec-head"><p class="kicker">At a glance</p><h2>Key facts</h2></div>
+  <div class="facts">
+    <div class="fact"><b>≈ €25M</b><span>Equity raised by end 2023 (share premium in filed accounts)</span></div>
+    <div class="fact pub"><b>€4.76M</b><span>State aid declared on the EU transparency register (grants and repayable advances)</span></div>
+    <div class="fact pub"><b>€3.08M</b><span>Corporate-tax receivable at end 2023, most likely research tax credit (CIR)</span></div>
+    <div class="fact red"><b>−€16.9M</b><span>Cumulative net losses 2021–2024 (−€10.1M in 2024 alone)</span></div>
+    <div class="fact red"><b>€9.95M</b><span>Financial debt at end 2024, up from €1.28M a year earlier</span></div>
+    <div class="fact"><b>20</b><span>French patent applications (2022–2025); 7 granted in France</span></div>
+  </div>
+  <div class="tbl"><table>
+    <tbody>
+      <tr><th>Legal name</th><td>ENCHANTED TOOLS SAS (founded as Simplex Robotics) <small>SIREN 901 084 368 · APE 7112B · capital €460,897 · 18 rue de la Fontaine au Roi, 75011 Paris</small></td></tr>
+      <tr><th>Founded</th><td>Activity began 23 June 2021, registered 5 July 2021 <span class="chip c-off">Official</span></td></tr>
+      <tr><th>Founders</th><td>Jérôme Monceaux (CEO; president personally until end 2023, then through his holding SUR LE QUAI 24, SIREN 922 351 093). Samuel Benveniste (co-founder, ex-deputy director of AP-HP's Broca Living Lab). Early shareholder: LNE SM Holding. <span class="chip c-off">Official</span></td></tr>
+      <tr><th>Product</th><td>Mirokaï "robot characters" (Miroki, Miroka): wheeled humanoids that balance on one ball, built for logistics and companionship in hospitals, care homes and public venues. Target price about €30,000 plus subscription. <span class="chip c-press">Press</span></td></tr>
+      <tr><th>Staff</th><td>≈35 (Feb 2022) → ≈70 (Oct 2022) → ≈130 (Dec 2024). Equality index filed for a 50–250 headcount in 2023–2025. <span class="chip c-press">Press</span> <span class="chip c-off">Official</span></td></tr>
+      <tr><th>Auditor</th><td>Cabinet Benedict et Associés <span class="chip c-off">Official</span></td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="insolvency">
+  <div class="sec-head"><p class="kicker">1 · The collapse</p><h2>Liquidation with trading maintained</h2></div>
+  <div class="grid2">
+    <div class="card warn">
+      <h3>What the court ordered</h3>
+      <p>The Tribunal des activités économiques de Paris opened judicial liquidation on <b>1 December 2026</b> (case P202604685). Cessation of payments is dated <b>1 November 2026</b>. Liquidator: SELAFA MJA (Me Valérie Leloup-Thomas). Administrator: SELARL 2M et Associés (Me Marine Pace). Activity is maintained until <b>15 December 2026</b>. Creditors have two months from the BODACC notice to file claims. <span class="chip c-off">Official</span></p>
+      <p class="note">Source: INPI national companies register (RNE) extract of 2 December 2026, observation of 1 December 2026.</p>
+    </div>
+    <div class="card">
+      <h3>What the company says</h3>
+      <p>It could not close the funding round it needed, "despite strong commitment from several renowned strategic investors", who are not named. A tender for the sale of the business closes on <b>11 December 2026</b>. The company says its robots are going through CE certification, so they are not yet CE marked. <span class="chip c-press">Company</span></p>
+      <p class="note">Coverage: The Robot Report, FrenchWeb, Lefilia (2 December 2026).</p>
+    </div>
+  </div>
+  <div class="panel">
+    <h3>Warning signs in the public record</h3>
+    <ul class="plain">
+      <li>No equity round announced after the 2022 seed. A €50 million round was reported as "in progress" in June 2023, with Bpifrance among prospective investors. No closing was ever reported. <span class="chip c-press">Press</span></li>
+      <li>The 2024 net loss more than doubled, to €10.1 million. Cash fell to €2.1 million at end 2024, against €7.2 million a year earlier. <span class="chip c-off">Official</span></li>
+      <li>Financial debt rose from €1.28 million to €9.95 million during 2024. Its nature (convertible bonds, shareholder loans or advances) is not disclosed in the public extract. <span class="chip c-off">Official</span></li>
+      <li>The 2024 accounts were filed on 28 January 2026, about 13 months after year end, with the income statement kept confidential. <span class="chip c-off">Official</span></li>
+      <li>On 24 October 2025 the property fund Unofi-Avimmo brought an emergency (référé) case against the company at the Paris judicial court. Unofi-Avimmo withdrew the case on 13 May 2026. The reason for the claim is not in the ruling. <span class="chip c-off">Official</span></li>
+      <li>In January 2026 the board decided a capital operation that took share capital from €4,601 to €460,897 (BODACC, 25 March 2026). It is consistent with converting the 2024 debt into shares, but the minutes were not reviewed. Further statute changes were filed on 10–11 November 2026, ten days after the cessation-of-payments date. <span class="chip c-low">To verify</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="funding">
+  <div class="sec-head"><p class="kicker">2 · Private money</p><h2>Funding history</h2></div>
+  <div class="intro"><p>Only one round was ever announced: a €15 million seed from unnamed business angels in February 2022. The filed accounts show that a further ≈€10 million of equity came in during 2023, followed by ≈€8.7 million of new debt in 2024. Aggregators disagree on the total, from $17 million (CB Insights, Tracxn) to $35.6 million (PitchBook).</p></div>
+  <div class="tbl"><table>
+    <thead><tr><th>Date</th><th>Event</th><th class="num">Amount</th><th>Investors</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td class="date">Dec 2021 – Feb 2022</td><td>Seed round, announced 11 Feb 2022 (capital increases dated 23 Dec 2021, 14 Jan and 1 Feb 2022; name changed from Simplex Robotics)<small>Further capital increases on 9 Jun and 28 Nov 2022 may be later tranches</small></td><td class="num">€15.0M</td><td>"A handful of business angels" (Maddyness). Commercial databases name different investors; none appears in the filings.</td><td><span class="chip c-off">Official</span> <span class="chip c-press">Press</span></td></tr>
+      <tr><td class="date">2023</td><td>Unannounced equity: share premium rises from €15.0M to €25.0M (capital increases filed Feb and Nov 2023)</td><td class="num">≈ €10.0M</td><td>Not disclosed by the company.</td><td><span class="chip c-off">Official</span> <span class="chip c-low">Investors unverified</span></td></tr>
+      <tr><td class="date">Jun 2023</td><td>€50M round "in progress", reported at VivaTech</td><td class="num">(€50M target)</td><td>"Several investors and Bpifrance"</td><td><span class="chip c-low">Never closed</span></td></tr>
+      <tr><td class="date">2023</td><td>New borrowings during the year</td><td class="num">€0.60M</td><td>Not disclosed</td><td><span class="chip c-off">Official</span></td></tr>
+      <tr><td class="date">2024</td><td>Financial debt grows from €1.28M to €9.95M</td><td class="num">≈ €8.7M</td><td>Not disclosed (bridge or convertible likely)</td><td><span class="chip c-off">Official</span> <span class="chip c-low">Nature unknown</span></td></tr>
+      <tr><td class="date">Jan–Mar 2026</td><td>Capital raised from €4,601 to €460,897</td><td class="num">—</td><td>Not disclosed</td><td><span class="chip c-low">To verify</span></td></tr>
+      <tr><td class="date">2026</td><td>Round with "strategic investors" fails to close</td><td class="num">—</td><td>Unnamed</td><td><span class="chip c-press">Company</span></td></tr>
+      <tr class="total"><td></td><td>Equity raised by end 2023 (capital + share premium) / debt at end 2024</td><td class="num">≈ €25.0M / €9.95M</td><td></td><td></td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="panel">
+    <h3>The balance sheet, year by year</h3>
+    <p class="sub">€ millions, at 31 December. 2022 is an 18-month first year. Income statements were filed confidentially, so revenue is not public; trade receivables were €20,320 at end 2024.</p>
+    <div class="legend" id="bs-legend"></div>
+    <div class="chart" id="bs-chart" role="img" aria-label="Equity, cash, financial debt and net loss for 2022, 2023 and 2024"></div>
+    <div class="tbl"><table>
+      <thead><tr><th>€M</th><th class="num">2022</th><th class="num">2023</th><th class="num">2024</th></tr></thead>
+      <tbody>
+        <tr><td>Net result</td><td class="num">−2.31</td><td class="num">−4.42</td><td class="num">−10.13</td></tr>
+        <tr><td>Equity (incl. €1.28M investment subsidies in 2024)</td><td class="num">12.69</td><td class="num">18.28</td><td class="num">9.43</td></tr>
+        <tr><td>Cash and short-term investments</td><td class="num">3.12</td><td class="num">7.15</td><td class="num">2.08</td></tr>
+        <tr><td>Financial debt</td><td class="num">0.68</td><td class="num">1.28</td><td class="num">9.95</td></tr>
+        <tr><td>Capitalised R&amp;D (net)</td><td class="num">5.35</td><td class="num">8.87</td><td class="num">13.41</td></tr>
+        <tr><td>Trade payables</td><td class="num">0.30</td><td class="num">1.23</td><td class="num">2.86</td></tr>
+      </tbody>
+    </table></div>
+    <p class="note">Source: annual accounts filed with the Paris commercial registry (via Pappers), 2023 and 2024 filings. The 2023 filing is flagged by Pappers as containing accounting inconsistencies at source.</p>
+  </div>
+
+  <div class="card">
+    <h3>Enchanted Tools as an investor</h3>
+    <p>The France Navigator database records Enchanted Tools as co-investor, with Bpifrance, in the ≈€2 million seed of Orthopus (Nantes, robotic arm assistance, February 2023). Orthopus is a technical partner since 2021 and sits in the company's France 2030 "Joker" consortium, and Monceaux reportedly joined its board. Some reports instead credit "the historic investor of Enchanted Tools". We could not confirm the wording of the original announcement. <span class="chip c-low">Unverified</span></p>
+  </div>
+</section>
+
+<section id="public">
+  <div class="sec-head"><p class="kicker">3 · Public money</p><h2>Public support</h2></div>
+  <div class="intro"><p>The State backed Enchanted Tools through four channels. There is direct R&amp;D aid declared in Brussels, the research tax credit, collaborative France 2030 projects, and labels and showcase programmes. Direct aid declared on the EU register totals €4.76 million, against ≈€25 million of private equity. That counts neither the tax credit nor its share of two France 2030 consortia.</p></div>
+  <div class="tbl"><table>
+    <thead><tr><th>Item</th><th>Body</th><th>Nature</th><th class="num">Amount</th><th>Date</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td>RDI aid, industrial research<small>EU register ref. TM-12301783, scheme SA.58995</small></td><td>Ministry of the Economy (declared authority; typically Bpifrance)</td><td>Grant</td><td class="num">€1,321,440</td><td class="date">pub. 7 Oct 2024</td><td><span class="chip c-off">Official</span></td></tr>
+      <tr><td>RDI aid, experimental development<small>TM-12301781, SA.58995</small></td><td>same</td><td>Grant</td><td class="num">€1,321,440</td><td class="date">pub. 7 Oct 2024</td><td><span class="chip c-off">Official</span></td></tr>
+      <tr><td>RDI aid, industrial research<small>TM-12301782, SA.58995</small></td><td>same</td><td>Repayable advance</td><td class="num">€880,958</td><td class="date">pub. 7 Oct 2024</td><td><span class="chip c-off">Official</span></td></tr>
+      <tr><td>RDI aid, experimental development<small>TM-12301780, SA.58995</small></td><td>same</td><td>Repayable advance</td><td class="num">€880,958</td><td class="date">pub. 7 Oct 2024</td><td><span class="chip c-off">Official</span></td></tr>
+      <tr><td>RDI aid, industrial research<small>TM-12313906, scheme SA.111723; possibly the i-Lab 2023 prize</small></td><td>same</td><td>Grant</td><td class="num">€360,000</td><td class="date">3 May 2024</td><td><span class="chip c-off">Official</span></td></tr>
+      <tr class="total"><td>Total declared on the EU state-aid register</td><td></td><td>€3.00M grants + €1.76M advances</td><td class="num">€4,764,796</td><td></td><td></td></tr>
+      <tr><td>Research tax credit (inferred)<small>"Corporate tax" receivable on the 2023 balance sheet of a loss-making company</small></td><td>Tax administration</td><td>Tax credit</td><td class="num">€3,080,404</td><td class="date">end 2023</td><td><span class="chip c-low">Inferred</span></td></tr>
+      <tr><td>Investment subsidies booked in equity</td><td>Not specified</td><td>Grant (accounting)</td><td class="num">€1,278,177</td><td class="date">end 2024</td><td><span class="chip c-off">Official</span></td></tr>
+      <tr><td>"Joker" France 2030 project, leader<small>with Pollen Robotics, Orthopus, Kickmaker, ISIR, STMicroelectronics; 36 months</small></td><td>Bpifrance / France 2030</td><td>Collaborative R&amp;D</td><td class="num">€7,552,960</td><td class="date">—</td><td><span class="chip c-press">Unclear: total or ET share</span></td></tr>
+      <tr><td>LOGIE AI, generative-AI uses call<small>with NXP, Inria, LIA Avignon, ISIR, Hugging Face; 24 months</small></td><td>SGPI / France 2030</td><td>Collaborative R&amp;D</td><td class="num">€3.0M (consortium)</td><td class="date">12 Jun 2025</td><td><span class="chip c-off">Official</span></td></tr>
+      <tr><td>Solar-Nav (ANR-23-DMRO-0018), robotics transfer challenge<small>led by Inria Lyon, with Hospices Civils de Lyon</small></td><td>ANR / France 2030</td><td>Research partnership</td><td class="num">€0 to ET<small>€3.76M to Inria</small></td><td class="date">2024–2027</td><td><span class="chip c-off">Official</span></td></tr>
+      <tr><td>i-Lab 2023 national laureate, project SARA P2C</td><td>Ministry of Research / Bpifrance</td><td>Grant (contest)</td><td class="num">not published<small>i-Lab grants: up to €600k</small></td><td class="date">2023</td><td><span class="chip c-off">Official</span></td></tr>
+      <tr><td>"Development aid" reported by press</td><td>Bpifrance</td><td>Aid</td><td class="num">€1.5M</td><td class="date">≈2023</td><td><span class="chip c-press">Press; may overlap register</span></td></tr>
+      <tr><td>French Tech 2030, 2023 cohort and again 2025 cohort</td><td>Mission French Tech / SGPI</td><td>Support programme</td><td class="num">non-cash</td><td class="date">2023, 2025</td><td><span class="chip c-off">Official</span></td></tr>
+      <tr><td>Deeptech label, Systematic "Champion 2025"</td><td>Bpifrance; Systematic Paris-Region</td><td>Labels</td><td class="num">non-cash</td><td class="date">2024–2025</td><td><span class="chip c-press">Press</span></td></tr>
+      <tr><td>Government feature "A humanoid robot to help carers"</td><td>Government information service</td><td>Showcase</td><td class="num">—</td><td class="date">21 Sep 2023</td><td><span class="chip c-off">Official</span></td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">The four SA.58995 lines come in two identical pairs, one per R&amp;D category. That is the usual way one aid package is declared, so they are summed here. A reader of the EU register should confirm they are not duplicates; if they were, the total would be €2.56M. Bpifrance's €1.5M "development aid" may be one of these lines. No Région Île-de-France, EU (CORDIS, EIC) or Bpifrance equity support was found, but those sources could not all be queried directly. Pappers lists no state-guaranteed loan.</p>
+</section>
+
+<section id="research">
+  <div class="sec-head"><p class="kicker">4 · The lab</p><h2>Research links</h2></div>
+  <div class="grid2">
+    <div class="card feature"><h3>i-Lab partners</h3><p>The 2023 i-Lab project (safe robot arms in public spaces) named Inria (Pierre-Brice Wieber), the Grenoble computer-science lab LIG (Olivier Aycard) and AP-HP. It planned to sell the software through Pollen Robotics, Sysaxes and Proxinnov. <span class="chip c-off">Official</span></p></div>
+    <div class="card feature"><h3>France 2030 consortia</h3><p>Partners in the three France 2030 projects include ISIR (Sorbonne/CNRS), Inria (Paris and Lyon), LIA Avignon, Hospices Civils de Lyon, NXP, STMicroelectronics, Hugging Face, Pollen Robotics, Orthopus and Kickmaker. <span class="chip c-off">Official</span></p></div>
+    <div class="card"><h3>Publications</h3><p>Two HAL papers list Enchanted Tools as an affiliation: a reading robot (HRI 2025, with FEMTO-ST, SFU and KTH) and speech-timing intelligibility (2026). Four more mention the company, including a LIG voice study with Aycard (ACHI 2023). <span class="chip c-off">Official</span></p></div>
+    <div class="card"><h3>Not found</h3><p>No CIFRE or i-PhD doctoral contract, no CIR/CII research-provider approval, no ANR generic project led by the company, and no Horizon Europe project visible in the sources reached.</p></div>
+  </div>
+</section>
+
+<section id="ip">
+  <div class="sec-head"><p class="kicker">5 · The assets</p><h2>Patents, designs and trademarks</h2></div>
+  <div class="intro"><p>The patent portfolio is what a buyer will look at first. INPI lists 20 French applications filed between November 2022 and May 2025, covering 19 inventions. Sixteen of them were extended internationally through the PCT route. The three founding inventions (the gripping handle, the ballbot body and the tag network) are granted in France. They are also pending at the EPO and in China, Japan, Korea and Canada, and one is pending in the US.</p></div>
+  <div class="tbl"><table>
+    <thead><tr><th>Priority</th><th>Invention</th><th>Inventors</th><th>Coverage</th></tr></thead>
+    <tbody>
+      <tr><td class="date">23 Nov 2022</td><td>Universal gripping device for a robot (tagged handle)<small>FR3142112</small></td><td>Monceaux</td><td><span class="chip c-off">FR granted</span> WO, EP, CN, JP, KR, CA pending</td></tr>
+      <tr><td class="date">23 Nov 2022</td><td>Single-spherical-wheel robot with articulated trunk<small>FR3142113</small></td><td>Monceaux</td><td><span class="chip c-off">FR granted</span> WO, EP, US, CN, JP, KR, CA pending</td></tr>
+      <tr><td class="date">23 Nov 2022</td><td>Robotic network architecture with tags<small>FR3142318</small></td><td>Monceaux, Benveniste</td><td><span class="chip c-off">FR granted</span> WO, EP, CN, JP, KR, CA pending</td></tr>
+      <tr><td class="date">13 Jun 2023</td><td>Behavioural programming of a robot in a tag network<small>FR3149817, FR3150001</small></td><td>Monceaux</td><td>FR, WO, EP pending</td></tr>
+      <tr><td class="date">13 Jun 2023</td><td>Anti-fall device for a ballbot<small>FR3149816</small></td><td>Vasse, Tieu, Tournemine</td><td>FR, WO, EP pending</td></tr>
+      <tr><td class="date">16 Jan 2024</td><td>Robotic gripper for the predefined handle<small>FR3158254</small></td><td>Caniot, Hamidi</td><td>FR, WO</td></tr>
+      <tr><td class="date">16 Jan 2024</td><td>Anti-fall device for a telescopic-trunk ballbot<small>FR3158255</small></td><td>Tournemine, Marchal</td><td><span class="chip c-off">FR granted</span> WO, EP</td></tr>
+      <tr><td class="date">16 Apr 2024</td><td>Robotic gripper (two finger sets)<small>FR3161138</small></td><td>Manno, Caniot, Marchal</td><td><span class="chip c-off">FR granted</span> WO</td></tr>
+      <tr><td class="date">16 Apr 2024</td><td>Robotic head with projected face<small>FR3161137</small></td><td>Marchal, Diemunsch</td><td><span class="chip c-off">FR granted</span> WO</td></tr>
+      <tr><td class="date">16 Apr 2024</td><td>Spherical-wheel robot with stabilising wheels (two filings)<small>FR3161136, FR3161141</small></td><td>Tournemine</td><td><span class="chip c-off">FR3161136 granted</span> WO</td></tr>
+      <tr><td class="date">22 Oct 2024</td><td>Speech recognition by a robot in a group<small>FR3167753</small></td><td>Marchal, Hasfati, Prégaldiny</td><td>FR, WO</td></tr>
+      <tr><td class="date">13 Dec 2024</td><td>Robot arm actuator; cable-driven joint; rolling ball for a ballbot<small>FR3169744, FR3169743, FR3169746</small></td><td>Sitbon, Abi Farraj, Martin</td><td>FR, WO</td></tr>
+      <tr><td class="date">14 Feb 2025</td><td>Tag network with low-level electronic tags (safety override of AI)<small>FR3172264</small></td><td>Monceaux</td><td>FR, WO</td></tr>
+      <tr><td class="date">Apr – May 2025</td><td>Differential cable actuator for an arm; ballbot with drive wheels and pressure balls; skill control for parallel missions<small>FR3174334, FR3174513, FR3175005</small></td><td>Sitbon; Tournemine; Prégaldiny, Cigolotti, Martin, Paleologue</td><td>FR (INPI only)</td></tr>
+    </tbody>
+  </table></div>
+  <div class="grid2">
+    <div class="card"><h3>Designs</h3><p>Three French design filings of 28 November 2022 (robot, graphics, beacons), extended as EU registered designs (12 designs), US design patents (6), and Chinese and Canadian designs. <span class="chip c-off">Official</span></p></div>
+    <div class="card"><h3>Trademarks</h3><p>Nine French marks. In December 2021: ENCHANTED TOOLS, MIROKAI, MIROKA, MIROKI, SIMPLEX ROBOTICS and a logo. In May 2025: ENCHANTED TOOLS, MIROKAI and a logo, extended to merchandise, games and media. US filings for MIROKA, MIROKI and ENCHANTED are reported. <span class="chip c-off">Official</span> <span class="chip c-press">US: press</span></p></div>
+  </div>
+  <p class="note">Sources: INPI via Pappers; Google Patents family pages. Statuses for foreign filings are Google Patents estimates and have not been checked against the EPO or national registers. Several 2024 PCT filings were due to enter national phases in July–October 2026; whether fees were paid during the cash crunch is unknown.</p>
+</section>
+
+<section id="procurement">
+  <div class="sec-head"><p class="kicker">6 · Public buyers</p><h2>Procurement and public-sector pilots</h2></div>
+  <div class="intro"><p>Pappers lists no public contract won by Enchanted Tools. The national contracts database (DECP) could not be searched for this report, so the absence of contracts is not confirmed. Public hospitals and research institutes did host Mirokaï pilots, but no purchase price or contract has been published for any of them.</p></div>
+  <div class="tbl"><table>
+    <thead><tr><th>Public body</th><th>What happened</th><th>Date</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td>ISIR (Sorbonne Université / CNRS / Inserm)</td><td>First commercial Mirokaï delivered; described as first customer. Price and contract form not disclosed.</td><td class="date">Jul 2024</td><td><span class="chip c-press">Press</span></td></tr>
+      <tr><td>AP-HP, Hôpital Broca</td><td>Miroki and Miroka pilots carrying trays and supplies, cognitive stimulation with the Broca Living Lab.</td><td class="date">2023–2025</td><td><span class="chip c-press">Press</span></td></tr>
+      <tr><td>Ehpad Annie Girardot (AP-HP care home, Paris 13e)</td><td>Several-week pilot of hydration reminders and wellbeing checks</td><td class="date">Jun–Jul 2025</td><td><span class="chip c-press">Company</span></td></tr>
+      <tr><td>Institut du Cancer de Montpellier (Unicancer)</td><td>Companion robot in paediatric radiotherapy; prototype part-funded by local authorities and Altrad Solidarité; clinical study planned via SIRIC Montpellier</td><td class="date">2024–2025</td><td><span class="chip c-press">Press</span></td></tr>
+      <tr><td>Hospices Civils de Lyon</td><td>Hospital partner in the Solar-Nav ANR project on social navigation of Mirokaï</td><td class="date">2024–2027</td><td><span class="chip c-off">Official</span></td></tr>
+      <tr><td>Lyon-Saint Exupéry airport (Vinci concession)</td><td>Passenger-guidance trial (not a public buyer)</td><td class="date">Oct–Dec 2025</td><td><span class="chip c-press">Press</span></td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Private deployments reported: APREH (Nice association; 11 robots across 5 sites), US senior-living pilots (Mather Institute, LiveOak). If the CE marking is indeed still pending, the hospital pilots used robots that were not yet certified.</p>
+</section>
+
+<section id="timeline">
+  <div class="sec-head"><p class="kicker">7 · Chronology</p><h2>Timeline</h2></div>
+  <ol class="tl">
+    <li><time>Jun 2021</time><span>Simplex Robotics founded by Jérôme Monceaux, sole shareholder; renamed Enchanted Tools in February 2022.</span></li>
+    <li><time>Feb 2022</time><span>€15M seed announced; ≈35 staff; Series A of "several tens of millions" planned for 2023.</span></li>
+    <li><time>Nov 2022</time><span>First three patent families and design filings; Miroki prototype unveiled.</span></li>
+    <li><time>Jan 2023</time><span>CES 2023 debut; Maddyness reports €17M raised toward a €150M goal.</span></li>
+    <li><time>Jun 2023</time><span>Miroka unveiled at VivaTech; €50M round described as under way. French Tech 2030 first cohort; i-Lab 2023 laureate.</span></li>
+    <li><time>Nov 2023</time><span>Capital increase; share premium reaches €25M (no announcement).</span></li>
+    <li><time>Jan 2024</time><span>CES 2024: €30k price, 2025 launch with 400 units targeted, 4,000 a year by 2027.</span></li>
+    <li><time>May 2024</time><span>€360k RDI grant (EU register).</span></li>
+    <li><time>Jul 2024</time><span>First delivery, to ISIR.</span></li>
+    <li><time>Oct 2024</time><span>€4.4M of 2014–2023 RDI aid published on the EU register.</span></li>
+    <li><time>Dec 2024</time><span>≈130 staff; Paris "urban factory" pilot line (up to 50 robots a month). 2024 loss: €10.1M.</span></li>
+    <li><time>Jun 2025</time><span>LOGIE AI France 2030 project announced (€3M consortium).</span></li>
+    <li class="bad"><time>Oct 2025</time><span>Unofi-Avimmo brings an emergency court case (withdrawn May 2026).</span></li>
+    <li><time>Nov 2025</time><span>Selected again for French Tech 2030 (2025 cohort).</span></li>
+    <li class="bad"><time>Jan 2026</time><span>2024 accounts filed 13 months late; capital multiplied ≈100× by board decision.</span></li>
+    <li><time>Jun 2026</time><span>Commercial version unveiled in Paris.</span></li>
+    <li class="bad"><time>1 Nov 2026</time><span>Cessation of payments (date set by the court).</span></li>
+    <li class="bad"><time>1 Dec 2026</time><span>Judicial liquidation opened; trading until 15 Dec; bids due 11 Dec.</span></li>
+  </ol>
+  <p class="note">Context: Aldebaran, which Monceaux co-founded in 2005, was liquidated in June 2025. Its assets were sold to China's Maxvision for €900,000.</p>
+</section>
+
+<section id="limits">
+  <div class="sec-head"><p class="kicker">8 · Limits</p><h2>What the record does not show</h2></div>
+  <ul class="plain">
+    <li><b>Public contracts:</b> the national contracts database (DECP), BOAMP and the EU's TED could not be searched for this report. No contract has surfaced elsewhere, but its absence is not confirmed.</li>
+    <li><b>State-aid details:</b> the EU register lists the amounts and aid schemes, but not every granting body. The two SA.58995 pairs may be two separate aids or one aid recorded twice.</li>
+    <li><b>Bpifrance:</b> the i-Lab award amount, Enchanted Tools' share of the Joker (€7.55M) and LOGIE AI (€3M) projects and any repayable advance still owed are not public. Any outstanding advance becomes a claim in the liquidation.</li>
+    <li><b>Investors:</b> the providers of the 2023 equity and the investors approached for the 2026 round are not named in any filing.</li>
+    <li><b>Debt:</b> the filed accounts give the €9.95M of financial debt at end 2024 but not who lent it.</li>
+    <li><b>CE marking:</b> the company said in June 2026 that Mirokaï was certified for Europe; the December 2026 announcement describes certification as under way.</li>
+  </ul>
+</section>
+
+<footer>
+  <h3>Sources and method</h3>
+  <p>Registers: INPI RNE extract of 2 December 2026; BODACC notices, filed acts and annual accounts (2023, 2024), EU state-aid register entries, INPI patents, designs and trademarks, and Paris judicial court ruling RG 25/57415, all via Pappers. Government data: MESR i-Lab laureates; ANR France 2030 projects and partners; France 2030 press release of 12 June 2025; Bpifrance France 2030 project collection; French Tech 2030 press kits (2023, 2025); HAL. Patents: Google Patents family pages. Press: Maddyness (Feb 2022, Jan 2023, Jan 2024, Jul 2024, Dec 2024, Jun 2025), Solutions Numériques, The Robot Report, FrenchWeb, Lefilia, ISIR, ICM. Data: France Navigator database, 2 December 2026.</p>
+  <p>Figures from filed accounts are as published; the 2023 accounts carry a source-inconsistency flag. "Equity raised" is capital plus share premium. Several news pages were read only as search summaries; those facts are marked Press or Unverified.</p>
+  <p>French Tech Journal · France Navigator · 3 December 2026</p>
+</footer>
+</div>
+
+<script>
+(function(){
+  var years=["2022","2023","2024"];
+  var S=[
+    {k:"Equity",c:"var(--series)",v:[12.69,18.28,9.43]},
+    {k:"Cash",c:"var(--pub)",v:[3.12,7.15,2.08]},
+    {k:"Financial debt",c:"var(--accent)",v:[0.68,1.28,9.95]},
+    {k:"Net loss",c:"var(--warm)",v:[2.31,4.42,10.13]}
+  ];
+  var lg=document.getElementById("bs-legend");
+  lg.innerHTML=S.map(function(s){return '<span><i style="background:'+s.c+'"></i>'+s.k+'</span>';}).join("");
+  var W=720,H=300,L=40,R=10,T=14,B=30,max=20,pw=W-L-R,ph=H-T-B;
+  var y=function(v){return T+ph-(v/max)*ph;};
+  var o='<svg viewBox="0 0 '+W+' '+H+'" xmlns="http://www.w3.org/2000/svg">';
+  for(var g=0;g<=max;g+=5){o+='<line class="grid" x1="'+L+'" x2="'+(W-R)+'" y1="'+y(g)+'" y2="'+y(g)+'"/><text class="ax" x="'+(L-6)+'" y="'+(y(g)+4)+'" text-anchor="end">'+g+'</text>';}
+  var gw=pw/years.length,bw=(gw-40)/S.length;
+  years.forEach(function(yr,i){
+    var x0=L+i*gw+20;
+    S.forEach(function(s,j){
+      var v=s.v[i],x=x0+j*bw,h=y(0)-y(v);
+      o+='<rect x="'+(x+2)+'" y="'+y(v)+'" width="'+(bw-4)+'" height="'+h+'" style="fill:'+s.c+'"><title>'+yr+' · '+s.k+': €'+v.toFixed(2)+'M</title></rect>';
+      o+='<text class="val" x="'+(x+bw/2)+'" y="'+(y(v)-4)+'" text-anchor="middle">'+(Math.round(v*10+1e-9)/10).toFixed(1)+'</text>';
+    });
+    o+='<text class="ax" x="'+(x0+(gw-40)/2)+'" y="'+(H-8)+'" text-anchor="middle">'+yr+'</text>';
+  });
+  o+='</svg>';
+  document.getElementById("bs-chart").innerHTML=o;
+})();
+</script>
+
+<script>
+// When embedded in an iframe (e.g. a Ghost post), tell the parent page how tall the report is,
+// so the iframe can grow to fit and no inner scrollbar appears.
+(function(){
+  if (window.parent === window) return;
+  var last = 0;
+  function send(){
+    var h = Math.ceil(document.documentElement.scrollHeight);
+    if (h !== last) { last = h; window.parent.postMessage({ftjReportHeight: h}, '*'); }
+  }
+  window.addEventListener('load', send);
+  window.addEventListener('resize', send);
+  if (window.ResizeObserver) new ResizeObserver(send).observe(document.body);
+  document.addEventListener('toggle', send, true);
+  setTimeout(send, 1500);
+})();
+// A full-height iframe cannot scroll itself, so in-page links ask the parent page to scroll to the target instead.
+(function(){
+  if (window.parent === window) return;
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a[href^="#"]'); if (!a) return;
+    var t = document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1))); if (!t) return;
+    e.preventDefault();
+    setTimeout(function(){ window.parent.postMessage({ftjScrollTo: Math.round(t.getBoundingClientRect().top + window.scrollY)}, '*'); }, 30);
+  });
+})();
+</script>
+</body>
+</html>
