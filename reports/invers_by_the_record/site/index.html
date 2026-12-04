@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Invers by the Record</title>
+<meta name="description" content="Funding, public money, patents and sister companies behind Invers, the Auvergne mealworm producer placed in receivership on 16 November 2026.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Invers by the Record">
+<meta property="og:description" content="About €17M raised, €3.4M of declared state aid, a ×24 capital increase in January 2026, and receivership ten months later. What the filings show about the insect-protein maker.">
+<meta property="og:site_name" content="French Tech Journal · France Navigator">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">
+<style>
+/* Layout: long-read column in the France Navigator "by the Record" house style (same tokens as Enchanted Tools by the Record): dark title band, sticky section nav, evidence panels. */
+:root{
+  --bg:#F4F4F1; --panel:#FFFFFF; --fg:#181A1B; --muted:#5E6469; --rule:#D3D2CC; --soft:#ECECE7;
+  --accent:#A3522A; --accent-soft:#F6E9E1; --warm:#B3443D; --warm-soft:#F6E3E1;
+  --series:#2E6BFF; --deemph:#B9BCBF; --grid:#E1E0DB; --pub:#3F6B53;
+  --ok:#3F6B53; --ok-bg:#E3ECE6; --mid:#7E6110; --mid-bg:#F3ECD9; --low:#A8433F; --low-bg:#F6E3E1;
+  --display:"Space Grotesk",system-ui,sans-serif;
+  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+  --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  --ink:#0B0E13; --ink-panel:#141922; --ink-line:rgba(255,255,255,.09); --ink-fg:#F5F8FC; --ink-muted:#93A0B4; --ink-accent:#6EA0FF;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0B0E13; --panel:#141922; --fg:#E7ECF3; --muted:#93A0B4; --rule:#2A323E; --soft:#1A2029;
+  --accent:#E3915F; --accent-soft:#2C2019; --warm:#E98A82; --warm-soft:#33201F;
+  --series:#6EA0FF; --deemph:#4A5563; --grid:#212A37; --pub:#8FC9A8;
+  --ok:#8FC9A8; --ok-bg:#16271E; --mid:#E2B93B; --mid-bg:#2E2711; --low:#EE9A8C; --low-bg:#35201D; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0B0E13; --panel:#141922; --fg:#E7ECF3; --muted:#93A0B4; --rule:#2A323E; --soft:#1A2029;
+  --accent:#E3915F; --accent-soft:#2C2019; --warm:#E98A82; --warm-soft:#33201F;
+  --series:#6EA0FF; --deemph:#4A5563; --grid:#212A37; --pub:#8FC9A8;
+  --ok:#8FC9A8; --ok-bg:#16271E; --mid:#E2B93B; --mid-bg:#2E2711; --low:#EE9A8C; --low-bg:#35201D; color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--sans);font-size:15px;line-height:1.55}
+.wrap{max-width:1060px;margin:0 auto;padding-block:0 72px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:56px}
+a{color:var(--accent);text-underline-offset:2px;overflow-wrap:anywhere}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+p{margin:0}
+.kicker{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.hero{display:grid;gap:18px;padding-top:44px;padding-bottom:40px;position:relative;color:var(--ink-fg);background:var(--ink);box-shadow:0 0 0 100vmax var(--ink);clip-path:inset(0 -100vmax);
+  background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:46px 46px;margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 44px)}
+.hero .kicker{color:var(--ink-accent);letter-spacing:.16em}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(38px,7vw,68px);line-height:1;margin:0;letter-spacing:-.02em;text-wrap:balance}
+.dek{font-family:var(--display);font-weight:500;font-size:clamp(19px,2.8vw,24px);line-height:1.3;max-width:52ch;color:var(--ink-muted);text-wrap:balance}
+.lede{display:grid;gap:14px;font-family:var(--serif);font-size:18.5px;line-height:1.65;max-width:66ch;color:#D6DCE5}
+.datanote{background:var(--ink-panel);border:1px solid var(--ink-line);border-left:4px solid #C96D3B;color:#C7CFDA;padding:12px 16px;display:grid;gap:4px;max-width:76ch;font-size:14px}
+.datanote b{font-family:var(--display);font-size:14px;letter-spacing:.04em;text-transform:uppercase;color:#E3915F}
+.wrap>.hero{margin-bottom:-56px}
+nav.toc{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:rgba(11,14,19,.94);box-shadow:0 0 0 100vmax rgba(11,14,19,.94);clip-path:inset(0 -100vmax);border-block:1px solid var(--ink-line);padding:8px 0;overflow-x:auto;white-space:nowrap}
+nav.toc a{font-family:var(--mono);font-size:12px;text-decoration:none;color:var(--ink-muted);padding:4px 8px;border-radius:3px;display:inline-block}
+nav.toc a:hover{color:var(--ink-fg);background:rgba(255,255,255,.06)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--ink)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule)}
+.fact{background:var(--panel);padding:14px 16px;display:grid;gap:4px;align-content:start}
+.fact b{font-family:var(--display);font-size:30px;line-height:1;font-variant-numeric:tabular-nums}
+.fact span{color:var(--muted);font-size:13px}
+.fact.pub b{color:var(--pub)} .fact.red b{color:var(--warm)}
+@media (max-width:620px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+section{display:grid;gap:18px;scroll-margin-top:56px}
+section>*{min-width:0;max-width:100%}
+.sec-head{display:grid;gap:8px;border-top:3px solid var(--fg);padding-top:14px}
+.sec-head .kicker{color:var(--accent)}
+h2{font-family:var(--display);font-weight:700;letter-spacing:-.02em;font-size:clamp(26px,4.2vw,38px);line-height:1.05;margin:0;text-wrap:balance}
+h3{font-family:var(--display);font-weight:600;font-size:19px;line-height:1.2;margin:0;text-wrap:balance}
+.intro{font-family:var(--serif);font-size:17.5px;line-height:1.65;max-width:66ch;display:grid;gap:12px}
+.note{font-size:13.5px;color:var(--muted);max-width:76ch}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.grid2>*{min-width:0}
+.card{background:var(--panel);border:1px solid var(--rule);padding:16px 18px;display:grid;gap:8px;align-content:start;min-width:0}
+.card.feature{border-top:3px solid var(--accent)}
+.card.warn{border-top:3px solid var(--warm)}
+.card p{font-size:14.5px}
+.panel{background:var(--panel);border:1px solid var(--rule);padding:18px;display:grid;gap:12px;min-width:0}
+.panel .sub{font-size:13.5px;color:var(--muted)}
+.chart svg{display:block;width:100%;height:auto}
+.chart text{font-family:var(--sans);font-size:12px;fill:var(--fg)}
+.chart text.ax{font-family:var(--mono);font-size:11px;fill:var(--muted)}
+.chart text.val{font-family:var(--mono);font-size:11px;fill:var(--fg)}
+.chart .grid{stroke:var(--grid);stroke-width:1}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12.5px;color:var(--muted)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.chip{display:inline-block;font-family:var(--mono);font-size:11px;letter-spacing:.03em;padding:2px 7px;border-radius:3px;white-space:nowrap;font-weight:500}
+.c-off{color:var(--ok);background:var(--ok-bg)} .c-press{color:var(--mid);background:var(--mid-bg)} .c-low{color:var(--low);background:var(--low-bg)}
+.tbl{overflow-x:auto;border:1px solid var(--rule);background:var(--panel);max-width:100%}
+table{border-collapse:collapse;width:100%;min-width:680px;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:9px 12px;border-bottom:1px solid var(--rule)}
+th{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:500;background:var(--soft)}
+tr:last-child td{border-bottom:0}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td small{color:var(--muted);display:block;margin-top:2px}
+td.date{font-family:var(--mono);font-size:12.5px;white-space:nowrap;color:var(--muted)}
+tr.total td{font-weight:600;background:var(--soft)}
+details{background:var(--panel);border:1px solid var(--rule);min-width:0}
+details>summary{cursor:pointer;list-style:none;padding:12px 16px;font-weight:600;font-size:14.5px;display:flex;gap:10px;align-items:center}
+details>summary::-webkit-details-marker{display:none}
+details>summary::before{content:"+";font-family:var(--mono);width:18px;height:18px;display:inline-grid;place-items:center;border:1px solid var(--rule);border-radius:3px;color:var(--accent);flex:none}
+details[open]>summary::before{content:"−"}
+details .body{padding:0 16px 16px;display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
+ul.plain{margin:0;padding-left:1.1rem;display:grid;gap:8px;max-width:76ch}
+ol.tl{list-style:none;margin:0;padding:0;display:grid;gap:0;border-left:2px solid var(--rule);max-width:80ch}
+ol.tl li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px;padding:8px 0 8px 14px;position:relative}
+ol.tl li::before{content:"";position:absolute;left:-6px;top:15px;width:10px;height:10px;border-radius:50%;background:var(--panel);border:2px solid var(--accent)}
+ol.tl li.bad::before{border-color:var(--warm);background:var(--warm)}
+ol.tl time{font-family:var(--mono);font-size:12px;color:var(--muted);padding-top:2px}
+@media (max-width:520px){ol.tl li{grid-template-columns:1fr;gap:2px}}
+footer{border-top:1px solid var(--rule);padding-top:18px;font-size:13px;color:var(--muted);display:grid;gap:10px}
+footer h3{font-size:16px;color:var(--fg)}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+<header class="hero">
+  <p class="kicker">France Navigator · Company dossier · 4 December 2026</p>
+  <h1>Invers by the Record</h1>
+  <p class="dek">Funding, public money, research, patents and partner companies behind the Auvergne mealworm farmer, now in court-supervised receivership.</p>
+  <div class="lede">
+    <p>On 16 November 2026 the Clermont-Ferrand commercial court opened receivership proceedings (redressement judiciaire) against Invers, along with its two sister companies, Invers AURA and Invers Grand Ouest. The company, founded in 2018 by Sébastien Crépieux in Saint-Ignat (Puy-de-Dôme), breeds mealworm larvae that partner farmers fatten on their farms before Invers processes them into animal feed and pet food. It has until 16 May 2027 to propose a recovery plan or find a buyer.</p>
+    <p>The public record shows a company built with both private and public money. It raised about €17 million in two announced rounds, from regional and farm-sector investors, and declared €3.38 million of state aid to the EU register. In January 2026 a recapitalisation took its share capital from €310,000 to €7.47 million. Five months later its owners approved a small 2025 profit. Three months after that, payments stopped.</p>
+  </div>
+  <div class="datanote"><b>How to read this page</b>Each fact carries a status. <span class="chip c-off">Official</span> comes from a register, a court notice, a filed act or a government dataset. <span class="chip c-press">Press</span> comes from news coverage or the company itself. <span class="chip c-low">Unverified</span> marks single-source, inferred or conflicting claims. The limits of the record are set out in the last section.</div>
+</header>
+
+<nav class="toc" aria-label="Sections">
+  <a href="#keyfacts">Key facts</a><a href="#procedure">Receivership</a><a href="#funding">Funding</a><a href="#public">Public support</a><a href="#research">Research</a><a href="#ip">Patents &amp; IP</a><a href="#group">Group</a><a href="#procurement">Public buyers</a><a href="#timeline">Timeline</a><a href="#limits">Limits</a>
+</nav>
+
+<section id="keyfacts">
+  <div class="sec-head"><p class="kicker">At a glance</p><h2>Key facts</h2></div>
+  <div class="facts">
+    <div class="fact"><b>≈ €17M</b><span>Announced private funding: €1.8M seed (2019) and €15M Series A (2022)</span></div>
+    <div class="fact pub"><b>€3.38M</b><span>State aid declared on the EU transparency register (grants and repayable advances)</span></div>
+    <div class="fact pub"><b>€0.33M</b><span>i-Nov innovation grant (2018), on top of the EU-register lines</span></div>
+    <div class="fact"><b>×24</b><span>Share capital, Jan 2026: from €309,710 to €7,469,970</span></div>
+    <div class="fact red"><b>3</b><span>Group companies placed in receivership on 16 Nov 2026</span></div>
+    <div class="fact red"><b>0</b><span>Annual accounts visible in the registry for 2021–2025 (latest listed: 2020, confidential)</span></div>
+  </div>
+  <div class="tbl"><table>
+    <tbody>
+      <tr><th>Legal name</th><td>INVERS SAS <small>SIREN 837 934 462 · APE 1092Z (pet-food manufacturing) · capital €7,469,970 · Champ de la Croix, 63720 Saint-Ignat</small></td></tr>
+      <tr><th>Founded</th><td>Activity began 5 March 2018, registered 6 March 2018 with €100,000 capital <span class="chip c-off">Official</span></td></tr>
+      <tr><th>Legal form</th><td>SAS (2018) → SA with management and supervisory boards (July 2019) → SAS again (19 December 2025) <span class="chip c-off">Official</span></td></tr>
+      <tr><th>Leadership</th><td>Sébastien Crépieux, founder and president (chair of the management board 2019–2025). Stéphanie Cailloux, co-inventor on the patents and managing director from 2022, resigned that mandate on 1 September 2026 and stays on as an employee (head of innovation and product development). <span class="chip c-off">Official</span></td></tr>
+      <tr><th>Model</th><td>Invers breeds young larvae and sells them, with equipment and feed, to partner farmers. The farmers fatten the larvae on their farms; Invers buys back the harvest and turns it into feed ingredients and pet food (brands Invers, Tomojo, Moush, Le Ver Français). <span class="chip c-off">Official</span> <span class="chip c-press">Press</span></td></tr>
+      <tr><th>Size</th><td>20–49 employees in the register; 30 staff and seven partner farmers, and over 1,000 tonnes of mealworms produced in 2026, according to the company. Revenue reported at about €3M (2024) and €5M (2026). <span class="chip c-off">Official</span> <span class="chip c-press">Press</span></td></tr>
+      <tr><th>Auditors</th><td>Atria Experts Comptables &amp; Auditeurs (since 2019); Ernst &amp; Young et Autres (2020 – June 2026, not renewed) <span class="chip c-off">Official</span></td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="procedure">
+  <div class="sec-head"><p class="kicker">1 · The collapse</p><h2>Receivership, not liquidation</h2></div>
+  <div class="grid2">
+    <div class="card warn">
+      <h3>What the court ordered</h3>
+      <p>The Clermont-Ferrand commercial court opened receivership on <b>16 November 2026</b>. Cessation of payments is dated <b>15 September 2026</b>. The observation period is six months, to 16 May 2027, and can be extended. Administrator: SELAS AJ UP (Me Grégory Wautot), with a mission to <i>assist</i> management, so the founder keeps running the company. Creditors' representative: SELARL Sudre (Me Thierry Sudre). Creditors have two months from the BODACC notice of 25 November to file claims. <span class="chip c-off">Official</span></p>
+      <p class="note">Sources: BODACC A n° 5869 of 25 November 2026; INPI national companies register (RNE) extract of 3 December 2026.</p>
+    </div>
+    <div class="card">
+      <h3>What the company says</h3>
+      <p>Invers blames "a growing pressure of very low-priced imports of mealworms and derived products, notably from China", and asks for checks that imports meet EU rules. "What we are asking for is not artificial protection but fair competition, with the same rules for everyone," said Sébastien Crépieux. <span class="chip c-press">Company</span></p>
+      <p class="note">Coverage: Maddyness with AFP (2 December 2026), Réussir, Agra, La France Agricole, Agri Mutuel.</p>
+    </div>
+  </div>
+  <div class="panel">
+    <h3>Warning signs in the public record</h3>
+    <ul class="plain">
+      <li>No annual accounts appear in the registry after the 2020 financial year. The 2018–2020 accounts were filed with a confidentiality declaration. Companies of this size must file every year; whether the 2021–2025 accounts were filed but not indexed, or not filed at all, could not be established from the public registry. <span class="chip c-low">Unverified</span></li>
+      <li>The shareholders' meeting of 16 June 2026 recorded that equity had been "reconstituted" to at least half of share capital. That wording means equity had previously fallen below that legal threshold, a standard distress marker. <span class="chip c-off">Official</span></li>
+      <li>The same meeting approved a 2025 net profit of €35,065, with a tax loss of €68,641. Payments stopped three months later. <span class="chip c-off">Official</span></li>
+      <li>In January 2026, at the switch back to an SAS, share capital went from €309,710 to €7,469,970 in two steps (€4,309,970 then €7,469,970). Whether this was fresh cash, converted debt or both is not stated in the public notices. <span class="chip c-low">Nature unknown</span></li>
+      <li>The second statutory auditor, Ernst &amp; Young, was not renewed in June 2026 and not replaced, as the new SAS form no longer required two. <span class="chip c-off">Official</span></li>
+      <li>Managing director Stéphanie Cailloux resigned her corporate mandate on 1 September 2026, two weeks before the court-set cessation-of-payments date. Her letter says she remains an employee. <span class="chip c-off">Official</span></li>
+      <li>Sector context: Ÿnsect, France's best-funded insect producer, was liquidated in 2026. Trade press reports that four of the five largest French producers were liquidated or put into receivership within a year. <span class="chip c-press">Press</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="funding">
+  <div class="sec-head"><p class="kicker">2 · Private money</p><h2>Funding history</h2></div>
+  <div class="intro"><p>Invers raised its money from inside the farm economy: a regional development fund, a farm-bank arm, a seed cooperative and impact funds tied to the agricultural sector. The reported totals range from €16.8 million to €20 million because some sources count bank loans alongside equity. The register shows each round as a capital increase, but not the price paid per share.</p></div>
+  <div class="tbl"><table>
+    <thead><tr><th>Date</th><th>Event</th><th class="num">Amount</th><th>Investors</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td class="date">Mar 2018</td><td>Incorporation</td><td class="num">€0.10M</td><td>Founders</td><td><span class="chip c-off">Official</span></td></tr>
+      <tr><td class="date">Oct–Nov 2018</td><td>Capital increase (€100,000 → €133,000)</td><td class="num">n/d</td><td>Not disclosed</td><td><span class="chip c-off">Official</span></td></tr>
+      <tr><td class="date">May–Jul 2019</td><td>Seed round; capital to €140,000 then €186,150 as the company became an SA with a supervisory board<small>Press puts the total package at €3.3M including €1.5M of bank loans</small></td><td class="num">€1.8M</td><td>Crédit Agricole, Limagrain, Sofimac (Sofimac Régions joined the supervisory board)</td><td><span class="chip c-off">Official</span> <span class="chip c-press">Press</span></td></tr>
+      <tr><td class="date">29 Sep 2022</td><td>Series A; capital €186,150 → €301,320 (16 Sep 2022)</td><td class="num">€15M</td><td>Led by IDIA Capital Investissement (CA Transitions fund) and Agri Impact (managed by Citizen Capital, with the Avril foundation); UI Investissement, Crédit Agricole Centre France and Limagrain reinvested. Bank pool including Crédit Agricole Centre France and Banque Populaire AURA.</td><td><span class="chip c-press">Press</span> <span class="chip c-off">Capital: Official</span></td></tr>
+      <tr><td class="date">Dec 2022</td><td>Top-up; capital €301,320 → €309,710 (effective 29 Dec 2022)</td><td class="num">n/d</td><td>Banque des Territoires "completed the round at the end of 2022"</td><td><span class="chip c-off">Official</span> <span class="chip c-press">Investor: Press</span></td></tr>
+      <tr><td class="date">Jun 2025</td><td>Third round said to be in preparation; company cites €20M raised in two rounds</td><td class="num">—</td><td>—</td><td><span class="chip c-low">Single source</span></td></tr>
+      <tr><td class="date">Jan 2026</td><td>Recapitalisation at conversion to SAS: capital €309,710 → €4,309,970 → €7,469,970 (746,997 shares)</td><td class="num">€7.16M nominal</td><td>Not disclosed</td><td><span class="chip c-off">Official</span> <span class="chip c-low">Source of funds unknown</span></td></tr>
+    </tbody>
+  </table></div>
+  <div class="panel">
+    <h3>Share capital, step by step</h3>
+    <p class="sub">Registered share capital in € (log scale). Each step is a filed capital increase; it shows when money came in, not how much, because shares are usually issued above their nominal value.</p>
+    <div class="chart" id="cap-chart" role="img" aria-label="Share capital of Invers from €100,000 in 2018 to €7.47 million in 2026"></div>
+  </div>
+  <div class="card">
+    <h3>Who sat on the supervisory board</h3>
+    <p>From 2019 to 2025 Invers was an SA with a management board (Crépieux, Cailloux) and a supervisory board. Members over time: François Moury (chair, left January 2024), Sofimac Régions (to July 2022), UI Investissement (from July 2022), SELIA, Daniel Chéron, Pascal Gauthier, Franck Ballu (to October 2022), and from October 2023 IDIA and Citizen Capital Partenaires. The board's composition tracks the investor list above. <span class="chip c-off">Official</span></p>
+  </div>
+</section>
+
+<section id="public">
+  <div class="sec-head"><p class="kicker">3 · Public money</p><h2>Public support</h2></div>
+  <div class="intro"><p>Invers declared €3.38 million of state aid on the EU transparency register: €2.37 million in grants and €1.01 million in repayable advances. With the 2018 i-Nov grant, direct public support reaches at least €3.70 million. That is about a fifth of the private equity raised. An April 2026 report by the ObSAF and ONEI observatories counted "at least €2.8 million" for 2021–2024; the register lines below are larger because they include a 2024 package of €1.13 million.</p></div>
+  <div class="panel">
+    <h3>Declared public aid by line</h3>
+    <p class="sub">€ thousands. The 2018 i-Nov grant is not on the EU register; the other lines are.</p>
+    <div class="legend" id="aid-legend"></div>
+    <div class="chart" id="aid-chart" role="img" aria-label="Public aid lines received by Invers, from the 2018 i-Nov grant to the 2024 R&amp;D package"></div>
+  </div>
+  <div class="tbl"><table>
+    <thead><tr><th>Item</th><th>Body</th><th>Nature</th><th class="num">Amount</th><th>Date</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td>i-Nov innovation contest, wave 2, project INFARM (on-farm insect production unit)<small>Project budget €769,300</small></td><td>State (PIA), Ademe-run theme</td><td>Grant</td><td class="num">€325,251</td><td class="date">2018</td><td><span class="chip c-off">Official</span></td></tr>
+      <tr><td>Covid-19 temporary framework aid<small>EU register TM-10734309, scheme SA.56985</small></td><td>Ministry of the Economy</td><td>Direct grant</td><td class="num">€660,978</td><td class="date">pub. 10 Nov 2021</td><td><span class="chip c-off">Official</span></td></tr>
+      <tr><td>Innovation-cluster aid (art. 27)<small>TM-11882464, scheme SA.40391; probably the FranceAgriMer AGRICIRCULAR grant (€200k of a €412k project, Oct 2020 – Dec 2021)</small></td><td>Ministry of Agriculture</td><td>Grant</td><td class="num">€200,000</td><td class="date">pub. 9 Apr 2023</td><td><span class="chip c-off">Official</span> <span class="chip c-low">Link inferred</span></td></tr>
+      <tr><td>RDI aid, experimental development<small>TM-11719455, SA.58995</small></td><td>Ministry of the Economy (typically Bpifrance)</td><td>Grant</td><td class="num">€833,370</td><td class="date">11 Mar 2022</td><td><span class="chip c-off">Official</span></td></tr>
+      <tr><td>RDI aid, experimental development<small>TM-11719454, SA.58995</small></td><td>same</td><td>Repayable advance</td><td class="num">€555,580</td><td class="date">11 Mar 2022</td><td><span class="chip c-off">Official</span></td></tr>
+      <tr><td>RDI aid, industrial research<small>TM-12452397, SA.111723</small></td><td>same</td><td>Grant</td><td class="num">€337,963</td><td class="date">6 Nov 2024</td><td><span class="chip c-off">Official</span></td></tr>
+      <tr><td>RDI aid, industrial research<small>TM-12452396, SA.111723</small></td><td>same</td><td>Repayable advance</td><td class="num">€225,309</td><td class="date">6 Nov 2024</td><td><span class="chip c-off">Official</span></td></tr>
+      <tr><td>RDI aid, experimental development<small>TM-12452395, SA.111723</small></td><td>same</td><td>Grant</td><td class="num">€337,963</td><td class="date">6 Nov 2024</td><td><span class="chip c-off">Official</span></td></tr>
+      <tr><td>RDI aid, experimental development<small>TM-12452394, SA.111723</small></td><td>same</td><td>Repayable advance</td><td class="num">€225,309</td><td class="date">6 Nov 2024</td><td><span class="chip c-off">Official</span></td></tr>
+      <tr class="total"><td>Total declared on the EU state-aid register</td><td></td><td>€2.37M grants + €1.01M advances</td><td class="num">€3,376,472</td><td></td><td></td></tr>
+      <tr><td>INSECT2FEED (2018–2021), with INRAE Clermont, SAGA Nutrition and ADAPRA</td><td>Région Auvergne-Rhône-Alpes, Regional Innovation Fund ("R&amp;D Booster")</td><td>Collaborative R&amp;D</td><td class="num">not published</td><td class="date">2018–2021</td><td><span class="chip c-press">Press</span></td></tr>
+      <tr><td>Equity in the 2022 round</td><td>Banque des Territoires (Caisse des Dépôts)</td><td>Public investor</td><td class="num">not published</td><td class="date">Dec 2022</td><td><span class="chip c-press">Press</span></td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">The two 2024 lines under SA.111723 come as identical grant-plus-advance pairs, one per R&amp;D category. That is the usual way a single package is declared, so they are summed here. The repayable advances (€1.01M) become creditor claims in the receivership unless already repaid. The Covid-era line is unusually large for a company of this size; its exact scheme (fixed-cost aid or another instrument) is not named in the register. No France 2030 grant, regional investment subsidy or EU programme (CORDIS) funding was found, but those sources could not all be queried directly.</p>
+</section>
+
+<section id="research">
+  <div class="sec-head"><p class="kicker">4 · The lab</p><h2>Research links</h2></div>
+  <div class="grid2">
+    <div class="card feature"><h3>INSECT2FEED</h3><p>A 2018–2021 regional R&amp;D project led by Invers with INRAE's Clermont-Ferrand food-safety unit (QuaPA), the feed firm SAGA Nutrition and the farm-advisory body ADAPRA. It studied the nutritional quality of mealworms, the build-up of chemical contaminants in <i>Tenebrio molitor</i> larvae, and insect-based feed formulas. <span class="chip c-press">Press</span></p></div>
+    <div class="card feature"><h3>INFARM and AGRICIRCULAR</h3><p>INFARM (i-Nov 2018) designed the on-farm production unit at the heart of the model. AGRICIRCULAR (FranceAgriMer "structuring supply chains" call, 2020–2021) helped organise the network of farmer-producers. <span class="chip c-off">Official</span> <span class="chip c-press">Press</span></p></div>
+    <div class="card"><h3>Not found</h3><p>No ANR project, no CIFRE doctoral contract, no Horizon Europe project and no HAL publication listing Invers as an affiliation turned up in the sources searched for this report.</p></div>
+  </div>
+</section>
+
+<section id="ip">
+  <div class="sec-head"><p class="kicker">5 · The assets</p><h2>Patents and trademarks</h2></div>
+  <div class="intro"><p>The patent portfolio is small: four French applications covering the farm-and-hub production system and the handling of larva trays. One has already lapsed. No international (PCT or European) filing appears in the INPI data. The brands may be worth more to a buyer: Invers owns twelve French trademarks, including the pet-food brands it built or bought.</p></div>
+  <div class="tbl"><table>
+    <thead><tr><th>Filed</th><th>Invention</th><th>Inventors</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td class="date">20 May 2019</td><td>System and method for producing insects (central processing hub plus networked on-farm micro-stations linked by a cold chain)<small>FR3096232</small></td><td>Crépieux, Tournier, Quittard, Cailloux</td><td>FR application</td></tr>
+      <tr><td class="date">21 Jan 2020</td><td>System and method for handling insect-production trays<small>FR3106252</small></td><td>Crépieux, Quittard, Tournier, Cailloux</td><td><span class="chip c-low">Lapsed</span></td></tr>
+      <tr><td class="date">12 Nov 2021</td><td>System and method for handling insect-production trays (second version)<small>FR3129147</small></td><td>Crépieux</td><td>FR application</td></tr>
+      <tr><td class="date">5 Jun 2023</td><td>Insect-production system with water supply<small>FR3149164</small></td><td>Crépieux, Tournier</td><td>FR application</td></tr>
+    </tbody>
+  </table></div>
+  <div class="grid2">
+    <div class="card"><h3>Trademarks</h3><p>INVERS (2018, renewed; again 2019 in two versions), TOMOJO (2019), ENTOVET (2019), four figurative marks (2019), MOUSH (2020), "Les croquettes qui font mouche pour la planète" (2021) and "le Ver FRANCAIS" (2024). <span class="chip c-off">Official</span></p></div>
+    <div class="card"><h3>Tomojo</h3><p>In February 2024 Invers took over Tomojo, a Paris insect-based pet-food start-up founded in 2017 that had been in receivership since November 2023. Its kibble is sold through Zooplus and pet shops. The price was not disclosed. Invers already owned the TOMOJO trademark from 2019. <span class="chip c-press">Press</span> <span class="chip c-off">Mark: Official</span></p></div>
+  </div>
+  <p class="note">Source: INPI via Pappers. The "date_expiration" values in the INPI feed (2025–2027) are renewal deadlines; whether the 2025 and 2026 renewal fees were paid during the cash squeeze is not shown.</p>
+</section>
+
+<section id="group">
+  <div class="sec-head"><p class="kicker">6 · The structure</p><h2>Three companies, one court date</h2></div>
+  <div class="intro"><p>Invers ran its regional expansion through separate companies. Both went into receivership with the parent on 16 November 2026, with the same administrator and creditors' representative, but with a later cessation-of-payments date: 19 October 2026.</p></div>
+  <div class="tbl"><table>
+    <thead><tr><th>Company</th><th>Role</th><th>Key facts</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td>INVERS<small>SIREN 837 934 462, Saint-Ignat</small></td><td>Parent: breeding, processing, brands</td><td>Capital €7.47M; 20–49 staff; cessation of payments 15 Sep 2026</td><td><span class="chip c-off">Official</span></td></tr>
+      <tr><td>INVERS AURA<small>SIREN 914 094 339, Saint-Ignat</small></td><td>Regional joint venture with farm cooperatives: produces starter larvae, processes mature larvae and runs the farmer network. It carried the 4,000 m² hatchery opened in June 2023.</td><td>Created May 2022; capital €40,000; no employees on record. Board: Invers (president since Dec 2025), Eurea, Oxyane Participation, SELIA, D. Chéron, S. Cailloux. Press names its cooperative shareholders as Limagrain, Oxyane and Eurea. 2022 and 2023 accounts filed confidentially.</td><td><span class="chip c-off">Official</span> <span class="chip c-press">Shareholders: Press</span></td></tr>
+      <tr><td>INVERS GRAND OUEST<small>SIREN 952 469 682, Angers</small></td><td>Vehicle for a second region (western France)</td><td>Created May 2023; capital €270,000; president S. Crépieux; no employees on record; no accounts listed</td><td><span class="chip c-off">Official</span></td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">The hatchery's cost is reported at between €8 million and €15 million depending on the article; the €15 million figure matches the Series A and may not be a separate amount. Press said it would raise larva output tenfold, to 5 billion larvae a month by January 2025, supplying about 25 farm buildings across the three cooperatives. The company now cites seven partner farmers.</p>
+</section>
+
+<section id="procurement">
+  <div class="sec-head"><p class="kicker">7 · Public buyers</p><h2>Procurement</h2></div>
+  <div class="intro"><p>Pappers lists no public contract won by Invers or its sister companies. The national contracts database (DECP) could not be searched for this report, so the absence of contracts is not confirmed. As a feed and pet-food maker selling to farmers, retailers and online shops, Invers would not be expected to rely on public buyers, so the main public exposure is the aid in section 3 and the Banque des Territoires stake.</p></div>
+</section>
+
+<section id="timeline">
+  <div class="sec-head"><p class="kicker">8 · Chronology</p><h2>Timeline</h2></div>
+  <ol class="tl">
+    <li><time>Feb 2018</time><span>INVERS trademark filed; company incorporated in March at the Biopôle Clermont-Limagne.</span></li>
+    <li><time>2018</time><span>i-Nov laureate (wave 2) for INFARM: €325,251 grant. INSECT2FEED regional R&amp;D project starts with INRAE.</span></li>
+    <li><time>May 2019</time><span>First patent filed. Seed round of €1.8M plus bank loans.</span></li>
+    <li><time>Jul 2019</time><span>Becomes an SA with a supervisory board; Sofimac Régions, SELIA and others join.</span></li>
+    <li><time>Feb 2020</time><span>Head office moves to Saint-Ignat, where a pilot unit was set up in a former poultry building.</span></li>
+    <li><time>2020–2021</time><span>Pet-food line launched (Moush, Invers); AGRICIRCULAR project; €660,978 Covid-framework aid.</span></li>
+    <li><time>Mar 2022</time><span>€1.39M RDI package (grant + repayable advance).</span></li>
+    <li><time>May 2022</time><span>Invers AURA created with farm cooperatives.</span></li>
+    <li><time>Sep 2022</time><span>€15M Series A led by IDIA and Agri Impact; Banque des Territoires joins in December.</span></li>
+    <li><time>May 2023</time><span>Invers Grand Ouest created in Angers.</span></li>
+    <li><time>Jun 2023</time><span>4,000 m² hatchery inaugurated in Saint-Ignat.</span></li>
+    <li><time>Feb 2024</time><span>Takes over Tomojo out of receivership. "le Ver FRANCAIS" trademark filed in March.</span></li>
+    <li><time>Nov 2024</time><span>€1.13M RDI package (grants + repayable advances).</span></li>
+    <li><time>Dec 2025 – Jan 2026</time><span>Converted back to an SAS; share capital raised to €7.47M.</span></li>
+    <li class="bad"><time>Apr 2026</time><span>ObSAF/ONEI report on €284M of public money for insect farming names Invers among the recipients.</span></li>
+    <li><time>Jun 2026</time><span>Shareholders approve a 2025 profit of €35,065 and record equity restored above half of capital; E&amp;Y not renewed.</span></li>
+    <li class="bad"><time>1 Sep 2026</time><span>Managing director resigns her mandate.</span></li>
+    <li class="bad"><time>15 Sep 2026</time><span>Cessation of payments (date set by the court).</span></li>
+    <li class="bad"><time>16 Nov 2026</time><span>Receivership opened for Invers, Invers AURA and Invers Grand Ouest. Observation period to 16 May 2027.</span></li>
+  </ol>
+</section>
+
+<section id="limits">
+  <div class="sec-head"><p class="kicker">9 · Limits</p><h2>What the record does not show</h2></div>
+  <ul class="plain">
+    <li><b>Accounts:</b> no annual accounts after 2020 appear in the public registry, so revenue, losses and debt for 2021–2025 come only from the company and the press.</li>
+    <li><b>January 2026 capital increase:</b> the public notices give the new share capital (€7.47M) but not who subscribed, how much cash was paid in, or whether bonds or loans were converted.</li>
+    <li><b>Public aid:</b> the EU register gives amounts and aid schemes but not the project behind each line, nor how much of the €1.01M of repayable advances is still owed. The amount of the regional INSECT2FEED support is not published.</li>
+    <li><b>Invers AURA:</b> the cooperatives' shareholdings and the ownership of the hatchery building are not public.</li>
+    <li><b>Press sources:</b> several articles, including the September 2022 funding announcement, were read only as search summaries; facts taken from them are marked Press.</li>
+    <li><b>Public contracts:</b> the national contracts database (DECP) could not be searched for this report.</li>
+  </ul>
+</section>
+
+<footer>
+  <h3>Sources and method</h3>
+  <p>Registers: INPI RNE extract of 3 December 2026; BODACC notices (incl. A n° 5869, 5870, 5871 of 25 November 2026), filed acts, EU state-aid register entries, INPI patents and trademarks, all via Pappers; minutes of the shareholders' meeting of 16 June 2026 and resignation letter of 1 September 2026 (filed 16 and 22 September 2026). Government data: MESR i-Nov laureates dataset. Press: Maddyness/AFP (2 December 2026), Réussir, Agra, La France Agricole, Agri Mutuel, Tech.eu (29 September 2022), Brefeco, L'Usine Nouvelle, Le Journal des Entreprises, Pleinchamp, Enviscope, acteur éco, Reporterre; ObSAF/ONEI report "284 millions d'euros pour une promesse non tenue" (April 2026). Data: France Navigator database, 4 December 2026.</p>
+  <p>Share capital is the registered nominal amount, not the amount invested. Several news pages were read only as search summaries; those facts are marked Press or Unverified.</p>
+  <p>French Tech Journal · France Navigator · 4 December 2026</p>
+</footer>
+</div>
+
+<script>
+(function(){
+  var ns="http://www.w3.org/2000/svg";
+  // Share-capital step chart (log scale)
+  var pts=[["2018-03",100000],["2018-11",133000],["2019-05",140000],["2019-07",186150],["2022-09",301320],["2022-12",309710],["2026-01",4309970],["2026-02",7469970]];
+  var W=720,H=280,L=64,R=16,T=16,B=30;
+  function tx(s){var p=s.split("-");return (+p[0])+(+p[1]-1)/12;}
+  var x0=2018,x1=2027,lmin=Math.log10(50000),lmax=Math.log10(10000000);
+  var X=function(v){return L+(v-x0)/(x1-x0)*(W-L-R);}, Y=function(v){return T+(lmax-Math.log10(v))/(lmax-lmin)*(H-T-B);};
+  var o='<svg viewBox="0 0 '+W+' '+H+'" xmlns="'+ns+'">';
+  [[100000,"€0.1M"],[1000000,"€1M"],[10000000,"€10M"]].forEach(function(g){o+='<line class="grid" x1="'+L+'" x2="'+(W-R)+'" y1="'+Y(g[0])+'" y2="'+Y(g[0])+'"/><text class="ax" x="'+(L-6)+'" y="'+(Y(g[0])+4)+'" text-anchor="end">'+g[1]+'</text>';});
+  for(var yr=2018;yr<=2026;yr+=2){o+='<text class="ax" x="'+X(yr)+'" y="'+(H-8)+'" text-anchor="middle">'+yr+'</text>';}
+  var d="M"+X(tx(pts[0][0]))+","+Y(pts[0][1]);
+  for(var i=1;i<pts.length;i++){d+=" H"+X(tx(pts[i][0]))+" V"+Y(pts[i][1]);}
+  d+=" H"+X(2026.92);
+  o+='<path d="'+d+'" fill="none" style="stroke:var(--series)" stroke-width="2.5"/>';
+  pts.forEach(function(p,i){var cx=X(tx(p[0])),cy=Y(p[1]);o+='<circle cx="'+cx+'" cy="'+cy+'" r="3.5" style="fill:var(--series)"><title>'+p[0]+': €'+p[1].toLocaleString("en-GB")+'</title></circle>';});
+  o+='<text class="val" x="'+(X(tx("2022-09"))-4)+'" y="'+(Y(301320)-10)+'" text-anchor="end">After Series A: €309,710</text>';
+  o+='<text class="val" x="'+(X(tx("2026-02"))-6)+'" y="'+(Y(7469970)-8)+'" text-anchor="end">Jan 2026 €7.47M</text>';
+  o+='</svg>';
+  document.getElementById("cap-chart").innerHTML=o;
+
+  // Public aid lines (horizontal bars)
+  var A=[
+    ["i-Nov INFARM (2018)",325.251,"g"],
+    ["Covid framework (2021)",660.978,"g"],
+    ["Cluster aid, likely AGRICIRCULAR",200,"g"],
+    ["RDI 2022 grant",833.37,"g"],
+    ["RDI 2022 advance",555.58,"a"],
+    ["RDI 2024 grants (×2)",675.926,"g"],
+    ["RDI 2024 advances (×2)",450.618,"a"]
+  ];
+  var C={g:"var(--pub)",a:"var(--accent)"};
+  document.getElementById("aid-legend").innerHTML='<span><i style="background:var(--pub)"></i>Grant</span><span><i style="background:var(--accent)"></i>Repayable advance</span>';
+  var W2=720,rh=30,L2=230,R2=70,H2=A.length*rh+24,max=900;
+  var o2='<svg viewBox="0 0 '+W2+' '+H2+'" xmlns="'+ns+'">';
+  [0,300,600,900].forEach(function(g){var x=L2+g/max*(W2-L2-R2);o2+='<line class="grid" x1="'+x+'" x2="'+x+'" y1="0" y2="'+(H2-20)+'"/><text class="ax" x="'+x+'" y="'+(H2-6)+'" text-anchor="middle">'+g+'</text>';});
+  A.forEach(function(a,i){var y=i*rh+4,w=a[1]/max*(W2-L2-R2);
+    o2+='<text x="'+(L2-8)+'" y="'+(y+15)+'" text-anchor="end">'+a[0]+'</text>';
+    o2+='<rect x="'+L2+'" y="'+y+'" width="'+w+'" height="20" style="fill:'+C[a[2]]+'"><title>'+a[0]+': €'+Math.round(a[1]*1000).toLocaleString("en-GB")+'</title></rect>';
+    o2+='<text class="val" x="'+(L2+w+6)+'" y="'+(y+15)+'">'+Math.round(a[1])+'</text>';});
+  o2+='</svg>';
+  document.getElementById("aid-chart").innerHTML=o2;
+})();
+</script>
+
+<script>
+// When embedded in an iframe (e.g. a Ghost post), tell the parent page how tall the report is,
+// so the iframe can grow to fit and no inner scrollbar appears.
+(function(){
+  if (window.parent === window) return;
+  var last = 0;
+  function send(){
+    var h = Math.ceil(document.documentElement.scrollHeight);
+    if (h !== last) { last = h; window.parent.postMessage({ftjReportHeight: h}, '*'); }
+  }
+  window.addEventListener('load', send);
+  window.addEventListener('resize', send);
+  if (window.ResizeObserver) new ResizeObserver(send).observe(document.body);
+  document.addEventListener('toggle', send, true);
+  setTimeout(send, 1500);
+})();
+// A full-height iframe cannot scroll itself, so in-page links ask the parent page to scroll to the target instead.
+(function(){
+  if (window.parent === window) return;
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a[href^="#"]'); if (!a) return;
+    var t = document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1))); if (!t) return;
+    e.preventDefault();
+    setTimeout(function(){ window.parent.postMessage({ftjScrollTo: Math.round(t.getBoundingClientRect().top + window.scrollY)}, '*'); }, 30);
+  });
+})();
+</script>
+</body>
+</html>
